@@ -1,0 +1,9449 @@
+{
+  "format": "EngineScene",
+  "version": 74,
+  "projectRoot": "..",
+  "lighting": {
+    "ambient": 0.55,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "direction": [
+      1.0,
+      -2.0,
+      1.0
+    ],
+    "intensity": 0.800000011920929,
+    "shadows": {
+      "bias": 0.0005000000237487257,
+      "enabled": false,
+      "extent": 30.0,
+      "normalBias": 0.019999999552965164,
+      "resolution": 1024,
+      "strength": 0.800000011920929
+    }
+  },
+  "fog": {
+    "color": [
+      0.77,
+      0.87,
+      0.93
+    ],
+    "enabled": true,
+    "start": 62,
+    "end": 197,
+    "strength": 0.58
+  },
+  "objects": [
+    {
+      "active": true,
+      "audioListener": {},
+      "character": {
+        "airFloatDelay": 0.25,
+        "airFloatDuration": 0.85,
+        "coyoteTime": 0.07999999821186066,
+        "gravity": 20.0,
+        "groundSnapDistance": 0.11999999731779099,
+        "jumpBufferTime": 0.11999999731779099,
+        "jumpSpeed": 7.5,
+        "moveSpeed": 4.6,
+        "stepHeight": 0.36,
+        "terminalSpeed": 30.0
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.3199999928474426,
+          0.6499999761581421,
+          0.3199999928474426
+        ],
+        "halfHeight": 0.35,
+        "isTrigger": false,
+        "radius": 0.35,
+        "shape": "Capsule"
+      },
+      "id": 1,
+      "name": "Player",
+      "parent": 0,
+      "respawn": {
+        "minimumY": -2.7,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "useStartPosition": true
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0,
+          0.72,
+          0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/outlet/scripts/OutletCombat.lua",
+        "enabled": true,
+        "prefabs": [],
+        "scenes": [],
+        "references": [
+          {
+            "name": "visual",
+            "target": 2
+          },
+          {
+            "name": "life",
+            "target": 402
+          },
+          {
+            "name": "attackFlash",
+            "target": 403
+          },
+          {
+            "name": "hitSparks",
+            "target": 404
+          },
+          {
+            "name": "respawnRequest",
+            "target": 408
+          },
+          {
+            "name": "attackSound",
+            "target": 405
+          },
+          {
+            "name": "hitSound",
+            "target": 406
+          },
+          {
+            "name": "damageSound",
+            "target": 407
+          }
+        ],
+        "state": {
+          "maximumLife": 3,
+          "invulnerabilitySeconds": 1.15,
+          "attackSeconds": 0.24,
+          "cooldownSeconds": 0.37,
+          "attackDistance": 2.45
+        }
+      }
+    },
+    {
+      "active": true,
+      "id": 2,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroBody.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Hero Body",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 3,
+      "name": "Hero Eyes",
+      "parent": 2,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          -0.07,
+          0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroEyes.glb"
+      },
+      "meshRenderer": {
+        "visible": true,
+        "textures": [],
+        "uvScale": [
+          1,
+          1
+        ],
+        "uvOffset": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": true,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          0,
+          1.25,
+          3.9
+        ],
+        "offset": [
+          0,
+          4.7,
+          -7.7
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      },
+      "id": 4,
+      "name": "Outlet Follow Camera",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0,
+          5.5,
+          -7.7
+        ]
+      }
+    },
+    {
+      "active": true,
+      "directionalLight": {
+        "color": [
+          1,
+          0.91,
+          0.78
+        ],
+        "intensity": 1.17,
+        "shadows": {
+          "bias": 0.00019999999494757503,
+          "enabled": true,
+          "extent": 55,
+          "normalBias": 0.02500000037252903,
+          "resolution": 2048,
+          "strength": 0.63
+        }
+      },
+      "id": 5,
+      "name": "Outlet Sun",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.3760794699192047,
+          -0.46904659271240234,
+          0.23055104911327362,
+          0.7651181221008301
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 0
+      },
+      "id": 24,
+      "name": "Outlet HUD",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 25,
+      "image": {
+        "color": [
+          0.035,
+          0.075,
+          0.1,
+          0.9
+        ],
+        "enabled": true,
+        "fillAmount": 1,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/textures/PrototypeWhite.png"
+      },
+      "name": "Outlet Objective Backdrop",
+      "parent": 24,
+      "rectTransform": {
+        "anchorMax": [
+          0,
+          0
+        ],
+        "anchorMin": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          24,
+          33
+        ],
+        "sizeDelta": [
+          650,
+          52
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 26,
+      "name": "Outlet Objective",
+      "parent": 24,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          42,
+          35
+        ],
+        "sizeDelta": [
+          1150.0,
+          44.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 24,
+        "raycastTarget": false,
+        "value": "スタンプ 0 / 3　　屋台のスタンプを探そう",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/outlet/scripts/OutletStamps.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "total": 3
+        }
+      }
+    },
+    {
+      "active": false,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 1
+      },
+      "id": 30,
+      "name": "Outlet Clear Overlay",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "loadScene",
+            "scene": "@project/scenes/StageSelect.scene.json",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Restart",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "restartScene",
+            "scene": "",
+            "target": 0
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 31,
+      "image": {
+        "color": [
+          0.015,
+          0.035,
+          0.05,
+          0.55
+        ],
+        "enabled": true,
+        "fillAmount": 1,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/textures/PrototypeWhite.png"
+      },
+      "name": "Outlet Clear Shade",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          1,
+          1
+        ],
+        "anchorMin": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0
+        ],
+        "sizeDelta": [
+          0,
+          0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 32,
+      "image": {
+        "color": [
+          0.035,
+          0.075,
+          0.1,
+          0.97
+        ],
+        "enabled": true,
+        "fillAmount": 1,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/textures/PrototypeWhite.png"
+      },
+      "name": "Outlet Clear Panel",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          -480,
+          -156
+        ],
+        "sizeDelta": [
+          960,
+          340
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 33,
+      "name": "Outlet Clear Heading",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          -438,
+          -132
+        ],
+        "sizeDelta": [
+          880,
+          55
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": true,
+        "color": [
+          1,
+          0.83,
+          0.4,
+          1
+        ],
+        "enabled": true,
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 40,
+        "raycastTarget": false,
+        "value": "ステージクリア",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 34,
+      "name": "Outlet Clear Result",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          -438,
+          -70
+        ],
+        "sizeDelta": [
+          880,
+          170
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          1,
+          1,
+          0.95,
+          1
+        ],
+        "enabled": true,
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 25,
+        "raycastTarget": false,
+        "value": "運河の商店街を巡り、三つのスタンプを届けた！",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 35,
+      "name": "Outlet Retry Button",
+      "parent": 30,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          -438,
+          106
+        ],
+        "sizeDelta": [
+          250,
+          50
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": true,
+        "texture": "",
+        "color": [
+          0.25,
+          0.29,
+          0.25,
+          1
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "もう一度 ［R / Start］",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22,
+        "bold": true,
+        "color": [
+          1,
+          1,
+          0.92,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "initialSelection": true,
+        "normalColor": [
+          0.77,
+          0.8,
+          0.75,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          1,
+          0.8,
+          1
+        ],
+        "pressedColor": [
+          0.85,
+          0.78,
+          0.56,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "restartScene",
+            "scene": "",
+            "target": 0
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 36,
+      "name": "Outlet Title Button",
+      "parent": 30,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          -172,
+          106
+        ],
+        "sizeDelta": [
+          250,
+          50
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": true,
+        "texture": "",
+        "color": [
+          0.25,
+          0.29,
+          0.25,
+          1
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "セレクトへ",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22,
+        "bold": true,
+        "color": [
+          1,
+          1,
+          0.92,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.77,
+          0.8,
+          0.75,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          1,
+          0.8,
+          1
+        ],
+        "pressedColor": [
+          0.85,
+          0.78,
+          0.56,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "loadScene",
+            "scene": "@project/scenes/StageSelect.scene.json",
+            "target": 0
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 56,
+      "name": "Outlet Sky Background",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "canvas": {
+        "enabled": true,
+        "scaleWithScreen": true,
+        "referenceSize": [
+          1280,
+          720
+        ],
+        "matchWidthOrHeight": 0.5,
+        "sortOrder": 0,
+        "background": true
+      }
+    },
+    {
+      "active": true,
+      "id": 57,
+      "name": "Outlet Morning Sky",
+      "parent": 56,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0,
+          0
+        ],
+        "anchorMax": [
+          1,
+          1
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          0
+        ],
+        "sizeDelta": [
+          0,
+          0
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": false,
+        "texture": "@project/assets/street/textures/StreetMorningSky.png",
+        "color": [
+          1,
+          0.96,
+          0.9,
+          1
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      }
+    },
+    {
+      "active": true,
+      "id": 129,
+      "name": "Outlet Pause Input",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "pauseGame",
+            "scene": "",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "enable",
+            "scene": "",
+            "target": 130
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "disable",
+            "scene": "",
+            "target": 129
+          }
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 130,
+      "name": "Outlet Pause Menu",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280,
+          720
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 5
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "resumeGame",
+            "scene": "",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "disable",
+            "scene": "",
+            "target": 130
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Cancel",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "enable",
+            "scene": "",
+            "target": 129
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 131,
+      "name": "Pause Backdrop",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0,
+          0
+        ],
+        "anchorMax": [
+          1,
+          1
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          0
+        ],
+        "sizeDelta": [
+          0,
+          0
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": true,
+        "texture": "",
+        "color": [
+          0.04,
+          0.06,
+          0.07,
+          0.67
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      }
+    },
+    {
+      "active": true,
+      "id": 132,
+      "name": "Pause Panel",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          0
+        ],
+        "sizeDelta": [
+          460,
+          346
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": false,
+        "texture": "",
+        "color": [
+          0.11,
+          0.16,
+          0.15,
+          0.97
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      }
+    },
+    {
+      "active": true,
+      "id": 133,
+      "name": "Pause Heading",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          -117
+        ],
+        "sizeDelta": [
+          350,
+          62
+        ]
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "ひとやすみ",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 36,
+        "bold": true,
+        "color": [
+          1,
+          1,
+          0.92,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      }
+    },
+    {
+      "active": true,
+      "id": 134,
+      "name": "つづける",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          -30
+        ],
+        "sizeDelta": [
+          320,
+          51
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": true,
+        "texture": "",
+        "color": [
+          0.27,
+          0.33,
+          0.31,
+          1
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "つづける",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23,
+        "bold": true,
+        "color": [
+          1,
+          1,
+          0.92,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "initialSelection": true,
+        "normalColor": [
+          0.78,
+          0.81,
+          0.75,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          1,
+          0.85,
+          1
+        ],
+        "pressedColor": [
+          0.86,
+          0.78,
+          0.55,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "resumeGame",
+            "scene": "",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "disable",
+            "scene": "",
+            "target": 130
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "enable",
+            "scene": "",
+            "target": 129
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 135,
+      "name": "最初からやり直す",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          36
+        ],
+        "sizeDelta": [
+          320,
+          51
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": true,
+        "texture": "",
+        "color": [
+          0.27,
+          0.33,
+          0.31,
+          1
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "最初からやり直す",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23,
+        "bold": true,
+        "color": [
+          1,
+          1,
+          0.92,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.78,
+          0.81,
+          0.75,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          1,
+          0.85,
+          1
+        ],
+        "pressedColor": [
+          0.86,
+          0.78,
+          0.55,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "restartScene",
+            "scene": "",
+            "target": 0
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 136,
+      "name": "セレクトへ",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          102
+        ],
+        "sizeDelta": [
+          320,
+          51
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "raycastTarget": true,
+        "texture": "",
+        "color": [
+          0.27,
+          0.33,
+          0.31,
+          1
+        ],
+        "preserveAspect": false,
+        "fillOrigin": "left",
+        "fillAmount": 1
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "セレクトへ",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23,
+        "bold": true,
+        "color": [
+          1,
+          1,
+          0.92,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.78,
+          0.81,
+          0.75,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          1,
+          0.85,
+          1
+        ],
+        "pressedColor": [
+          0.86,
+          0.78,
+          0.55,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "loadScene",
+            "scene": "@project/scenes/StageSelect.scene.json",
+            "target": 0
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 137,
+      "name": "Pause Controls",
+      "parent": 130,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "position": [
+          0,
+          -77
+        ],
+        "sizeDelta": [
+          432,
+          34
+        ]
+      },
+      "text": {
+        "enabled": true,
+        "raycastTarget": false,
+        "value": "移動 WASD・矢印キー / 左スティック・十字キー\nジャンプ Space / A（長押し可）　再挑戦 R / Start",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 16,
+        "bold": false,
+        "color": [
+          0.9,
+          0.92,
+          0.85,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle"
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetClear.wav",
+        "loop": false,
+        "maxDistance": 20,
+        "minDistance": 1,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.42
+      },
+      "id": 197,
+      "name": "Sunrise Clear Cue",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": 396,
+      "name": "Restore camera after respawn",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/common/scripts/StageRespawnCamera.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "start",
+            "target": 4
+          },
+          {
+            "name": "canal_turn_1",
+            "target": 689
+          },
+          {
+            "name": "canal_turn_3",
+            "target": 697
+          },
+          {
+            "name": "canal_turn_5",
+            "target": 705
+          }
+        ],
+        "scenes": [],
+        "state": {}
+      }
+    },
+    {
+      "active": true,
+      "id": 402,
+      "name": "Outlet life counter",
+      "parent": 24,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          42,
+          92
+        ],
+        "sizeDelta": [
+          250,
+          32
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22,
+        "raycastTarget": false,
+        "value": "ライフ 3 / 3",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 403,
+      "name": "Outlet attack flash",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          -0.55,
+          0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/street/models/StreetAttackFlash.obj"
+      },
+      "meshRenderer": {
+        "visible": true,
+        "textures": [],
+        "uvScale": [
+          1,
+          1
+        ],
+        "uvOffset": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 404,
+      "name": "Outlet enemy hit sparks",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "particleEmitter": {
+        "playOnStart": false,
+        "loop": false,
+        "localSpace": false,
+        "additive": true,
+        "texture": "",
+        "seed": 164,
+        "maxParticles": 48,
+        "burst": 0,
+        "duration": 0.45,
+        "rate": 0,
+        "lifetime": [
+          0.2,
+          0.38
+        ],
+        "speed": [
+          2.8,
+          5.2
+        ],
+        "radius": 0.16,
+        "coneDegrees": 88,
+        "size": [
+          0.18,
+          0.025
+        ],
+        "rotationSpeed": 150,
+        "gravity": [
+          0,
+          -5,
+          0
+        ],
+        "colorStart": [
+          0.74,
+          1,
+          1,
+          0.95
+        ],
+        "colorEnd": [
+          0.15,
+          0.72,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": 405,
+      "name": "attackSound",
+      "active": true,
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetAttack.wav",
+        "loop": false,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.42,
+        "minDistance": 1,
+        "maxDistance": 15
+      }
+    },
+    {
+      "id": 406,
+      "name": "hitSound",
+      "active": true,
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetHit.wav",
+        "loop": false,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.42,
+        "minDistance": 1,
+        "maxDistance": 15
+      }
+    },
+    {
+      "id": 407,
+      "name": "damageSound",
+      "active": true,
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetDamage.wav",
+        "loop": false,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.42,
+        "minDistance": 1,
+        "maxDistance": 15
+      }
+    },
+    {
+      "id": 408,
+      "name": "Outlet player respawn request",
+      "active": false,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7,
+          0.9,
+          0.7
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "respawnCharacter",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 635,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0.0,
+          0,
+          3.7642424242424255
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.005050505050505
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade01.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          3.12
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.3,
+          0.13,
+          11.88
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 636,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          25
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 637,
+      "name": "Bakery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -8.25,
+          0,
+          -1.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bakery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 638,
+      "name": "Pottery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -8.25,
+          0,
+          7.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 639,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          8.25,
+          0,
+          7.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 640,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -8.25,
+          0,
+          15.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 641,
+      "name": "Books window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          8.25,
+          0,
+          15.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 642,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          18.5,
+          0,
+          25.0
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          0.5421792618629173,
+          1.0,
+          1.0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade04.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          22.76,
+          0.13,
+          6.3
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 643,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37,
+          0,
+          25
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 644,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          8.0,
+          0,
+          33.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 645,
+      "name": "Books window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          8.0,
+          0,
+          16.75
+        ],
+        "rotation": [
+          0,
+          1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 646,
+      "name": "Books window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          16.0,
+          0,
+          33.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 647,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          24.0,
+          0,
+          33.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 648,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          24.0,
+          0,
+          16.75
+        ],
+        "rotation": [
+          0,
+          1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 649,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37.0,
+          0,
+          40.5
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          0.4103690685413004,
+          1.0,
+          1.0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade04.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          22.76,
+          0.13,
+          6.3
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 650,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37,
+          0,
+          56
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 651,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          28.75,
+          0,
+          33.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 652,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          45.25,
+          0,
+          33.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 653,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          28.75,
+          0,
+          41.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 654,
+      "name": "Bakery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          28.75,
+          0,
+          49.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bakery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 655,
+      "name": "Pottery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          45.25,
+          0,
+          49.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 656,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9.0,
+          0,
+          56.0
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          0.9595782073813708,
+          1.0,
+          1.0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade04.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          22.76,
+          0.13,
+          6.3
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 657,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19,
+          0,
+          56
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 658,
+      "name": "Bakery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          29.0,
+          0,
+          47.75
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bakery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 659,
+      "name": "Pottery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          29.0,
+          0,
+          64.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 660,
+      "name": "Pottery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          21.0,
+          0,
+          47.75
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 661,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          21.0,
+          0,
+          64.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 662,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          13.0,
+          0,
+          47.75
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 663,
+      "name": "Books window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          13.0,
+          0,
+          64.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 664,
+      "name": "Books window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          5.0,
+          0,
+          47.75
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 665,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          5.0,
+          0,
+          64.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 666,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -3.0,
+          0,
+          47.75
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 667,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -3.0,
+          0,
+          64.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 668,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -11.0,
+          0,
+          47.75
+        ],
+        "rotation": [
+          0,
+          -1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 669,
+      "name": "Bakery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -11.0,
+          0,
+          64.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bakery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 670,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19.0,
+          0,
+          72.5
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          0.454305799648506,
+          1.0,
+          1.0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade04.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          22.76,
+          0.13,
+          6.3
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 671,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19,
+          0,
+          89
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 672,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -27.25,
+          0,
+          64.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 673,
+      "name": "Books window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -10.75,
+          0,
+          64.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 674,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -10.75,
+          0,
+          72.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 675,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -27.25,
+          0,
+          80.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 676,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -10.75,
+          0,
+          80.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 677,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -5.0,
+          0,
+          89.0
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          0.3444639718804921,
+          1.0,
+          1.0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade04.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          22.76,
+          0.13,
+          6.3
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 678,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9,
+          0,
+          89
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 679,
+      "name": "Florist window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -11.0,
+          0,
+          97.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 680,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -11.0,
+          0,
+          80.75
+        ],
+        "rotation": [
+          0,
+          1.0,
+          0,
+          6.123233995736766e-17
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 681,
+      "name": "Cafe window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -3.0,
+          0,
+          97.25
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 682,
+      "name": "Canal market paving",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9.0,
+          0,
+          101.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          0.2565905096660807,
+          1.0,
+          1.0
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Promenade04.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.13,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          22.76,
+          0.13,
+          6.3
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 683,
+      "name": "Canal market corner plaza",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9,
+          0,
+          113
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CornerPaving.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.24,
+          0.15,
+          6.24
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 684,
+      "name": "Bakery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0.75,
+          0,
+          97.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bakery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 685,
+      "name": "Pottery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          17.25,
+          0,
+          97.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 686,
+      "name": "Pottery window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0.75,
+          0,
+          105.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 687,
+      "name": "Bags window display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          17.25,
+          0,
+          105.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bags.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          2.51,
+          0.15
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.23,
+          2.51,
+          2.12
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 688,
+      "name": "Paving arrow to the next street",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0.87,
+          0.005,
+          25.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PromenadeWayfinder.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 689,
+      "name": "Camera along the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          5,
+          25
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          3.7,
+          1.2,
+          0.0
+        ],
+        "offset": [
+          -7.8,
+          5.1,
+          -0.0
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      }
+    },
+    {
+      "id": 690,
+      "name": "Enter the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          3.1,
+          0.74,
+          25.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.6,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.85,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCamera",
+            "scene": "",
+            "target": 689
+          }
+        ]
+      }
+    },
+    {
+      "id": 691,
+      "name": "Waterfront checkpoint spawn",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          4.8,
+          0.72,
+          25.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 692,
+      "name": "Waterfront checkpoint",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          4.8,
+          0.72,
+          25.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.3,
+          0.68
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 691,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCheckpoint",
+            "scene": "",
+            "target": 1
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "canal_turn_1",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 396
+          }
+        ]
+      }
+    },
+    {
+      "id": 693,
+      "name": "Paving arrow to the next street",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37.0,
+          0.005,
+          25.87
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PromenadeWayfinder.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 694,
+      "name": "Camera along the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37,
+          5,
+          25
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          0.0,
+          1.2,
+          3.7
+        ],
+        "offset": [
+          -0.0,
+          5.1,
+          -7.8
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      }
+    },
+    {
+      "id": 695,
+      "name": "Enter the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37.0,
+          0.74,
+          28.1
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.6,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.85,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCamera",
+            "scene": "",
+            "target": 694
+          }
+        ]
+      }
+    },
+    {
+      "id": 696,
+      "name": "Paving arrow to the next street",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          36.13,
+          0.005,
+          56.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PromenadeWayfinder.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 697,
+      "name": "Camera along the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          37,
+          5,
+          56
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          -3.7,
+          1.2,
+          0.0
+        ],
+        "offset": [
+          7.8,
+          5.1,
+          -0.0
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      }
+    },
+    {
+      "id": 698,
+      "name": "Enter the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          33.9,
+          0.74,
+          56.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.6,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.85,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCamera",
+            "scene": "",
+            "target": 697
+          }
+        ]
+      }
+    },
+    {
+      "id": 699,
+      "name": "Waterfront checkpoint spawn",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          32.2,
+          0.72,
+          56.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 700,
+      "name": "Waterfront checkpoint",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          32.2,
+          0.72,
+          56.0
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.3,
+          0.68
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 699,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCheckpoint",
+            "scene": "",
+            "target": 1
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "canal_turn_3",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 396
+          }
+        ]
+      }
+    },
+    {
+      "id": 701,
+      "name": "Paving arrow to the next street",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19.0,
+          0.005,
+          56.87
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PromenadeWayfinder.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 702,
+      "name": "Camera along the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19,
+          5,
+          56
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          0.0,
+          1.2,
+          3.7
+        ],
+        "offset": [
+          -0.0,
+          5.1,
+          -7.8
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      }
+    },
+    {
+      "id": 703,
+      "name": "Enter the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19.0,
+          0.74,
+          59.1
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.6,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.85,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCamera",
+            "scene": "",
+            "target": 702
+          }
+        ]
+      }
+    },
+    {
+      "id": 704,
+      "name": "Paving arrow to the next street",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -18.13,
+          0.005,
+          89.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PromenadeWayfinder.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 705,
+      "name": "Camera along the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -19,
+          5,
+          89
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          3.7,
+          1.2,
+          0.0
+        ],
+        "offset": [
+          -7.8,
+          5.1,
+          -0.0
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      }
+    },
+    {
+      "id": 706,
+      "name": "Enter the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -15.9,
+          0.74,
+          89.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.6,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.85,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCamera",
+            "scene": "",
+            "target": 705
+          }
+        ]
+      }
+    },
+    {
+      "id": 707,
+      "name": "Waterfront checkpoint spawn",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -14.2,
+          0.72,
+          89.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": 708,
+      "name": "Waterfront checkpoint",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -14.2,
+          0.72,
+          89.0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.3,
+          0.68
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 707,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCheckpoint",
+            "scene": "",
+            "target": 1
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "canal_turn_5",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 396
+          }
+        ]
+      }
+    },
+    {
+      "id": 709,
+      "name": "Paving arrow to the next street",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9.0,
+          0.005,
+          89.87
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PromenadeWayfinder.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 710,
+      "name": "Camera along the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9,
+          5,
+          89
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "camera": {
+        "farClip": 220,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          0.0,
+          1.2,
+          3.7
+        ],
+        "offset": [
+          -0.0,
+          5.1,
+          -7.8
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      }
+    },
+    {
+      "id": 711,
+      "name": "Enter the next waterfront",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9.0,
+          0.74,
+          92.1
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.15,
+          1.6,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.85,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "setCamera",
+            "scene": "",
+            "target": 710
+          }
+        ]
+      }
+    },
+    {
+      "id": 712,
+      "name": "Outlet canals",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          -1.36,
+          54
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/OutletCanals.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 713,
+      "name": "Café terrace overlooking the canal",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          40.6,
+          0,
+          21.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CafeTerraceTables.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.43,
+          0.62,
+          1.26
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 714,
+      "name": "Pottery court fountain",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          40.8,
+          0,
+          59.7
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PotteryCourtFountain.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.34,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.37,
+          0.34,
+          1.37
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 715,
+      "name": "Bakery kiosk by the bridge",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          4.65,
+          0,
+          13
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CanvasFoodStall.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.55,
+          0.36
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.69,
+          0.55,
+          0.46
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 716,
+      "name": "Flower market kiosk",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          -23.6,
+          0,
+          71
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/CanvasFoodStall.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.55,
+          0.36
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.69,
+          0.55,
+          0.46
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 717,
+      "name": "Customer in the canal market",
+      "active": true,
+      "parent": 0,
+      "tag": "outlet_customer",
+      "transform": {
+        "translation": [
+          3.3,
+          0.67,
+          10.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/EnemyWindup.wav",
+        "loop": false,
+        "maxDistance": 15,
+        "minDistance": 3,
+        "playOnStart": false,
+        "spatial": true,
+        "volume": 0.55
+      },
+      "collider": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.43,
+          0.48,
+          0.43
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "rigidBody": {
+        "angularDamping": 0,
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "enabled": true,
+        "freezeRotation": [
+          false,
+          false,
+          false
+        ],
+        "friction": 0.5,
+        "gravityFactor": 0,
+        "isKinematic": true,
+        "linearDamping": 0,
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "restitution": 0
+      },
+      "script": {
+        "asset": "@project/assets/street/scripts/StreetEnemy.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "visual",
+            "target": 718
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "detectionRadius": 2.6,
+          "dx": 0,
+          "dz": 1,
+          "range": 1.5,
+          "speed": 3.2,
+          "time": 0.0,
+          "warningEnabled": true
+        }
+      }
+    },
+    {
+      "id": 718,
+      "name": "Queued customer",
+      "active": true,
+      "parent": 717,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/street/models/StreetEnemy.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 719,
+      "name": "Bump into a customer",
+      "active": true,
+      "parent": 717,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.48,
+          0.47,
+          0.48
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "enemy_contact",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 720,
+      "name": "Customer in the canal market",
+      "active": true,
+      "parent": 0,
+      "tag": "outlet_customer",
+      "transform": {
+        "translation": [
+          2.2,
+          0.67,
+          10.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/EnemyWindup.wav",
+        "loop": false,
+        "maxDistance": 15,
+        "minDistance": 3,
+        "playOnStart": false,
+        "spatial": true,
+        "volume": 0.55
+      },
+      "collider": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.43,
+          0.48,
+          0.43
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "rigidBody": {
+        "angularDamping": 0,
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "enabled": true,
+        "freezeRotation": [
+          false,
+          false,
+          false
+        ],
+        "friction": 0.5,
+        "gravityFactor": 0,
+        "isKinematic": true,
+        "linearDamping": 0,
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "restitution": 0
+      },
+      "script": {
+        "asset": "@project/assets/street/scripts/StreetEnemy.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "visual",
+            "target": 721
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "detectionRadius": 2.6,
+          "dx": 0,
+          "dz": 1,
+          "range": 1.5,
+          "speed": 3.2,
+          "time": -0.37,
+          "warningEnabled": true
+        }
+      }
+    },
+    {
+      "id": 721,
+      "name": "Queued customer",
+      "active": true,
+      "parent": 720,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/street/models/StreetEnemy.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 722,
+      "name": "Bump into a customer",
+      "active": true,
+      "parent": 720,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.48,
+          0.47,
+          0.48
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "enemy_contact",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 723,
+      "name": "Customer in the canal market",
+      "active": true,
+      "parent": 0,
+      "tag": "outlet_customer",
+      "transform": {
+        "translation": [
+          26.1,
+          0.67,
+          27.9
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/EnemyWindup.wav",
+        "loop": false,
+        "maxDistance": 15,
+        "minDistance": 3,
+        "playOnStart": false,
+        "spatial": true,
+        "volume": 0.55
+      },
+      "collider": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.43,
+          0.48,
+          0.43
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "rigidBody": {
+        "angularDamping": 0,
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "enabled": true,
+        "freezeRotation": [
+          false,
+          false,
+          false
+        ],
+        "friction": 0.5,
+        "gravityFactor": 0,
+        "isKinematic": true,
+        "linearDamping": 0,
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "restitution": 0
+      },
+      "script": {
+        "asset": "@project/assets/street/scripts/StreetEnemy.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "visual",
+            "target": 724
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "detectionRadius": 2.6,
+          "dx": -1,
+          "dz": 0,
+          "range": 1.5,
+          "speed": 3.2,
+          "time": -0.74,
+          "warningEnabled": true
+        }
+      }
+    },
+    {
+      "id": 724,
+      "name": "Queued customer",
+      "active": true,
+      "parent": 723,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/street/models/StreetEnemy.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 725,
+      "name": "Bump into a customer",
+      "active": true,
+      "parent": 723,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.48,
+          0.47,
+          0.48
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "enemy_contact",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 726,
+      "name": "Customer in the canal market",
+      "active": true,
+      "parent": 0,
+      "tag": "outlet_customer",
+      "transform": {
+        "translation": [
+          28.3,
+          0.67,
+          29.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/EnemyWindup.wav",
+        "loop": false,
+        "maxDistance": 15,
+        "minDistance": 3,
+        "playOnStart": false,
+        "spatial": true,
+        "volume": 0.55
+      },
+      "collider": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.43,
+          0.48,
+          0.43
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "rigidBody": {
+        "angularDamping": 0,
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "enabled": true,
+        "freezeRotation": [
+          false,
+          false,
+          false
+        ],
+        "friction": 0.5,
+        "gravityFactor": 0,
+        "isKinematic": true,
+        "linearDamping": 0,
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "restitution": 0
+      },
+      "script": {
+        "asset": "@project/assets/street/scripts/StreetEnemy.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "visual",
+            "target": 727
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "detectionRadius": 2.6,
+          "dx": -1,
+          "dz": 0,
+          "range": 1.5,
+          "speed": 3.2,
+          "time": -1.1099999999999999,
+          "warningEnabled": true
+        }
+      }
+    },
+    {
+      "id": 727,
+      "name": "Queued customer",
+      "active": true,
+      "parent": 726,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/street/models/StreetEnemy.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 728,
+      "name": "Bump into a customer",
+      "active": true,
+      "parent": 726,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.48,
+          0.47,
+          0.48
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "enemy_contact",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 729,
+      "name": "Customer in the canal market",
+      "active": true,
+      "parent": 0,
+      "tag": "outlet_customer",
+      "transform": {
+        "translation": [
+          -22.4,
+          0.67,
+          69.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "audioSource": {
+        "clip": "@project/assets/street/audio/EnemyWindup.wav",
+        "loop": false,
+        "maxDistance": 15,
+        "minDistance": 3,
+        "playOnStart": false,
+        "spatial": true,
+        "volume": 0.55
+      },
+      "collider": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.43,
+          0.48,
+          0.43
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "rigidBody": {
+        "angularDamping": 0,
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "enabled": true,
+        "freezeRotation": [
+          false,
+          false,
+          false
+        ],
+        "friction": 0.5,
+        "gravityFactor": 0,
+        "isKinematic": true,
+        "linearDamping": 0,
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "restitution": 0
+      },
+      "script": {
+        "asset": "@project/assets/street/scripts/StreetEnemy.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "visual",
+            "target": 730
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "detectionRadius": 2.6,
+          "dx": 0,
+          "dz": 1,
+          "range": 1.5,
+          "speed": 3.2,
+          "time": -1.48,
+          "warningEnabled": true
+        }
+      }
+    },
+    {
+      "id": 730,
+      "name": "Queued customer",
+      "active": true,
+      "parent": 729,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/street/models/StreetEnemy.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 731,
+      "name": "Bump into a customer",
+      "active": true,
+      "parent": 729,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.48,
+          0.47,
+          0.48
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "enemy_contact",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 732,
+      "name": "Pottery display step",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          21.7,
+          0,
+          21.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.58,
+          0.48,
+          0.72
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PotteryDeliveryCrate.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1,
+          0.5,
+          1
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 733,
+      "name": "Raised pottery display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          24.6,
+          0,
+          20.85
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.08,
+          1.03,
+          1.05
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/PotteryDeliveryCrate.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1,
+          0.5,
+          1
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 734,
+      "name": "Low flower display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          34.95,
+          0,
+          59.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/FloristLowStep.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.225,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.69,
+          0.225,
+          0.54
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 735,
+      "name": "Middle flower display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          33.15,
+          0,
+          59.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/FloristMiddleStep.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.48,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.77,
+          0.48,
+          0.67
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 736,
+      "name": "Window flower display",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          31.15,
+          0,
+          60.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/FloristWindowStage.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.98,
+          0.78,
+          0.82
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 737,
+      "name": "屋台のゲート",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          18
+        ],
+        "rotation": [
+          0,
+          0.0,
+          0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/ArcadeGate.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          1.73,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.42,
+          1.73,
+          0.31
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 738,
+      "name": "屋台のスタンプ台",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          4.3,
+          0,
+          13.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.64,
+          0.64,
+          0.64
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/StampDesk.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 739,
+      "name": "屋台のスタンプ",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          4.3,
+          0.72,
+          13.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.92,
+          0.4,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 737
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 197
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "stamp_collected",
+            "once": true,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 26
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "enable",
+            "scene": "",
+            "target": 742
+          }
+        ]
+      }
+    },
+    {
+      "id": 740,
+      "name": "陶器店のゲート",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          31,
+          0,
+          25
+        ],
+        "rotation": [
+          0,
+          0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/ArcadeGate.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          1.73,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.42,
+          1.73,
+          0.31
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 741,
+      "name": "陶器店のスタンプ台",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          24.7,
+          0.92,
+          20.85
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.64,
+          0.64,
+          0.64
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/StampDesk.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 742,
+      "name": "陶器店のスタンプ",
+      "active": false,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          24.7,
+          1.64,
+          20.85
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.92,
+          0.4,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 740
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 197
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "stamp_collected",
+            "once": true,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 26
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "enable",
+            "scene": "",
+            "target": 745
+          }
+        ]
+      }
+    },
+    {
+      "id": 743,
+      "name": "花屋のゲート",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          24,
+          0,
+          56
+        ],
+        "rotation": [
+          0,
+          -0.7071067811865476,
+          0,
+          0.7071067811865476
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/ArcadeGate.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          1.73,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.42,
+          1.73,
+          0.31
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 744,
+      "name": "花屋のスタンプ台",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          31.15,
+          1.56,
+          60.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.64,
+          0.64,
+          0.64
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/StampDesk.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      }
+    },
+    {
+      "id": 745,
+      "name": "花屋のスタンプ",
+      "active": false,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          31.15,
+          2.3,
+          60.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.92,
+          0.4,
+          0.85
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 743
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 197
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "stamp_collected",
+            "once": true,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 26
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "enable",
+            "scene": "",
+            "target": 748
+          }
+        ]
+      }
+    },
+    {
+      "id": 746,
+      "name": "Canal clock courtyard",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9,
+          0,
+          122.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/ClockCourtyard.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          -0.18,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          10,
+          0.18,
+          8
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 747,
+      "name": "Canal clock tower",
+      "active": true,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9,
+          0,
+          126.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mesh": {
+        "model": "@project/assets/outlet/models/OutletClockTower.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "collider": {
+        "center": [
+          0,
+          15,
+          0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          5.2,
+          15,
+          3.4
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      }
+    },
+    {
+      "id": 748,
+      "name": "Deliver the stamps at the clock tower",
+      "active": false,
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "translation": [
+          9,
+          0.85,
+          121.9
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          4.0,
+          1.05,
+          0.68
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 197
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 24
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 129
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "enable",
+            "scene": "",
+            "target": 30
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": true,
+            "operation": "pauseGame",
+            "scene": "",
+            "target": 0
+          }
+        ]
+      }
+    }
+  ]
+}
