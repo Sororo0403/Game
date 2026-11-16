@@ -1239,6 +1239,109 @@
           2.0999999046325684,
           0.9700000286102295
         ]
+      },
+      "transformAnimation": {
+        "interpolation": "linear",
+        "keys": [
+          {
+            "rotation": [
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 0.0,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              0.7071067811865476,
+              0.7071067811865476
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 0.75,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              1.0,
+              6.123233995736766e-17
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 1.5,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              0.7071067811865476,
+              -0.7071067811865475
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 2.25,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              1.2246467991473532e-16,
+              -1.0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 3.0,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "mode": "loop",
+        "playOnStart": true,
+        "speed": 0.762
       }
     },
     {
@@ -1319,6 +1422,109 @@
           2.0999999046325684,
           9.470000267028809
         ]
+      },
+      "transformAnimation": {
+        "interpolation": "linear",
+        "keys": [
+          {
+            "rotation": [
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 0.0,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              0.7071067811865476,
+              0.7071067811865476
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 0.75,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              1.0,
+              6.123233995736766e-17
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 1.5,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              0.7071067811865476,
+              -0.7071067811865475
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 2.25,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0,
+              1.2246467991473532e-16,
+              -1.0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 3.0,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "mode": "loop",
+        "playOnStart": true,
+        "speed": 0.61
       }
     },
     {
@@ -2391,29 +2597,7 @@
         "radius": 0.5,
         "shape": "Box"
       },
-      "colorTint": {
-        "color": [
-          0.8999999761581421,
-          0.6700000166893005,
-          0.20000000298023224
-        ]
-      },
       "id": 69,
-      "mesh": {
-        "model": "resources/editor/models/box.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
-          0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
-          1.0
-        ],
-        "visible": true
-      },
       "name": "Player",
       "parent": 0,
       "respawn": {
@@ -2443,12 +2627,26 @@
           0.5199999809265137,
           1.5
         ]
+      },
+      "audioListener": {},
+      "script": {
+        "asset": "@project/assets/park/scripts/ParkHeroFacing.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "visual",
+            "target": 94
+          }
+        ],
+        "scenes": [],
+        "state": {}
       }
     },
     {
       "active": true,
       "camera": {
-        "farClip": 100.0,
+        "farClip": 150.0,
         "nearClip": 0.10000000149011612,
         "primary": true,
         "verticalFovDegrees": 45.0
@@ -2586,30 +2784,30 @@
       "active": true,
       "directionalLight": {
         "color": [
-          1.0,
-          1.0,
-          1.0
+          1,
+          0.93,
+          0.86
         ],
-        "intensity": 0.8999999761581421,
+        "intensity": 1.1,
         "shadows": {
-          "bias": 0.0005000000237487257,
-          "enabled": false,
-          "extent": 30.0,
-          "normalBias": 0.019999999552965164,
-          "resolution": 1024,
-          "strength": 0.800000011920929
+          "bias": 0.00019999999494757503,
+          "enabled": true,
+          "extent": 36,
+          "normalBias": 0.02500000037252903,
+          "resolution": 2048,
+          "strength": 0.63
         }
       },
       "id": 72,
-      "name": "Directional Light",
+      "name": "Skywind Sun",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0.2798481285572052,
-          0.36470523476600647,
-          -0.1159169003367424,
-          0.8804762363433838
+          0.3760794699192047,
+          -0.46904659271240234,
+          0.23055104911327362,
+          0.7651181221008301
         ],
         "scale": [
           1.0,
@@ -4302,8 +4500,264 @@
           }
         ]
       }
+    },
+    {
+      "active": true,
+      "id": 94,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroBody.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Hero Body",
+      "parent": 69,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          3.125000069849195,
+          2.0,
+          3.125000069849195
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 95,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroEyes.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0,
+          0
+        ],
+        "uvScale": [
+          1,
+          1
+        ],
+        "visible": true
+      },
+      "name": "Hero Eyes",
+      "parent": 94,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          -0.07,
+          0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 96,
+      "mesh": {
+        "model": "@project/assets/skywind/models/RisingAirRibbons.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Updraft ribbons",
+      "parent": 7,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0.0,
+          2.0999999046325684,
+          4.099999904632568
+        ]
+      },
+      "transformAnimation": {
+        "interpolation": "linear",
+        "keys": [
+          {
+            "rotation": [
+              0,
+              0.0,
+              0,
+              1.0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 0.0,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0.7071067811865476,
+              0,
+              0.7071067811865476
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 0.75,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              1.0,
+              0,
+              6.123233995736766e-17
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 1.5,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              0.7071067811865476,
+              0,
+              -0.7071067811865475
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 2.25,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "rotation": [
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1.0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "seconds": 3.0,
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "mode": "loop",
+        "playOnStart": true,
+        "speed": 0.65
+      }
     }
   ],
   "projectRoot": "..",
-  "version": 83
+  "version": 83,
+  "fog": {
+    "color": [
+      0.74,
+      0.88,
+      0.95
+    ],
+    "enabled": true,
+    "end": 119,
+    "start": 28,
+    "strength": 0.73
+  },
+  "lighting": {
+    "ambient": 0.55,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "direction": [
+      1.0,
+      -2.0,
+      1.0
+    ],
+    "intensity": 0.800000011920929,
+    "shadows": {
+      "bias": 0.0005000000237487257,
+      "enabled": false,
+      "extent": 30.0,
+      "normalBias": 0.019999999552965164,
+      "resolution": 1024,
+      "strength": 0.800000011920929
+    }
+  }
 }
