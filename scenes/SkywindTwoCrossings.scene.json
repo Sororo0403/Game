@@ -1,0 +1,2629 @@
+{
+  "format": "EngineScene",
+  "objects": [
+    {
+      "active": true,
+      "id": 1,
+      "name": "Start",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.0,
+          0.30000001192092896,
+          3.0
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 2,
+      "name": "Starting Island Collider",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.30000001192092896,
+          3.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 3,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Starting Island",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.5384615659713745,
+          0.800000011920929,
+          2.027027130126953
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 4,
+      "name": "Player Spawn",
+      "parent": 1,
+      "tag": "stage-spawn",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 5,
+      "name": "Route Sign",
+      "parent": 1,
+      "tag": "stage-decor:roadside",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -2.0,
+          0.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 6,
+      "name": "out",
+      "parent": 1,
+      "tag": "stage-exit:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          6.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 7,
+      "name": "Updraft",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          6.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 8,
+      "name": "in",
+      "parent": 7,
+      "tag": "stage-entry:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.0,
+          0.30000001192092896,
+          1.5
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 9,
+      "name": "Lower Launch Collider",
+      "parent": 7,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.30000001192092896,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 10,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Lower Launch",
+      "parent": 7,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.5384615659713745,
+          0.800000011920929,
+          1.0135135650634766
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.9000000953674316,
+          0.30000001192092896,
+          2.5
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 11,
+      "name": "High Landing Collider",
+      "parent": 7,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          2.700000047683716,
+          7.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 12,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "High Landing",
+      "parent": 7,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.4871795177459717,
+          0.800000011920929,
+          1.6891891956329346
+        ],
+        "translation": [
+          1.0,
+          3.0,
+          7.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 13,
+      "name": "Rising Wind",
+      "parent": 7,
+      "script": {
+        "asset": "",
+        "enabled": false,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "airborneOnly": false,
+          "velocity": [
+            0,
+            10,
+            0
+          ]
+        }
+      },
+      "tag": "stage-wind",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.7999999523162842,
+          3.9000000953674316,
+          2.450000047683716
+        ],
+        "translation": [
+          0.0,
+          2.0999999046325684,
+          4.099999904632568
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 14,
+      "name": "Wind Entrance Flag",
+      "parent": 7,
+      "tag": "stage-decor:wind",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -2.200000047683716,
+          0.0,
+          2.299999952316284
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 15,
+      "name": "High Landing Flag",
+      "parent": 7,
+      "tag": "stage-decor:landing",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.700000047683716,
+          3.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 16,
+      "name": "out",
+      "parent": 7,
+      "tag": "stage-exit:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          3.0,
+          10.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 17,
+      "name": "FirstCrosswind",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          3.0,
+          16.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 18,
+      "name": "in",
+      "parent": 17,
+      "tag": "stage-entry:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.9000000953674316,
+          0.30000001192092896,
+          1.5
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 19,
+      "name": "Crosswind Takeoff Collider",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.30000001192092896,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 20,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crosswind Takeoff",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.4871795177459717,
+          0.800000011920929,
+          1.0135135650634766
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.549999952316284,
+          0.30000001192092896,
+          2.450000047683716
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 21,
+      "name": "Crosswind Landing Collider",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.800000011920929,
+          -0.30000001192092896,
+          7.550000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 22,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crosswind Landing",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.307692289352417,
+          0.800000011920929,
+          1.6554054021835327
+        ],
+        "translation": [
+          0.800000011920929,
+          0.0,
+          7.550000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 23,
+      "name": "Side Current",
+      "parent": 17,
+      "script": {
+        "asset": "",
+        "enabled": false,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "airborneOnly": true,
+          "velocity": [
+            2.2,
+            0,
+            0
+          ]
+        }
+      },
+      "tag": "stage-wind",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.5999999046325684,
+          2.9000000953674316,
+          1.7999999523162842
+        ],
+        "translation": [
+          0.0,
+          1.2999999523162842,
+          4.099999904632568
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 24,
+      "name": "Wind Indicator",
+      "parent": 17,
+      "tag": "stage-decor:wind",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.0999999046325684,
+          0.0,
+          2.4000000953674316
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 25,
+      "name": "Landing Flag",
+      "parent": 17,
+      "tag": "stage-decor:landing",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.25,
+          0.0,
+          6.199999809265137
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 26,
+      "name": "out",
+      "parent": 17,
+      "tag": "stage-exit:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.800000011920929,
+          0.0,
+          10.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 27,
+      "name": "Windmills",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.7999999523162842,
+          3.0,
+          26.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 28,
+      "name": "in",
+      "parent": 27,
+      "tag": "stage-entry:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.799999952316284,
+          0.30000001192092896,
+          2.0
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 29,
+      "name": "First Mill Island Collider",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.30000001192092896,
+          2.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 30,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "First Mill Island",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.9487179517745972,
+          0.800000011920929,
+          1.3513513803482056
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.9000000953674316,
+          0.30000001192092896,
+          1.75
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 31,
+      "name": "Relay Island Collider",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.6000000238418579,
+          -0.30000001192092896,
+          6.25
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 32,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Relay Island",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.4871795177459717,
+          0.800000011920929,
+          1.1824324131011963
+        ],
+        "translation": [
+          0.6000000238418579,
+          0.0,
+          6.25
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.799999952316284,
+          0.30000001192092896,
+          1.75
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 33,
+      "name": "Second Mill Island Collider",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          -0.30000001192092896,
+          10.25
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 34,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Second Mill Island",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.9487179517745972,
+          0.800000011920929,
+          1.1824324131011963
+        ],
+        "translation": [
+          1.0,
+          0.0,
+          10.25
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 35,
+      "mesh": {
+        "model": "@project/assets/skywind/models/SkyMill.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "First Windmill",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6200000047683716,
+          0.6200000047683716,
+          0.6200000047683716
+        ],
+        "translation": [
+          2.700000047683716,
+          0.0,
+          1.7999999523162842
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 36,
+      "mesh": {
+        "model": "@project/assets/skywind/models/ClothSails.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "First Mill Sails",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6200000047683716,
+          0.6200000047683716,
+          0.6200000047683716
+        ],
+        "translation": [
+          2.700000047683716,
+          2.0999999046325684,
+          0.9700000286102295
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 37,
+      "mesh": {
+        "model": "@project/assets/skywind/models/SkyMill.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Second Windmill",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6200000047683716,
+          0.6200000047683716,
+          0.6200000047683716
+        ],
+        "translation": [
+          -1.7000000476837158,
+          0.0,
+          10.300000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 38,
+      "mesh": {
+        "model": "@project/assets/skywind/models/ClothSails.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Second Mill Sails",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6200000047683716,
+          0.6200000047683716,
+          0.6200000047683716
+        ],
+        "translation": [
+          -1.7000000476837158,
+          2.0999999046325684,
+          9.470000267028809
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 39,
+      "name": "Relay Footing",
+      "parent": 27,
+      "tag": "stage-decor:roadside",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.4000000953674316,
+          0.0,
+          6.199999809265137
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 40,
+      "name": "out",
+      "parent": 27,
+      "tag": "stage-exit:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          0.0,
+          12.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 41,
+      "name": "FinalCrosswind",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.799999952316284,
+          3.0,
+          38.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 42,
+      "name": "in",
+      "parent": 41,
+      "tag": "stage-entry:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.9000000953674316,
+          0.30000001192092896,
+          1.5
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 43,
+      "name": "Crosswind Takeoff Collider",
+      "parent": 41,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.30000001192092896,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 44,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crosswind Takeoff",
+      "parent": 41,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.4871795177459717,
+          0.800000011920929,
+          1.0135135650634766
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.549999952316284,
+          0.30000001192092896,
+          2.450000047683716
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 45,
+      "name": "Crosswind Landing Collider",
+      "parent": 41,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.800000011920929,
+          -0.30000001192092896,
+          7.550000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 46,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crosswind Landing",
+      "parent": 41,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.307692289352417,
+          0.800000011920929,
+          1.6554054021835327
+        ],
+        "translation": [
+          0.800000011920929,
+          0.0,
+          7.550000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 47,
+      "name": "Side Current",
+      "parent": 41,
+      "script": {
+        "asset": "",
+        "enabled": false,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "airborneOnly": true,
+          "velocity": [
+            2.2,
+            0,
+            0
+          ]
+        }
+      },
+      "tag": "stage-wind",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.5999999046325684,
+          2.9000000953674316,
+          1.7999999523162842
+        ],
+        "translation": [
+          0.0,
+          1.2999999523162842,
+          4.099999904632568
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 48,
+      "name": "Wind Indicator",
+      "parent": 41,
+      "tag": "stage-decor:wind",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.0999999046325684,
+          0.0,
+          2.4000000953674316
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 49,
+      "name": "Landing Flag",
+      "parent": 41,
+      "tag": "stage-decor:landing",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.25,
+          0.0,
+          6.199999809265137
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 50,
+      "name": "out",
+      "parent": 41,
+      "tag": "stage-exit:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.800000011920929,
+          0.0,
+          10.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 51,
+      "name": "Goal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          3.5999999046325684,
+          3.0,
+          48.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 52,
+      "name": "in",
+      "parent": 51,
+      "tag": "stage-entry:walk",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.5,
+          0.30000001192092896,
+          3.0
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 53,
+      "name": "Finish Island Collider",
+      "parent": 51,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.30000001192092896,
+          3.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 54,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland02.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Finish Island",
+      "parent": 51,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.7948718070983887,
+          0.800000011920929,
+          2.027027130126953
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 55,
+      "mesh": {
+        "model": "@project/assets/skywind/models/CloudBellArch.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Finish Bell",
+      "parent": 51,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.8299999833106995,
+          0.8299999833106995,
+          0.8299999833106995
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          3.799999952316284
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 56,
+      "name": "Finish",
+      "parent": 51,
+      "tag": "stage-finish",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          3.799999952316284
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 57,
+      "name": "Left Finish Flag",
+      "parent": 51,
+      "tag": "stage-decor:landing",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -2.549999952316284,
+          0.0,
+          3.799999952316284
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 58,
+      "name": "Right Finish Flag",
+      "parent": 51,
+      "tag": "stage-decor:landing",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.549999952316284,
+          0.0,
+          3.799999952316284
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 59,
+      "mesh": {
+        "model": "@project/assets/skywind/models/WindInlay.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "WindInlay",
+      "parent": 5,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6000000238418579,
+          0.6000000238418579,
+          0.6000000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 60,
+      "mesh": {
+        "model": "@project/assets/skywind/models/CrosswindWindsock.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "CrosswindWindsock",
+      "parent": 14,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.7071067690849304,
+          0.0,
+          0.7071067094802856
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 61,
+      "mesh": {
+        "model": "@project/assets/skywind/models/LandingPennant.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "LandingPennant",
+      "parent": 15,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 62,
+      "mesh": {
+        "model": "@project/assets/skywind/models/CrosswindWindsock.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "CrosswindWindsock",
+      "parent": 24,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.7071067690849304,
+          0.0,
+          0.7071067094802856
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 63,
+      "mesh": {
+        "model": "@project/assets/skywind/models/LandingPennant.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "LandingPennant",
+      "parent": 25,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 64,
+      "mesh": {
+        "model": "@project/assets/skywind/models/WindInlay.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "WindInlay",
+      "parent": 39,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6000000238418579,
+          0.6000000238418579,
+          0.6000000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 65,
+      "mesh": {
+        "model": "@project/assets/skywind/models/CrosswindWindsock.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "CrosswindWindsock",
+      "parent": 48,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.7071067690849304,
+          0.0,
+          0.7071067094802856
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 66,
+      "mesh": {
+        "model": "@project/assets/skywind/models/LandingPennant.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "LandingPennant",
+      "parent": 49,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 67,
+      "mesh": {
+        "model": "@project/assets/skywind/models/LandingPennant.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "LandingPennant",
+      "parent": 57,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 68,
+      "mesh": {
+        "model": "@project/assets/skywind/models/LandingPennant.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "LandingPennant",
+      "parent": 58,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "character": {
+        "airFloatDelay": 0.25,
+        "airFloatDuration": 0.8500000238418579,
+        "coyoteTime": 0.07999999821186066,
+        "gravity": 20.0,
+        "groundSnapDistance": 0.11999999731779099,
+        "inputEnabled": true,
+        "jumpBufferTime": 0.11999999731779099,
+        "jumpSpeed": 7.5,
+        "moveSpeed": 4.599999904632568,
+        "stepHeight": 0.36000001430511475,
+        "terminalSpeed": 30.0
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "colorTint": {
+        "color": [
+          0.8999999761581421,
+          0.6700000166893005,
+          0.20000000298023224
+        ]
+      },
+      "id": 69,
+      "mesh": {
+        "model": "resources/editor/models/box.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Player",
+      "parent": 0,
+      "respawn": {
+        "minimumY": -8.300000190734863,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "useStartPosition": true
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          0.3199999928474426,
+          0.5,
+          0.3199999928474426
+        ],
+        "translation": [
+          0.0,
+          0.5199999809265137,
+          1.5
+        ]
+      }
+    },
+    {
+      "active": true,
+      "camera": {
+        "farClip": 100.0,
+        "nearClip": 0.10000000149011612,
+        "primary": true,
+        "verticalFovDegrees": 45.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.20000000298023224,
+        "lookOffset": [
+          0.0,
+          1.0,
+          3.0
+        ],
+        "offset": [
+          0.0,
+          4.199999809265137,
+          -7.5
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 100.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 0.5,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.20000000298023224,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 0.15000000596046448
+        },
+        "smoothing": 8.0,
+        "target": 69
+      },
+      "id": 70,
+      "name": "Follow Camera",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 71,
+      "name": "Stage Flow Airflow",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/skywind/scripts/StagePlanAirflow.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "wind_1",
+            "target": 13
+          },
+          {
+            "name": "wind_2",
+            "target": 23
+          },
+          {
+            "name": "wind_3",
+            "target": 47
+          },
+          {
+            "name": "player",
+            "target": 69
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "fields": [
+            {
+              "airborneOnly": false,
+              "reference": "wind_1",
+              "velocity": [
+                0.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "airborneOnly": true,
+              "reference": "wind_2",
+              "velocity": [
+                2.200000047683716,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "airborneOnly": true,
+              "reference": "wind_3",
+              "velocity": [
+                2.200000047683716,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "directionalLight": {
+        "color": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "intensity": 0.8999999761581421,
+        "shadows": {
+          "bias": 0.0005000000237487257,
+          "enabled": false,
+          "extent": 30.0,
+          "normalBias": 0.019999999552965164,
+          "resolution": 1024,
+          "strength": 0.800000011920929
+        }
+      },
+      "id": 72,
+      "name": "Directional Light",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.2798481285572052,
+          0.36470523476600647,
+          -0.1159169003367424,
+          0.8804762363433838
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "projectRoot": "..",
+  "version": 83
+}
