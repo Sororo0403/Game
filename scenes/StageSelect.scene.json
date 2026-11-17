@@ -1231,11 +1231,11 @@
         ],
         "position": [
           170,
-          581
+          610
         ],
         "sizeDelta": [
           940,
-          47
+          34
         ]
       },
       "text": {
@@ -1317,6 +1317,14 @@
           {
             "name": "card_wind",
             "target": 43
+          },
+          {
+            "name": "extra_canal",
+            "target": 55
+          },
+          {
+            "name": "extra_relay",
+            "target": 56
           }
         ],
         "state": {
@@ -2132,7 +2140,7 @@
         ],
         "position": [
           220,
-          651
+          657
         ],
         "sizeDelta": [
           840,
@@ -2141,7 +2149,7 @@
       },
       "text": {
         "enabled": true,
-        "value": "クリックで決定　　← →／Lスティックで選ぶ　Enter／Aで決定",
+        "value": "方向キー／Lスティックで選ぶ　　Enter／A／クリックで決定",
         "fontFamily": "UD Digi Kyokasho NK",
         "fontSize": 17,
         "bold": false,
@@ -2619,6 +2627,296 @@
             "target": 36
           }
         ]
+      }
+    },
+    {
+      "id": 55,
+      "name": "運河の商店街 ボタン",
+      "active": false,
+      "parent": 26,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0,
+          0
+        ],
+        "anchorMax": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          482,
+          567
+        ],
+        "sizeDelta": [
+          316,
+          36
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "texture": "@project/assets/select/textures/WoodenTicket.png",
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "raycastTarget": false,
+        "preserveAspect": false,
+        "fillAmount": 1,
+        "fillOrigin": "left"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "initialSelection": false,
+        "normalColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          0.94,
+          0.84,
+          1
+        ],
+        "pressedColor": [
+          0.91,
+          0.8,
+          0.63,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "loadScene",
+            "scene": "@project/scenes/CanalMarket.scene.json",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonFocus",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "canal",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
+      },
+      "text": {
+        "enabled": true,
+        "value": "運河の商店街",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 21,
+        "bold": true,
+        "color": [
+          0.21,
+          0.25,
+          0.21,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "raycastTarget": false
+      }
+    },
+    {
+      "id": 56,
+      "name": "ふたつの横風 ボタン",
+      "active": false,
+      "parent": 26,
+      "tag": "",
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rectTransform": {
+        "anchorMin": [
+          0,
+          0
+        ],
+        "anchorMax": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "position": [
+          814,
+          567
+        ],
+        "sizeDelta": [
+          316,
+          36
+        ]
+      },
+      "image": {
+        "enabled": true,
+        "texture": "@project/assets/select/textures/WoodenTicket.png",
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "raycastTarget": false,
+        "preserveAspect": false,
+        "fillAmount": 1,
+        "fillOrigin": "left"
+      },
+      "button": {
+        "enabled": true,
+        "interactable": true,
+        "navigation": true,
+        "initialSelection": false,
+        "normalColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "highlightedColor": [
+          1,
+          0.94,
+          0.84,
+          1
+        ],
+        "pressedColor": [
+          0.91,
+          0.8,
+          0.63,
+          1
+        ],
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "",
+            "once": false,
+            "operation": "loadScene",
+            "scene": "@project/scenes/SkywindTwoCrossings.scene.json",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "buttonFocus",
+            "inputAction": "",
+            "launchSpeed": 12,
+            "messageName": "relay",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
+      },
+      "text": {
+        "enabled": true,
+        "value": "ふたつの横風",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 21,
+        "bold": true,
+        "color": [
+          0.21,
+          0.25,
+          0.21,
+          1
+        ],
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "raycastTarget": false
       }
     }
   ]

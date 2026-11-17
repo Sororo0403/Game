@@ -12944,6 +12944,23 @@
             "event": "enter",
             "inputAction": "",
             "launchSpeed": 12,
+            "messageName": "course_clear",
+            "once": true,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 600
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0,
+            "clipTime": 0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12,
             "messageName": "",
             "once": true,
             "operation": "playAudio",
@@ -13007,7 +13024,7 @@
             "clipTime": 0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.1,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
@@ -26083,6 +26100,41 @@
         "scenes": [],
         "state": {
           "sourceCount": 16
+        }
+      }
+    },
+    {
+      "active": true,
+      "id": 600,
+      "name": "コースのクリア記録",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/common/scripts/RecordCourseClear.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "saveKey": "courseClearOutlet"
         }
       }
     }

@@ -93,7 +93,8 @@
     "scene": "resources/game/scene.json",
     "title": "GuruttoWorld",
     "settingsId": "gurutto-world",
-    "persistentScriptKeys": ["pushRingRecords", "volumeLevel", "backgroundMotion", "streetBestFlowers", "streetBestFullTime", "streetBestClearTime", "streetBestFullSplits", "streetBestClearSplits", "parkUnlocked", "parkBestClearTime", "parkBestFullTime", "parkBestCleanTime", "journeyBestTime", "journeyBestFullTime", "sunriseUnlocked", "sunriseBestClearTime", "sunriseBestCleanTime", "sunriseJourneyBestFullTime"],
+    "persistentScriptKeys": ["pushRingRecords",
+      "courseClearOutlet", "courseClearWind", "courseClearCanal", "courseClearRelay", "volumeLevel", "backgroundMotion", "streetBestFlowers", "streetBestFullTime", "streetBestClearTime", "streetBestFullSplits", "streetBestClearSplits", "parkUnlocked", "parkBestClearTime", "parkBestFullTime", "parkBestCleanTime", "journeyBestTime", "journeyBestFullTime", "sunriseUnlocked", "sunriseBestClearTime", "sunriseBestCleanTime", "sunriseJourneyBestFullTime"],
     "version": 11,
     "width": 1280
   },
