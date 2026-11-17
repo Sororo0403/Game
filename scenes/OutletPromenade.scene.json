@@ -25821,6 +25821,270 @@
           }
         ]
       }
+    },
+    {
+      "active": true,
+      "id": 598,
+      "name": "ゲーム音量",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/common/scripts/ApplyGameVolume.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "source1",
+            "target": 197
+          },
+          {
+            "name": "source2",
+            "target": 320
+          },
+          {
+            "name": "source3",
+            "target": 323
+          },
+          {
+            "name": "source4",
+            "target": 326
+          },
+          {
+            "name": "source5",
+            "target": 330
+          },
+          {
+            "name": "source6",
+            "target": 333
+          },
+          {
+            "name": "source7",
+            "target": 336
+          },
+          {
+            "name": "source8",
+            "target": 340
+          },
+          {
+            "name": "source9",
+            "target": 343
+          },
+          {
+            "name": "source10",
+            "target": 346
+          },
+          {
+            "name": "source11",
+            "target": 350
+          },
+          {
+            "name": "source12",
+            "target": 353
+          },
+          {
+            "name": "source13",
+            "target": 356
+          },
+          {
+            "name": "source14",
+            "target": 387
+          },
+          {
+            "name": "source15",
+            "target": 405
+          },
+          {
+            "name": "source16",
+            "target": 406
+          },
+          {
+            "name": "source17",
+            "target": 407
+          },
+          {
+            "name": "source18",
+            "target": 416
+          },
+          {
+            "name": "source19",
+            "target": 419
+          },
+          {
+            "name": "source20",
+            "target": 422
+          },
+          {
+            "name": "source21",
+            "target": 426
+          },
+          {
+            "name": "source22",
+            "target": 429
+          },
+          {
+            "name": "source23",
+            "target": 432
+          },
+          {
+            "name": "source24",
+            "target": 435
+          },
+          {
+            "name": "source25",
+            "target": 439
+          },
+          {
+            "name": "source26",
+            "target": 442
+          },
+          {
+            "name": "source27",
+            "target": 445
+          },
+          {
+            "name": "source28",
+            "target": 448
+          },
+          {
+            "name": "source29",
+            "target": 451
+          },
+          {
+            "name": "source30",
+            "target": 465
+          },
+          {
+            "name": "source31",
+            "target": 471
+          },
+          {
+            "name": "source32",
+            "target": 477
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "sourceCount": 32
+        }
+      }
+    },
+    {
+      "active": true,
+      "id": 599,
+      "name": "ゲーム音量",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/common/scripts/ApplyGameVolume.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "source1",
+            "target": 484
+          },
+          {
+            "name": "source2",
+            "target": 490
+          },
+          {
+            "name": "source3",
+            "target": 496
+          },
+          {
+            "name": "source4",
+            "target": 502
+          },
+          {
+            "name": "source5",
+            "target": 528
+          },
+          {
+            "name": "source6",
+            "target": 531
+          },
+          {
+            "name": "source7",
+            "target": 537
+          },
+          {
+            "name": "source8",
+            "target": 541
+          },
+          {
+            "name": "source9",
+            "target": 547
+          },
+          {
+            "name": "source10",
+            "target": 550
+          },
+          {
+            "name": "source11",
+            "target": 553
+          },
+          {
+            "name": "source12",
+            "target": 560
+          },
+          {
+            "name": "source13",
+            "target": 563
+          },
+          {
+            "name": "source14",
+            "target": 569
+          },
+          {
+            "name": "source15",
+            "target": 575
+          },
+          {
+            "name": "source16",
+            "target": 589
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "sourceCount": 16
+        }
+      }
     }
   ]
 }

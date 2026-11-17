@@ -10247,6 +10247,82 @@
         "baseline": "",
         "objects": []
       }
+    },
+    {
+      "active": true,
+      "id": 778,
+      "name": "ゲーム音量",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/common/scripts/ApplyGameVolume.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "source1",
+            "target": 197
+          },
+          {
+            "name": "source2",
+            "target": 405
+          },
+          {
+            "name": "source3",
+            "target": 406
+          },
+          {
+            "name": "source4",
+            "target": 407
+          },
+          {
+            "name": "source5",
+            "target": 717
+          },
+          {
+            "name": "source6",
+            "target": 720
+          },
+          {
+            "name": "source7",
+            "target": 723
+          },
+          {
+            "name": "source8",
+            "target": 726
+          },
+          {
+            "name": "source9",
+            "target": 729
+          },
+          {
+            "name": "source10",
+            "target": 772
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "sourceCount": 10
+        }
+      }
     }
   ]
 }

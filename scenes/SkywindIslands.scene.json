@@ -9631,6 +9631,46 @@
           }
         ]
       }
+    },
+    {
+      "active": true,
+      "id": 317,
+      "name": "ゲーム音量",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "script": {
+        "asset": "@project/assets/common/scripts/ApplyGameVolume.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "source1",
+            "target": 197
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "sourceCount": 1
+        }
+      }
     }
   ]
 }
