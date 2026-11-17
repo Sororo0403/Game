@@ -8868,7 +8868,7 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0.92,
+            "cameraBlendSeconds": 0.72,
             "clipTime": 0,
             "contact": "character",
             "contactTag": "",
@@ -8912,7 +8912,7 @@
         "verticalFovDegrees": 66
       },
       "id": 750,
-      "name": "Clock tower result camera",
+      "name": "Player clear camera",
       "parent": 0,
       "tag": "",
       "transform": {
@@ -8966,6 +8966,14 @@
           {
             "name": "player",
             "target": 1
+          },
+          {
+            "name": "camera",
+            "target": 750
+          },
+          {
+            "name": "visual",
+            "target": 2
           }
         ],
         "scenes": [],

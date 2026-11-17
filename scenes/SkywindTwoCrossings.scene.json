@@ -4126,7 +4126,7 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0.92,
+            "cameraBlendSeconds": 0.72,
             "clipTime": 0,
             "contact": "character",
             "contactTag": "",
@@ -4777,7 +4777,7 @@
         "verticalFovDegrees": 51
       },
       "id": 106,
-      "name": "Wind relay result camera",
+      "name": "Player clear camera",
       "parent": 0,
       "tag": "",
       "transform": {
@@ -4869,6 +4869,14 @@
           {
             "name": "wind",
             "target": 111
+          },
+          {
+            "name": "camera",
+            "target": 106
+          },
+          {
+            "name": "visual",
+            "target": 94
           }
         ],
         "scenes": [],
