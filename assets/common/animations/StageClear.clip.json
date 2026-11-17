@@ -6,24 +6,33 @@
     "tracks": [
       {
         "target": 1,
-        "property": "translation",
+        "property": "opacity",
         "interpolation": "smooth",
         "keys": [
           {
             "time": 0,
             "value": [
-              15.6,
-              7.1,
-              111.0,
+              0,
+              0,
+              0,
               0
             ]
           },
           {
-            "time": 1.68,
+            "time": 0.42,
             "value": [
-              31.5,
-              14,
-              94.5,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 0.87,
+            "value": [
+              1,
+              0,
+              0,
               0
             ]
           }
@@ -31,66 +40,100 @@
       },
       {
         "target": 1,
-        "property": "rotation",
-        "interpolation": "smooth",
-        "keys": [
-          {
-            "time": 0,
-            "value": [
-              -0.007010084018576659,
-              -0.2549225205050736,
-              -0.001848138261649656,
-              0.9669343057552351
-            ]
-          },
-          {
-            "time": 1.68,
-            "value": [
-              0.04773987389616183,
-              -0.48404587965620605,
-              0.026459712512792888,
-              0.8733386367509275
-            ]
-          }
-        ]
-      },
-      {
-        "target": 2,
         "property": "position",
         "interpolation": "smooth",
         "keys": [
           {
             "time": 0,
             "value": [
-              60,
-              48,
+              62,
+              -149,
               0,
               0
             ]
           },
           {
-            "time": 0.22,
+            "time": 0.42,
             "value": [
-              60,
-              48,
+              62,
+              -149,
               0,
               0
             ]
           },
           {
-            "time": 0.305,
+            "time": 0.87,
             "value": [
-              60,
-              73,
+              62,
+              -166,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "target": 2,
+        "property": "opacity",
+        "interpolation": "smooth",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              0,
+              0,
               0,
               0
             ]
           },
           {
-            "time": 0.41000000000000003,
+            "time": 0.55,
             "value": [
-              60,
-              66,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 1.0,
+            "value": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "target": 2,
+        "property": "sizeDelta",
+        "interpolation": "smooth",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              2,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 0.55,
+            "value": [
+              2,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 1.0,
+            "value": [
+              84,
+              4,
               0,
               0
             ]
@@ -99,84 +142,32 @@
       },
       {
         "target": 3,
-        "property": "position",
+        "property": "opacity",
         "interpolation": "smooth",
         "keys": [
           {
             "time": 0,
             "value": [
-              192,
-              48,
+              0,
+              0,
               0,
               0
             ]
           },
           {
-            "time": 0.5,
+            "time": 0.41,
             "value": [
-              192,
-              48,
+              0,
+              0,
               0,
               0
             ]
           },
           {
-            "time": 0.585,
+            "time": 0.74,
             "value": [
-              192,
-              73,
+              0.74,
               0,
-              0
-            ]
-          },
-          {
-            "time": 0.69,
-            "value": [
-              192,
-              66,
-              0,
-              0
-            ]
-          }
-        ]
-      },
-      {
-        "target": 4,
-        "property": "position",
-        "interpolation": "smooth",
-        "keys": [
-          {
-            "time": 0,
-            "value": [
-              324,
-              48,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.78,
-            "value": [
-              324,
-              48,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.865,
-            "value": [
-              324,
-              73,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.97,
-            "value": [
-              324,
-              66,
               0,
               0
             ]
