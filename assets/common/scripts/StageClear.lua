@@ -15,10 +15,11 @@ local stretch_keys = {
     { 1.48, 1.00 },
 }
 
-local function frame_player(self, player)
+local function frame_player(self, state, player)
     local camera = self:reference("camera")
     local x, y, z = player:get_position()
-    camera:set_position(x + camera_offset.x, y + camera_offset.y, z + camera_offset.z)
+    camera:set_position(x + (state.cameraOffsetX or camera_offset.x),
+        y + camera_offset.y, z + (state.cameraOffsetZ or camera_offset.z))
     camera:look_at(x, y - 0.29, z)
 end
 
@@ -54,9 +55,9 @@ return {
         local player = self:reference("player")
         player:set_character_input_enabled(false)
         self:reference("camera"):set_camera_fov(clear_camera_fov)
-        frame_player(self, player)
+        frame_player(self, state, player)
 
-        local yaw = math.atan(camera_offset.x, camera_offset.z)
+        local yaw = math.atan(state.cameraOffsetX or camera_offset.x, state.cameraOffsetZ or camera_offset.z)
         local visual = self:reference("visual")
         visual:set_rotation(0, math.sin(yaw / 2), 0, math.cos(yaw / 2))
         local x, y, z = visual:get_local_position()
@@ -75,7 +76,7 @@ return {
 
     update = function(self, state, seconds, input)
         if state.cleared then
-            frame_player(self, self:reference("player"))
+            frame_player(self, state, self:reference("player"))
         end
 
         local pose = state.jump
