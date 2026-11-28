@@ -1,3 +1,14 @@
+local function move_with_wind(player, dx, dy, dz)
+    if dx == 0 and dy == 0 and dz == 0 then
+        return
+    end
+
+    local hit, fraction = scene.cast_collider(player, dx, dy, dz)
+    local step = hit and fraction or 1
+    local x, y, z = player:get_position()
+    player:set_position(x + dx * step, y + dy * step, z + dz * step)
+end
+
 return {
     update = function(self, state, seconds, input)
         if not input.character then
@@ -25,7 +36,9 @@ return {
             end
         end
 
-        player:set_character_airflow(wx, wy, wz)
+        -- Sweep lift separately so a floor contact cannot block horizontal wind.
+        move_with_wind(player, 0, wy * seconds, 0)
+        move_with_wind(player, wx * seconds, 0, wz * seconds)
         local current = activeField and activeField.reference or ""
         if state.lastField ~= current then
             state.lastField = current
