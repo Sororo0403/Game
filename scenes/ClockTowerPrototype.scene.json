@@ -6,7 +6,13 @@
       "character": {
         "coyoteTime": 0.07999999821186066,
         "gravity": 20.0,
+        "gravityDirection": [
+          0.0,
+          -1.0,
+          0.0
+        ],
         "groundSnapDistance": 0.11999999731779099,
+        "inputEnabled": true,
         "jumpBufferTime": 0.11999999731779099,
         "jumpSpeed": 7.0,
         "moveSpeed": 5.0,
@@ -37,13 +43,15 @@
       "name": "Player",
       "parent": 0,
       "respawn": {
-        "minimumY": -4.0,
+        "axis": "Y",
         "position": [
           0.0,
           0.0,
           0.0
         ],
-        "useStartPosition": true
+        "threshold": -4.0,
+        "useStartPosition": true,
+        "whenAbove": false
       },
       "tag": "",
       "transform": {
@@ -1360,6 +1368,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2881,6 +2890,7 @@
           24.0,
           16.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
@@ -2897,6 +2907,7 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
         "fontSize": 28.0,
         "raycastTarget": false,
@@ -2944,6 +2955,7 @@
           24.0,
           52.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
@@ -2960,6 +2972,7 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
         "fontSize": 21.0,
         "raycastTarget": false,
@@ -3007,6 +3020,7 @@
           24.0,
           84.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
@@ -3023,6 +3037,7 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
         "fontSize": 22.0,
         "raycastTarget": false,
@@ -3070,6 +3085,7 @@
           24.0,
           84.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
@@ -3086,6 +3102,7 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
         "fontSize": 22.0,
         "raycastTarget": false,
@@ -3133,6 +3150,7 @@
           24.0,
           84.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
@@ -3149,6 +3167,7 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
         "fontSize": 26.0,
         "raycastTarget": false,
@@ -3223,6 +3242,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3239,6 +3259,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3304,6 +3325,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3320,6 +3342,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3336,6 +3359,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3352,6 +3376,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3368,6 +3393,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3590,5 +3616,5 @@
     }
   ],
   "projectRoot": "..",
-  "version": 69
+  "version": 89
 }

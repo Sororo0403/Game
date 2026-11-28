@@ -1,5 +1,38 @@
 {
+  "fog": {
+    "color": [
+      0.7400000095367432,
+      0.8799999952316284,
+      0.949999988079071
+    ],
+    "enabled": true,
+    "end": 119.0,
+    "start": 28.0,
+    "strength": 0.7300000190734863
+  },
   "format": "EngineScene",
+  "lighting": {
+    "ambient": 0.550000011920929,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "direction": [
+      1.0,
+      -2.0,
+      1.0
+    ],
+    "intensity": 0.800000011920929,
+    "shadows": {
+      "bias": 0.0005000000237487257,
+      "enabled": false,
+      "extent": 30.0,
+      "normalBias": 0.019999999552965164,
+      "resolution": 1024,
+      "strength": 0.800000011920929
+    }
+  },
   "objects": [
     {
       "active": true,
@@ -1245,103 +1278,103 @@
         "keys": [
           {
             "rotation": [
-              0,
-              0,
+              0.0,
+              0.0,
               0.0,
               1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              0.7071067811865476,
-              0.7071067811865476
+              0.0,
+              0.0,
+              0.7071067690849304,
+              0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.75,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
+              0.0,
+              0.0,
               1.0,
-              6.123233995736766e-17
+              6.123234262925839e-17
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 1.5,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              0.7071067811865476,
-              -0.7071067811865475
+              0.0,
+              0.0,
+              0.7071067690849304,
+              -0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 2.25,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              1.2246467991473532e-16,
+              0.0,
+              0.0,
+              1.2246468525851679e-16,
               -1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 3.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
         "mode": "loop",
         "playOnStart": true,
-        "speed": 0.762
+        "speed": 0.7620000243186951
       }
     },
     {
@@ -1428,103 +1461,103 @@
         "keys": [
           {
             "rotation": [
-              0,
-              0,
+              0.0,
+              0.0,
               0.0,
               1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              0.7071067811865476,
-              0.7071067811865476
+              0.0,
+              0.0,
+              0.7071067690849304,
+              0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.75,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
+              0.0,
+              0.0,
               1.0,
-              6.123233995736766e-17
+              6.123234262925839e-17
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 1.5,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              0.7071067811865476,
-              -0.7071067811865475
+              0.0,
+              0.0,
+              0.7071067690849304,
+              -0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 2.25,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              1.2246467991473532e-16,
+              0.0,
+              0.0,
+              1.2246468525851679e-16,
               -1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 3.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
         "mode": "loop",
         "playOnStart": true,
-        "speed": 0.61
+        "speed": 0.6100000143051147
       }
     },
     {
@@ -2138,87 +2171,87 @@
       },
       "transformAnimation": {
         "interpolation": "linear",
-        "mode": "loop",
-        "playOnStart": true,
-        "speed": 1,
         "keys": [
           {
-            "seconds": 0,
             "rotation": [
-              0,
               0.0,
-              0,
+              0.0,
+              0.0,
               1.0
             ],
-            "translation": [
-              0,
-              0,
-              0
-            ],
             "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          {
-            "seconds": 0.37,
-            "rotation": [
-              0,
-              0.08715574274765817,
-              0,
-              0.9961946980917455
-            ],
-            "translation": [
-              0,
-              0,
-              0
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          {
-            "seconds": 0.86,
-            "rotation": [
-              0,
-              -0.0697564737441253,
-              0,
-              0.9975640502598242
-            ],
-            "translation": [
-              0,
-              0,
-              0
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          {
-            "seconds": 1.35,
-            "rotation": [
-              0,
-              0.0,
-              0,
+              1.0,
+              1.0,
               1.0
             ],
+            "seconds": 0.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "rotation": [
+              0.0,
+              0.08715574443340302,
+              0.0,
+              0.9961947202682495
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
+            ],
+            "seconds": 0.3700000047683716,
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "rotation": [
+              0.0,
+              -0.06975647062063217,
+              0.0,
+              0.9975640773773193
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "seconds": 0.8600000143051147,
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "seconds": 1.350000023841858,
+            "translation": [
+              0.0,
+              0.0,
+              0.0
             ]
           }
-        ]
+        ],
+        "mode": "loop",
+        "playOnStart": true,
+        "speed": 1.0
       }
     },
     {
@@ -2247,87 +2280,87 @@
       },
       "transformAnimation": {
         "interpolation": "linear",
-        "mode": "loop",
-        "playOnStart": true,
-        "speed": 1,
         "keys": [
           {
-            "seconds": 0,
             "rotation": [
-              0,
               0.0,
-              0,
+              0.0,
+              0.0,
               1.0
             ],
-            "translation": [
-              0,
-              0,
-              0
-            ],
             "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          {
-            "seconds": 0.37,
-            "rotation": [
-              0,
-              -0.08715574274765817,
-              0,
-              0.9961946980917455
-            ],
-            "translation": [
-              0,
-              0,
-              0
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          {
-            "seconds": 0.86,
-            "rotation": [
-              0,
-              0.0697564737441253,
-              0,
-              0.9975640502598242
-            ],
-            "translation": [
-              0,
-              0,
-              0
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          {
-            "seconds": 1.35,
-            "rotation": [
-              0,
-              0.0,
-              0,
+              1.0,
+              1.0,
               1.0
             ],
+            "seconds": 0.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "rotation": [
+              0.0,
+              -0.08715574443340302,
+              0.0,
+              0.9961947202682495
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
+            ],
+            "seconds": 0.3700000047683716,
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "rotation": [
+              0.0,
+              0.06975647062063217,
+              0.0,
+              0.9975640773773193
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "seconds": 0.8600000143051147,
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "seconds": 1.350000023841858,
+            "translation": [
+              0.0,
+              0.0,
+              0.0
             ]
           }
-        ]
+        ],
+        "mode": "loop",
+        "playOnStart": true,
+        "speed": 1.0
       }
     },
     {
@@ -2394,9 +2427,9 @@
       "transform": {
         "rotation": [
           0.0,
-          -0.7071067690849304,
+          -0.7071068286895752,
           0.0,
-          0.7071067094802856
+          0.7071067690849304
         ],
         "scale": [
           0.5,
@@ -2474,9 +2507,9 @@
       "transform": {
         "rotation": [
           0.0,
-          -0.7071067690849304,
+          -0.7071068286895752,
           0.0,
-          0.7071067094802856
+          0.7071067690849304
         ],
         "scale": [
           0.5,
@@ -2594,9 +2627,9 @@
       "transform": {
         "rotation": [
           0.0,
-          -0.7071067690849304,
+          -0.7071068286895752,
           0.0,
-          0.7071067094802856
+          0.7071067690849304
         ],
         "scale": [
           0.5,
@@ -2732,11 +2765,15 @@
     },
     {
       "active": true,
+      "audioListener": {},
       "character": {
-        "airFloatDelay": 0.25,
-        "airFloatDuration": 0.8500000238418579,
         "coyoteTime": 0.07999999821186066,
         "gravity": 20.0,
+        "gravityDirection": [
+          0.0,
+          -1.0,
+          0.0
+        ],
         "groundSnapDistance": 0.11999999731779099,
         "inputEnabled": true,
         "jumpBufferTime": 0.11999999731779099,
@@ -2769,13 +2806,28 @@
       "name": "Player",
       "parent": 0,
       "respawn": {
-        "minimumY": -8.300000190734863,
+        "axis": "Y",
         "position": [
           0.0,
           0.0,
           0.0
         ],
-        "useStartPosition": true
+        "threshold": -8.300000190734863,
+        "useStartPosition": true,
+        "whenAbove": false
+      },
+      "script": {
+        "asset": "@project/assets/park/scripts/ParkHeroFacing.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "visual",
+            "target": 94
+          }
+        ],
+        "scenes": [],
+        "state": {}
       },
       "tag": "",
       "transform": {
@@ -2795,20 +2847,6 @@
           0.5199999809265137,
           1.5
         ]
-      },
-      "audioListener": {},
-      "script": {
-        "asset": "@project/assets/park/scripts/ParkHeroFacing.lua",
-        "enabled": true,
-        "prefabs": [],
-        "references": [
-          {
-            "name": "visual",
-            "target": 94
-          }
-        ],
-        "scenes": [],
-        "state": {}
       }
     },
     {
@@ -2952,18 +2990,18 @@
       "active": true,
       "directionalLight": {
         "color": [
-          1,
-          0.93,
-          0.86
+          1.0,
+          0.9300000071525574,
+          0.8600000143051147
         ],
-        "intensity": 1.1,
+        "intensity": 1.100000023841858,
         "shadows": {
           "bias": 0.00019999999494757503,
           "enabled": true,
-          "extent": 36,
+          "extent": 36.0,
           "normalBias": 0.02500000037252903,
           "resolution": 2048,
-          "strength": 0.63
+          "strength": 0.6299999952316284
         }
       },
       "id": 72,
@@ -2997,35 +3035,35 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "pauseGame",
@@ -3034,15 +3072,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -3051,15 +3089,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -3071,51 +3109,51 @@
     },
     {
       "active": false,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 5
+      },
       "id": 81,
       "name": "Skywind Pause Menu",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "canvas": {
-        "enabled": true,
-        "matchWidthOrHeight": 0.5,
-        "referenceSize": [
-          1280,
-          720
-        ],
-        "scaleWithScreen": true,
-        "sortOrder": 5
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "resumeGame",
@@ -3124,15 +3162,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -3141,15 +3179,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -3162,94 +3200,90 @@
     {
       "active": true,
       "id": 82,
+      "image": {
+        "color": [
+          0.03999999910593033,
+          0.05999999865889549,
+          0.07000000029802322,
+          0.6700000166893005
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
       "name": "Pause Backdrop",
       "parent": 81,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          1,
-          1
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
           0.5,
           0.5
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.04,
-          0.06,
-          0.07,
-          0.67
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
       "active": true,
       "id": 83,
+      "image": {
+        "color": [
+          0.10999999940395355,
+          0.1599999964237213,
+          0.15000000596046448,
+          0.9700000286102295
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
       "name": "Pause Panel",
       "parent": 81,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -3258,27 +3292,33 @@
           0.5
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          460,
-          346
+          460.0,
+          346.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": false,
-        "texture": "",
-        "color": [
-          0.11,
-          0.16,
-          0.15,
-          0.97
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
@@ -3286,31 +3326,12 @@
       "id": 84,
       "name": "Pause Heading",
       "parent": 81,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -3319,61 +3340,107 @@
           0.5
         ],
         "position": [
-          0,
-          -117
+          0.0,
+          -117.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          350,
-          62
+          350.0,
+          62.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "ひとやすみ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 36,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 36.0,
+        "raycastTarget": false,
+        "value": "ひとやすみ",
         "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
       "active": true,
-      "id": 85,
-      "name": "つづける",
-      "parent": 81,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
         ],
-        "scale": [
-          1,
-          1,
-          1
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.8500000238418579,
+          1.0
         ],
-        "translation": [
-          0,
-          0,
-          0
+        "initialSelection": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7799999713897705,
+          0.8100000023841858,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8600000143051147,
+          0.7799999713897705,
+          0.550000011920929,
+          1.0
         ]
       },
+      "id": 85,
+      "image": {
+        "color": [
+          0.27000001072883606,
+          0.33000001311302185,
+          0.3100000023841858,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "つづける",
+      "parent": 81,
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -3382,87 +3449,64 @@
           0.5
         ],
         "position": [
-          0,
-          -30
+          0.0,
+          -30.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          51
+          320.0,
+          51.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.27,
-          0.33,
-          0.31,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "つづける",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 23,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "つづける",
         "verticalAlignment": "middle"
       },
-      "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": true,
-        "normalColor": [
-          0.78,
-          0.81,
-          0.75,
-          1
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "highlightedColor": [
-          1,
-          1,
-          0.85,
-          1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
         ],
-        "pressedColor": [
-          0.86,
-          0.78,
-          0.55,
-          1
-        ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "resumeGame",
@@ -3471,15 +3515,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -3488,15 +3532,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -3508,34 +3552,58 @@
     },
     {
       "active": true,
-      "id": 86,
-      "name": "最初からやり直す",
-      "parent": 81,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
         ],
-        "scale": [
-          1,
-          1,
-          1
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.8500000238418579,
+          1.0
         ],
-        "translation": [
-          0,
-          0,
-          0
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7799999713897705,
+          0.8100000023841858,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8600000143051147,
+          0.7799999713897705,
+          0.550000011920929,
+          1.0
         ]
       },
+      "id": 86,
+      "image": {
+        "color": [
+          0.27000001072883606,
+          0.33000001311302185,
+          0.3100000023841858,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "最初からやり直す",
+      "parent": 81,
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -3544,86 +3612,64 @@
           0.5
         ],
         "position": [
-          0,
-          36
+          0.0,
+          36.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          51
+          320.0,
+          51.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.27,
-          0.33,
-          0.31,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "最初からやり直す",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 23,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "最初からやり直す",
         "verticalAlignment": "middle"
       },
-      "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.78,
-          0.81,
-          0.75,
-          1
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "highlightedColor": [
-          1,
-          1,
-          0.85,
-          1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
         ],
-        "pressedColor": [
-          0.86,
-          0.78,
-          0.55,
-          1
-        ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "restartScene",
@@ -3635,34 +3681,58 @@
     },
     {
       "active": true,
-      "id": 87,
-      "name": "セレクトへ",
-      "parent": 81,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
         ],
-        "scale": [
-          1,
-          1,
-          1
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.8500000238418579,
+          1.0
         ],
-        "translation": [
-          0,
-          0,
-          0
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7799999713897705,
+          0.8100000023841858,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8600000143051147,
+          0.7799999713897705,
+          0.550000011920929,
+          1.0
         ]
       },
+      "id": 87,
+      "image": {
+        "color": [
+          0.27000001072883606,
+          0.33000001311302185,
+          0.3100000023841858,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "セレクトへ",
+      "parent": 81,
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -3671,86 +3741,64 @@
           0.5
         ],
         "position": [
-          0,
-          102
+          0.0,
+          102.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          51
+          320.0,
+          51.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.27,
-          0.33,
-          0.31,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "セレクトへ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 23,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "セレクトへ",
         "verticalAlignment": "middle"
       },
-      "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.78,
-          0.81,
-          0.75,
-          1
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "highlightedColor": [
-          1,
-          1,
-          0.85,
-          1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
         ],
-        "pressedColor": [
-          0.86,
-          0.78,
-          0.55,
-          1
-        ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -3765,11 +3813,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/StreetClear.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.42
+        "volume": 0.41999998688697815
       },
       "id": 88,
       "name": "Sunrise Clear Cue",
@@ -3777,72 +3825,50 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
     {
+      "active": true,
       "id": 89,
       "name": "Updraft checkpoint spawn",
-      "active": true,
       "parent": 7,
       "tag": "",
       "transform": {
-        "translation": [
-          1.0,
-          3.520000059604645,
-          7.5
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          3.5199999809265137,
+          7.5
         ]
       }
     },
     {
-      "id": 90,
-      "name": "Updraft checkpoint",
       "active": true,
-      "parent": 7,
-      "tag": "",
-      "transform": {
-        "translation": [
-          1.0,
-          3.620000059604645,
-          7.5
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "collider": {
         "center": [
           0.0,
@@ -3854,28 +3880,50 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.65,
-          0.55,
-          1.15
+          1.649999976158142,
+          0.550000011920929,
+          1.149999976158142
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
         "radius": 0.5,
         "shape": "Box"
       },
+      "id": 90,
+      "name": "Updraft checkpoint",
+      "parent": 7,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0,
+          3.620000123977661,
+          7.5
+        ]
+      },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 89,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "setCheckpoint",
@@ -3884,15 +3932,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "crosswind",
             "once": true,
             "operation": "sendScriptMessage",
@@ -3903,54 +3951,32 @@
       }
     },
     {
+      "active": true,
       "id": 91,
       "name": "Windmill relay checkpoint spawn",
-      "active": true,
       "parent": 27,
       "tag": "",
       "transform": {
-        "translation": [
-          0.6000000238418579,
-          0.52,
-          6.25
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.6000000238418579,
+          0.5199999809265137,
+          6.25
         ]
       }
     },
     {
-      "id": 92,
-      "name": "Windmill relay checkpoint",
       "active": true,
-      "parent": 27,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0.6000000238418579,
-          0.62,
-          6.25
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "collider": {
         "center": [
           0.0,
@@ -3962,28 +3988,50 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.65,
-          0.55,
-          1.15
+          1.649999976158142,
+          0.550000011920929,
+          1.149999976158142
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
         "radius": 0.5,
         "shape": "Box"
       },
+      "id": 92,
+      "name": "Windmill relay checkpoint",
+      "parent": 27,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.6000000238418579,
+          0.6200000047683716,
+          6.25
+        ]
+      },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 91,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "setCheckpoint",
@@ -3994,29 +4042,7 @@
       }
     },
     {
-      "id": 93,
-      "name": "Ring the relay bell",
       "active": true,
-      "parent": 51,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0.0,
-          0.8,
-          3.799999952316284
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "collider": {
         "center": [
           0.0,
@@ -4028,28 +4054,50 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.3,
-          0.8,
-          0.65
+          1.2999999523162842,
+          0.800000011920929,
+          0.6499999761581421
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
         "radius": 0.5,
         "shape": "Box"
       },
+      "id": 93,
+      "name": "Ring the relay bell",
+      "parent": 51,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.800000011920929,
+          3.799999952316284
+        ]
+      },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "course_clear",
             "once": true,
             "operation": "sendScriptMessage",
@@ -4058,15 +4106,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -4075,15 +4123,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -4092,15 +4140,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "enable",
@@ -4109,15 +4157,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "enable",
@@ -4126,15 +4174,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "begin",
             "once": true,
             "operation": "sendScriptMessage",
@@ -4143,15 +4191,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0.72,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.36000001430511475,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "setCamera",
@@ -4160,15 +4208,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "playAnimationClip",
@@ -4207,9 +4255,9 @@
           1.0
         ],
         "scale": [
-          3.125000069849195,
+          3.125,
           2.0,
-          3.125000069849195
+          3.125
         ],
         "translation": [
           0.0,
@@ -4227,12 +4275,12 @@
       "meshRenderer": {
         "textures": [],
         "uvOffset": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "uvScale": [
-          1,
-          1
+          1.0,
+          1.0
         ],
         "visible": true
       },
@@ -4241,20 +4289,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          -0.07,
-          0
+          0.0,
+          -0.07000000029802322,
+          0.0
         ]
       }
     },
@@ -4281,15 +4329,15 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
           0.0,
@@ -4302,103 +4350,103 @@
         "keys": [
           {
             "rotation": [
-              0,
               0.0,
-              0,
+              0.0,
+              0.0,
               1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0.7071067811865476,
-              0,
-              0.7071067811865476
+              0.0,
+              0.7071067690849304,
+              0.0,
+              0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.75,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
+              0.0,
               1.0,
-              0,
-              6.123233995736766e-17
+              0.0,
+              6.123234262925839e-17
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 1.5,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0.7071067811865476,
-              0,
-              -0.7071067811865475
+              0.0,
+              0.7071067690849304,
+              0.0,
+              -0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 2.25,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              1.2246467991473532e-16,
-              0,
+              0.0,
+              1.2246468525851679e-16,
+              0.0,
               -1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 3.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
         "mode": "loop",
         "playOnStart": true,
-        "speed": 0.65
+        "speed": 0.6499999761581421
       }
     },
     {
@@ -4441,13 +4489,13 @@
       "id": 98,
       "image": {
         "color": [
-          0.035,
-          0.075,
-          0.1,
-          0.9
+          0.03500000014901161,
+          0.07500000298023224,
+          0.10000000149011612,
+          0.8999999761581421
         ],
         "enabled": true,
-        "fillAmount": 1,
+        "fillAmount": 1.0,
         "fillOrigin": "left",
         "preserveAspect": false,
         "raycastTarget": false,
@@ -4457,43 +4505,44 @@
       "parent": 97,
       "rectTransform": {
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "anchorMin": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          24,
-          33
+          24.0,
+          33.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          535,
-          52
+          535.0,
+          52.0
         ]
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4516,13 +4565,29 @@
           0.0
         ],
         "position": [
-          42,
-          35
+          42.0,
+          35.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
         ]
+      },
+      "script": {
+        "asset": "@project/assets/skywind/scripts/SkywindHint.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "messages": {
+            "crosswind": "横風に逆らって、着地点を狙おう",
+            "relay": "風見の浮島　　風車の風を乗り継いで雲の上へ",
+            "shortcut": "強い風に乗れば、向こうの風車へひと跳び",
+            "updraft": "上昇気流で浮かびながら、次の島を狙おう"
+          }
+        }
       },
       "tag": "",
       "text": {
@@ -4535,8 +4600,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 24,
+        "fontSize": 24.0,
         "raycastTarget": false,
         "value": "風見の浮島　　上昇風と二つの横風を越えて鐘へ",
         "verticalAlignment": "middle"
@@ -4558,137 +4624,109 @@
           0.0,
           0.0
         ]
-      },
-      "script": {
-        "asset": "@project/assets/skywind/scripts/SkywindHint.lua",
-        "enabled": true,
-        "prefabs": [],
-        "references": [],
-        "scenes": [],
-        "state": {}
       }
     },
     {
       "active": true,
+      "canvas": {
+        "background": true,
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 0
+      },
       "id": 100,
       "name": "Skywind Sky Background",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "canvas": {
-        "enabled": true,
-        "scaleWithScreen": true,
-        "referenceSize": [
-          1280,
-          720
-        ],
-        "matchWidthOrHeight": 0.5,
-        "sortOrder": 0,
-        "background": true
       }
     },
     {
       "active": true,
       "id": 101,
+      "image": {
+        "color": [
+          0.8999999761581421,
+          0.9800000190734863,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/street/textures/StreetMorningSky.png"
+      },
       "name": "Skywind Morning Sky",
       "parent": 100,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          1,
-          1
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
           0.5,
           0.5
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": false,
-        "texture": "@project/assets/street/textures/StreetMorningSky.png",
-        "color": [
-          0.9,
-          0.98,
-          1,
-          1
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 102,
-      "name": "Distant clouds 1",
       "active": true,
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "translation": [
-          -1,
-          -6.0,
-          10
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
+      "id": 102,
       "mesh": {
         "model": "@project/assets/skywind/models/CloudBanks01.glb"
       },
@@ -4703,32 +4741,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 103,
-      "name": "Distant clouds 2",
-      "active": true,
+      },
+      "name": "Distant clouds 1",
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          -1,
-          -4.85,
-          42
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.0,
+          -6.0,
+          10.0
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 103,
       "mesh": {
         "model": "@project/assets/skywind/models/CloudBanks02.glb"
       },
@@ -4743,32 +4781,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 104,
-      "name": "Distant clouds 3",
-      "active": true,
+      },
+      "name": "Distant clouds 2",
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          -1,
-          -3.7,
-          74
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.0,
+          -4.849999904632568,
+          42.0
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 104,
       "mesh": {
         "model": "@project/assets/skywind/models/CloudBanks03.glb"
       },
@@ -4783,6 +4821,27 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Distant clouds 3",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.0,
+          -3.700000047683716,
+          74.0
+        ]
       }
     },
     {
@@ -4791,7 +4850,7 @@
         "farClip": 150.0,
         "nearClip": 0.10000000149011612,
         "primary": false,
-        "verticalFovDegrees": 51
+        "verticalFovDegrees": 51.0
       },
       "id": 106,
       "name": "Player clear camera",
@@ -4799,10 +4858,10 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0.01808312245691203,
-          -0.9802953311847266,
-          0.10768781090861781,
-          0.1646128783581201
+          0.0180831216275692,
+          -0.9802953600883484,
+          0.107687808573246,
+          0.16461287438869476
         ],
         "scale": [
           1.0,
@@ -4810,9 +4869,130 @@
           1.0
         ],
         "translation": [
-          9.4,
-          8.8,
-          56.4
+          9.399999618530273,
+          8.800000190734863,
+          56.400001525878906
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 108,
+      "name": "Skip wind relay clear",
+      "parent": 116,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 11
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Confirm",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": true,
+            "operation": "pauseAnimationClip",
+            "scene": "",
+            "target": 120
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Confirm",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": true,
+            "operation": "enable",
+            "scene": "",
+            "target": 121
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Confirm",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 117
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Confirm",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": true,
+            "operation": "disable",
+            "scene": "",
+            "target": 108
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Confirm",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": true,
+            "operation": "pauseGame",
+            "scene": "",
+            "target": 0
+          }
         ]
       }
     },
@@ -4821,11 +5001,11 @@
       "audioSource": {
         "clip": "@project/assets/skywind/audio/CloudWind.wav",
         "loop": true,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": true,
         "spatial": false,
-        "volume": 0.18
+        "volume": 0.18000000715255737
       },
       "id": 111,
       "name": "雲の上の風音",
@@ -4833,47 +5013,28 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
     {
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ]
-      },
+      "active": true,
       "id": 112,
       "name": "Clear sequence player input",
       "parent": 0,
-      "active": true,
       "script": {
         "asset": "@project/assets/common/scripts/StageClear.lua",
         "enabled": true,
@@ -4894,102 +5055,592 @@
           {
             "name": "visual",
             "target": 94
+          },
+          {
+            "name": "eyes",
+            "target": 95
+          },
+          {
+            "name": "smile",
+            "target": 133
+          },
+          {
+            "name": "left_paper",
+            "target": 134
+          },
+          {
+            "name": "left_accent",
+            "target": 135
+          },
+          {
+            "name": "left_ribbon",
+            "target": 136
+          },
+          {
+            "name": "left_spark",
+            "target": 137
+          },
+          {
+            "name": "right_paper",
+            "target": 138
+          },
+          {
+            "name": "right_accent",
+            "target": 139
+          },
+          {
+            "name": "right_ribbon",
+            "target": 140
+          },
+          {
+            "name": "right_spark",
+            "target": 141
+          },
+          {
+            "name": "cracker",
+            "target": 142
+          },
+          {
+            "name": "cracker_right",
+            "target": 143
           }
         ],
         "scenes": [],
-        "state": {}
-      }
-    },
-    {
+        "state": {
+          "celebration": {
+            "blink": {
+              "begin": 0.15,
+              "endTime": 0.26,
+              "squeeze": 0.75
+            },
+            "bursts": [
+              {
+                "power": 0.86,
+                "side": "left",
+                "style": "launch",
+                "time": 0.33
+              },
+              {
+                "power": 0.92,
+                "side": "right",
+                "style": "launch",
+                "time": 0.41
+              },
+              {
+                "power": 1.5,
+                "side": "left",
+                "style": "landing",
+                "time": 0.66
+              },
+              {
+                "power": 1.5,
+                "side": "right",
+                "style": "landing",
+                "time": 0.66
+              },
+              {
+                "power": 1,
+                "side": "left",
+                "style": "step",
+                "time": 0.97
+              },
+              {
+                "power": 1,
+                "side": "right",
+                "style": "step",
+                "time": 1.24
+              }
+            ],
+            "camera": {
+              "distance": 1.05,
+              "fov": 57,
+              "impactSeconds": 0.13,
+              "jump": {
+                "begin": 0.31,
+                "endTime": 0.66
+              },
+              "jumpDistance": 0.15,
+              "jumpLift": 0.38,
+              "jumpSweep": 0.1,
+              "jumpTargetLift": 0.43,
+              "landingDip": 0.07,
+              "landingTargetDip": 0.045,
+              "leftStep": {
+                "begin": 0.79,
+                "endTime": 0.97
+              },
+              "rightStep": {
+                "begin": 1.04,
+                "endTime": 1.24
+              },
+              "stepDistance": 0.04,
+              "stepLift": 0.09,
+              "stepSweep": 0.028,
+              "stepTargetLift": 0.11,
+              "targetHeight": 0.15,
+              "x": 0.7,
+              "y": 0.86,
+              "z": 2.25
+            },
+            "heroFootOffset": 0.64,
+            "motionRate": 0.9,
+            "particleCounts": [
+              {
+                "count": 30,
+                "role": "paper"
+              },
+              {
+                "count": 23,
+                "role": "accent"
+              },
+              {
+                "count": 17,
+                "role": "ribbon"
+              },
+              {
+                "count": 16,
+                "role": "spark"
+              }
+            ],
+            "poseKeys": [
+              {
+                "height": 0.0,
+                "pitch": 0.0,
+                "roll": 0.0,
+                "sideways": 0.0,
+                "stretch": 1.0,
+                "time": 0.0,
+                "yaw": 0.0
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.07,
+                "roll": 0.1,
+                "sideways": 0.06,
+                "stretch": 1.06,
+                "time": 0.07,
+                "yaw": 0.56
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.07,
+                "roll": 0.1,
+                "sideways": 0.06,
+                "stretch": 1.06,
+                "time": 0.12,
+                "yaw": 0.56
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.25,
+                "roll": -0.25,
+                "sideways": -0.12,
+                "stretch": 0.64,
+                "time": 0.17,
+                "yaw": -0.15
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.25,
+                "roll": -0.25,
+                "sideways": -0.12,
+                "stretch": 0.64,
+                "time": 0.28,
+                "yaw": -0.15
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.14,
+                "roll": 0.12,
+                "sideways": -0.02,
+                "stretch": 1.24,
+                "time": 0.31,
+                "yaw": -0.15
+              },
+              {
+                "height": 0.38,
+                "pitch": -0.16,
+                "roll": -0.22,
+                "sideways": 0.13,
+                "stretch": 1.24,
+                "time": 0.35,
+                "yaw": -0.77
+              },
+              {
+                "height": 0.71,
+                "pitch": -0.16,
+                "roll": -0.24,
+                "sideways": 0.24,
+                "stretch": 1.11,
+                "time": 0.39,
+                "yaw": -0.83
+              },
+              {
+                "height": 0.87,
+                "pitch": -0.13,
+                "roll": 0.54,
+                "sideways": 0.31,
+                "stretch": 1.0,
+                "time": 0.45,
+                "yaw": 0.2
+              },
+              {
+                "height": 0.86,
+                "pitch": -0.13,
+                "roll": 0.54,
+                "sideways": 0.31,
+                "stretch": 1.0,
+                "time": 0.51,
+                "yaw": 0.2
+              },
+              {
+                "height": 0.6,
+                "pitch": -0.01,
+                "roll": 0.34,
+                "sideways": 0.18,
+                "stretch": 1.08,
+                "time": 0.57,
+                "yaw": 0.12
+              },
+              {
+                "height": 0.22,
+                "pitch": 0.08,
+                "roll": 0.1,
+                "sideways": 0.03,
+                "stretch": 1.15,
+                "time": 0.63,
+                "yaw": 0.05
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.17,
+                "roll": -0.1,
+                "sideways": 0.0,
+                "stretch": 0.62,
+                "time": 0.66,
+                "yaw": 0.0
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.17,
+                "roll": -0.1,
+                "sideways": 0.0,
+                "stretch": 0.62,
+                "time": 0.77,
+                "yaw": 0.0
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.09,
+                "roll": -0.22,
+                "sideways": -0.05,
+                "stretch": 1.12,
+                "time": 0.79,
+                "yaw": -0.2
+              },
+              {
+                "height": 0.15,
+                "pitch": -0.1,
+                "roll": -0.35,
+                "sideways": -0.22,
+                "stretch": 1.05,
+                "time": 0.85,
+                "yaw": -0.34
+              },
+              {
+                "height": 0.12,
+                "pitch": -0.08,
+                "roll": -0.29,
+                "sideways": -0.32,
+                "stretch": 1.02,
+                "time": 0.9,
+                "yaw": -0.29
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.14,
+                "roll": 0.12,
+                "sideways": -0.34,
+                "stretch": 0.79,
+                "time": 0.97,
+                "yaw": -0.16
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.14,
+                "roll": 0.12,
+                "sideways": -0.34,
+                "stretch": 0.79,
+                "time": 1.0,
+                "yaw": -0.16
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.07,
+                "roll": 0.26,
+                "sideways": -0.27,
+                "stretch": 1.1,
+                "time": 1.04,
+                "yaw": 0.22
+              },
+              {
+                "height": 0.17,
+                "pitch": -0.16,
+                "roll": 0.37,
+                "sideways": -0.1,
+                "stretch": 1.02,
+                "time": 1.1,
+                "yaw": 0.34
+              },
+              {
+                "height": 0.14,
+                "pitch": -0.1,
+                "roll": 0.34,
+                "sideways": 0.19,
+                "stretch": 1.03,
+                "time": 1.16,
+                "yaw": 0.32
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.16,
+                "roll": -0.17,
+                "sideways": 0.29,
+                "stretch": 0.81,
+                "time": 1.24,
+                "yaw": 0.16
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.16,
+                "roll": -0.17,
+                "sideways": 0.29,
+                "stretch": 0.81,
+                "time": 1.28,
+                "yaw": 0.16
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.09,
+                "roll": -0.08,
+                "sideways": 0.1,
+                "stretch": 1.04,
+                "time": 1.34,
+                "yaw": 0.04
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.43,
+                "roll": 0.0,
+                "sideways": 0.0,
+                "stretch": 0.95,
+                "time": 1.41,
+                "yaw": 0.0
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.43,
+                "roll": 0.0,
+                "sideways": 0.0,
+                "stretch": 0.95,
+                "time": 1.48,
+                "yaw": 0.0
+              },
+              {
+                "height": 0.0,
+                "pitch": -0.09,
+                "roll": 0.0,
+                "sideways": 0.0,
+                "stretch": 1.04,
+                "time": 1.55,
+                "yaw": 0.0
+              },
+              {
+                "height": 0.0,
+                "pitch": 0.0,
+                "roll": 0.0,
+                "sideways": 0.0,
+                "stretch": 1.0,
+                "time": 1.62,
+                "yaw": 0.0
+              }
+            ],
+            "smileTime": 0.34,
+            "styles": {
+              "landing": {
+                "forward": 0.35,
+                "halfAngle": 0.58,
+                "height": -0.15,
+                "playSound": true,
+                "spread": 0.92
+              },
+              "launch": {
+                "forward": 0.35,
+                "halfAngle": 0.3,
+                "height": -0.15,
+                "playSound": true,
+                "spread": 0.76
+              },
+              "step": {
+                "forward": 0,
+                "halfAngle": 0.75,
+                "height": -0.36,
+                "particles": [
+                  {
+                    "count": 9,
+                    "role": "spark"
+                  }
+                ],
+                "spread": 0.48
+              }
+            },
+            "turnSeconds": 0.11,
+            "windFadeSeconds": 0.34
+          }
+        }
+      },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
-      },
+      }
+    },
+    {
+      "active": false,
       "id": 116,
       "name": "Stage Clear",
       "parent": 0,
-      "active": false,
       "prefabLink": {
-        "root": 116,
-        "source": 1,
         "asset": "@project/assets/common/prefabs/StageClear.prefab.json",
-        "baseline": "{\"format\":\"EngineScene\",\"version\":83,\"objects\":[{\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"translation\":[0,0,0],\"scale\":[1,1,1]},\"id\":1,\"name\":\"Stage Clear\",\"parent\":0,\"active\":true},{\"active\":true,\"canvas\":{\"enabled\":true,\"matchWidthOrHeight\":0,\"referenceSize\":[1280.0,720.0],\"scaleWithScreen\":true,\"sortOrder\":2},\"id\":2,\"name\":\"Clear Presentation\",\"parent\":1,\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"active\":true,\"id\":3,\"name\":\"Clear Heading Backdrop\",\"parent\":2,\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[46,-162],\"sizeDelta\":[350,72]},\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]},\"image\":{\"color\":[0.035,0.055,0.065,0],\"enabled\":true,\"fillAmount\":1,\"fillOrigin\":\"left\",\"preserveAspect\":false,\"raycastTarget\":false,\"texture\":\"@project/assets/textures/PrototypeWhite.png\"}},{\"active\":true,\"id\":15,\"name\":\"Animated Clear Heading\",\"parent\":2,\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[62,-166],\"sizeDelta\":[620,62]},\"tag\":\"\",\"text\":{\"alignment\":\"left\",\"bold\":true,\"color\":[1,0.83,0.4,0],\"enabled\":true,\"fontFamily\":\"Yu Gothic UI\",\"fontSize\":43,\"raycastTarget\":false,\"value\":\"ステージクリア\",\"verticalAlignment\":\"middle\"},\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"active\":true,\"id\":4,\"name\":\"Skip Hint\",\"parent\":2,\"rectTransform\":{\"anchorMin\":[1,1],\"anchorMax\":[1,1],\"pivot\":[1,1],\"position\":[-42,-31],\"sizeDelta\":[230,38]},\"tag\":\"\",\"text\":{\"alignment\":\"right\",\"bold\":false,\"color\":[1,1,1,0.85],\"enabled\":true,\"fontFamily\":\"Yu Gothic UI\",\"fontSize\":19,\"raycastTarget\":false,\"value\":\"決定でスキップ\",\"verticalAlignment\":\"middle\"},\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"translation\":[0,0,0],\"scale\":[1,1,1]},\"id\":5,\"name\":\"Clear Animation\",\"parent\":1,\"active\":true,\"animationPlayer\":{\"asset\":\"@project/assets/common/animations/StageClear.clip.json\",\"bindings\":[{\"slot\":1,\"target\":15},{\"slot\":2,\"target\":12},{\"slot\":3,\"target\":3}],\"loop\":false,\"playOnStart\":false},\"triggerActions\":{\"actions\":[{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0.38,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"animationClipMarker\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"playAudio\",\"scene\":\"\",\"target\":10},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"animationClipFinished\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"enable\",\"scene\":\"\",\"target\":6},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"animationClipFinished\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"disable\",\"scene\":\"\",\"target\":2},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"animationClipFinished\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"disable\",\"scene\":\"\",\"target\":11},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"animationClipFinished\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"pauseGame\",\"scene\":\"\",\"target\":0}]}},{\"active\":false,\"canvas\":{\"enabled\":true,\"matchWidthOrHeight\":0,\"referenceSize\":[1280.0,720.0],\"scaleWithScreen\":true,\"sortOrder\":1},\"id\":6,\"name\":\"Clear Result\",\"parent\":1,\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]},\"triggerActions\":{\"actions\":[{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Cancel\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":false,\"operation\":\"loadScene\",\"scene\":\"@project/scenes/StageSelect.scene.json\",\"target\":0},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Restart\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":false,\"operation\":\"restartScene\",\"scene\":\"\",\"target\":0}]}},{\"active\":true,\"id\":7,\"image\":{\"color\":[0.035,0.055,0.065,0.67],\"enabled\":true,\"fillAmount\":1,\"fillOrigin\":\"left\",\"preserveAspect\":false,\"raycastTarget\":false,\"texture\":\"@project/assets/textures/PrototypeWhite.png\"},\"name\":\"Result Background\",\"parent\":6,\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[1,1],\"pivot\":[0,1],\"position\":[0,0],\"sizeDelta\":[0,212]},\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"active\":true,\"id\":8,\"name\":\"Retry\",\"parent\":6,\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]},\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[62,-30],\"sizeDelta\":[226,48]},\"image\":{\"enabled\":true,\"raycastTarget\":true,\"texture\":\"\",\"color\":[0.25,0.29,0.25,1],\"preserveAspect\":false,\"fillOrigin\":\"left\",\"fillAmount\":1},\"text\":{\"enabled\":true,\"raycastTarget\":false,\"value\":\"もう一度\",\"fontFamily\":\"Yu Gothic UI\",\"fontSize\":22,\"bold\":true,\"color\":[1,1,0.92,1],\"alignment\":\"center\",\"verticalAlignment\":\"middle\"},\"button\":{\"enabled\":true,\"interactable\":true,\"navigation\":true,\"initialSelection\":true,\"normalColor\":[0.77,0.8,0.75,1],\"highlightedColor\":[1,1,0.8,1],\"pressedColor\":[0.85,0.78,0.56,1],\"disabledColor\":[0.5,0.5,0.5,1]},\"triggerActions\":{\"actions\":[{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"buttonClick\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":false,\"operation\":\"restartScene\",\"scene\":\"\",\"target\":0}]}},{\"active\":true,\"id\":9,\"name\":\"Stage Select\",\"parent\":6,\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]},\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[303,-30],\"sizeDelta\":[226,48]},\"image\":{\"enabled\":true,\"raycastTarget\":true,\"texture\":\"\",\"color\":[0.25,0.29,0.25,1],\"preserveAspect\":false,\"fillOrigin\":\"left\",\"fillAmount\":1},\"text\":{\"enabled\":true,\"raycastTarget\":false,\"value\":\"セレクトへ\",\"fontFamily\":\"Yu Gothic UI\",\"fontSize\":22,\"bold\":true,\"color\":[1,1,0.92,1],\"alignment\":\"center\",\"verticalAlignment\":\"middle\"},\"button\":{\"enabled\":true,\"interactable\":true,\"navigation\":true,\"normalColor\":[0.77,0.8,0.75,1],\"highlightedColor\":[1,1,0.8,1],\"pressedColor\":[0.85,0.78,0.56,1],\"disabledColor\":[0.5,0.5,0.5,1]},\"triggerActions\":{\"actions\":[{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"buttonClick\",\"inputAction\":\"\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":false,\"operation\":\"loadScene\",\"scene\":\"@project/scenes/StageSelect.scene.json\",\"target\":0}]}},{\"active\":true,\"audioSource\":{\"clip\":\"@project/assets/street/audio/ClockBell.wav\",\"loop\":false,\"maxDistance\":20,\"minDistance\":1,\"playOnStart\":false,\"spatial\":false,\"volume\":0.62},\"id\":10,\"name\":\"Clear Bell\",\"parent\":1,\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"translation\":[0,0,0],\"scale\":[1,1,1]},\"id\":11,\"name\":\"Skip Clear Animation\",\"parent\":1,\"active\":false,\"triggerActions\":{\"actions\":[{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Confirm\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"pauseAnimationClip\",\"scene\":\"\",\"target\":5},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Confirm\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"enable\",\"scene\":\"\",\"target\":6},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Confirm\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"disable\",\"scene\":\"\",\"target\":2},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Confirm\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"disable\",\"scene\":\"\",\"target\":11},{\"arrivalTag\":\"\",\"cameraBlendSeconds\":0,\"clipTime\":0,\"contact\":\"any\",\"contactTag\":\"\",\"delaySeconds\":0,\"destination\":0,\"event\":\"inputPressed\",\"inputAction\":\"Confirm\",\"launchSpeed\":12,\"messageName\":\"\",\"once\":true,\"operation\":\"pauseGame\",\"scene\":\"\",\"target\":0}]}},{\"active\":true,\"id\":12,\"image\":{\"color\":[1,0.79,0.33,0],\"enabled\":true,\"fillAmount\":1,\"fillOrigin\":\"left\",\"preserveAspect\":false,\"raycastTarget\":false,\"texture\":\"@project/assets/textures/PrototypeWhite.png\"},\"name\":\"Animated Clear Accent\",\"parent\":2,\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[62,-94],\"sizeDelta\":[84,4]},\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"active\":true,\"id\":13,\"name\":\"Result Heading\",\"parent\":6,\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[62,-166],\"sizeDelta\":[620,62]},\"tag\":\"\",\"text\":{\"alignment\":\"left\",\"bold\":true,\"color\":[1,0.83,0.4,1],\"enabled\":true,\"fontFamily\":\"Yu Gothic UI\",\"fontSize\":43,\"raycastTarget\":false,\"value\":\"ステージクリア\",\"verticalAlignment\":\"middle\"},\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}},{\"active\":true,\"id\":14,\"image\":{\"color\":[1,0.79,0.33,1],\"enabled\":true,\"fillAmount\":1,\"fillOrigin\":\"left\",\"preserveAspect\":false,\"raycastTarget\":false,\"texture\":\"@project/assets/textures/PrototypeWhite.png\"},\"name\":\"Result Accent\",\"parent\":6,\"rectTransform\":{\"anchorMin\":[0,1],\"anchorMax\":[0,1],\"pivot\":[0,1],\"position\":[62,-94],\"sizeDelta\":[84,4]},\"tag\":\"\",\"transform\":{\"rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0,0]}}]}",
+        "baseline": "{\n  \"format\": \"EngineScene\",\n  \"objects\": [\n    {\n      \"active\": true,\n      \"id\": 1,\n      \"name\": \"Stage Clear\",\n      \"parent\": 0,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"canvas\": {\n        \"enabled\": true,\n        \"matchWidthOrHeight\": 0.0,\n        \"referenceSize\": [\n          1280.0,\n          720.0\n        ],\n        \"scaleWithScreen\": true,\n        \"sortOrder\": 2\n      },\n      \"id\": 2,\n      \"name\": \"Clear Presentation\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 3,\n      \"name\": \"Clear Heading Shadow\",\n      \"parent\": 2,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"anchorMin\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"pivot\": [\n          0.5,\n          0.5\n        ],\n        \"position\": [\n          3.0,\n          3.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          550.0,\n          76.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"center\",\n        \"bold\": true,\n        \"color\": [\n          0.05999999865889549,\n          0.07999999821186066,\n          0.12999999523162842,\n          0.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 56.0,\n        \"raycastTarget\": false,\n        \"value\": \"ステージクリア\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 4,\n      \"name\": \"Skip Hint\",\n      \"parent\": 2,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          1.0,\n          1.0\n        ],\n        \"anchorMin\": [\n          1.0,\n          1.0\n        ],\n        \"pivot\": [\n          1.0,\n          1.0\n        ],\n        \"position\": [\n          -48.0,\n          -29.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          230.0,\n          34.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"right\",\n        \"bold\": true,\n        \"color\": [\n          1.0,\n          1.0,\n          0.9599999785423279,\n          1.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 17.0,\n        \"raycastTarget\": false,\n        \"value\": \"決定でスキップ\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"animationPlayer\": {\n        \"asset\": \"@project/assets/common/animations/StageClear.clip.json\",\n        \"bindings\": [\n          {\n            \"slot\": 1,\n            \"target\": 15\n          },\n          {\n            \"slot\": 2,\n            \"target\": 3\n          }\n        ],\n        \"loop\": false,\n        \"playOnStart\": false\n      },\n      \"id\": 5,\n      \"name\": \"Clear Animation\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      },\n      \"triggerActions\": {\n        \"actions\": [\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.7329999804496765,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"animationClipMarker\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"playAudio\",\n            \"scene\": \"\",\n            \"target\": 10\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"animationClipFinished\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"enable\",\n            \"scene\": \"\",\n            \"target\": 6\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"animationClipFinished\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"disable\",\n            \"scene\": \"\",\n            \"target\": 2\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"animationClipFinished\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"disable\",\n            \"scene\": \"\",\n            \"target\": 11\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"animationClipFinished\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"pauseGame\",\n            \"scene\": \"\",\n            \"target\": 0\n          }\n        ]\n      }\n    },\n    {\n      \"active\": false,\n      \"canvas\": {\n        \"enabled\": true,\n        \"matchWidthOrHeight\": 0.0,\n        \"referenceSize\": [\n          1280.0,\n          720.0\n        ],\n        \"scaleWithScreen\": true,\n        \"sortOrder\": 1\n      },\n      \"id\": 6,\n      \"name\": \"Clear Result\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      },\n      \"triggerActions\": {\n        \"actions\": [\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Cancel\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": false,\n            \"operation\": \"loadScene\",\n            \"scene\": \"@project/scenes/StageSelect.scene.json\",\n            \"target\": 0\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Restart\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": false,\n            \"operation\": \"restartScene\",\n            \"scene\": \"\",\n            \"target\": 0\n          }\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 7,\n      \"name\": \"Result Heading Shadow\",\n      \"parent\": 6,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"anchorMin\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"pivot\": [\n          0.5,\n          0.5\n        ],\n        \"position\": [\n          3.0,\n          3.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          550.0,\n          76.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"center\",\n        \"bold\": true,\n        \"color\": [\n          0.05999999865889549,\n          0.07999999821186066,\n          0.12999999523162842,\n          1.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 56.0,\n        \"raycastTarget\": false,\n        \"value\": \"ステージクリア\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"button\": {\n        \"disabledColor\": [\n          0.6299999952316284,\n          0.6299999952316284,\n          0.6299999952316284,\n          0.8199999928474426\n        ],\n        \"enabled\": true,\n        \"highlightedColor\": [\n          0.6000000238418579,\n          1.0,\n          0.8999999761581421,\n          1.0\n        ],\n        \"initialSelection\": true,\n        \"interactable\": true,\n        \"navigation\": true,\n        \"normalColor\": [\n          0.8299999833106995,\n          0.8299999833106995,\n          0.8100000023841858,\n          1.0\n        ],\n        \"pressedColor\": [\n          0.4000000059604645,\n          0.7699999809265137,\n          0.6499999761581421,\n          1.0\n        ]\n      },\n      \"id\": 8,\n      \"image\": {\n        \"color\": [\n          0.10000000149011612,\n          0.12999999523162842,\n          0.18000000715255737,\n          0.9200000166893005\n        ],\n        \"enabled\": true,\n        \"fillAmount\": 1.0,\n        \"fillOrigin\": \"left\",\n        \"preserveAspect\": false,\n        \"raycastTarget\": false,\n        \"texture\": \"\"\n      },\n      \"name\": \"Retry\",\n      \"parent\": 6,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          0.0,\n          1.0\n        ],\n        \"anchorMin\": [\n          0.0,\n          1.0\n        ],\n        \"pivot\": [\n          0.0,\n          1.0\n        ],\n        \"position\": [\n          40.0,\n          -36.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          138.0,\n          40.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"center\",\n        \"bold\": true,\n        \"color\": [\n          1.0,\n          0.9700000286102295,\n          0.8600000143051147,\n          1.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 19.0,\n        \"raycastTarget\": false,\n        \"value\": \"もう一度\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      },\n      \"triggerActions\": {\n        \"actions\": [\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"buttonClick\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": false,\n            \"operation\": \"restartScene\",\n            \"scene\": \"\",\n            \"target\": 0\n          }\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"button\": {\n        \"disabledColor\": [\n          0.6299999952316284,\n          0.6299999952316284,\n          0.6299999952316284,\n          0.8199999928474426\n        ],\n        \"enabled\": true,\n        \"highlightedColor\": [\n          0.6000000238418579,\n          1.0,\n          0.8999999761581421,\n          1.0\n        ],\n        \"interactable\": true,\n        \"navigation\": true,\n        \"normalColor\": [\n          0.8299999833106995,\n          0.8299999833106995,\n          0.8100000023841858,\n          1.0\n        ],\n        \"pressedColor\": [\n          0.4000000059604645,\n          0.7699999809265137,\n          0.6499999761581421,\n          1.0\n        ]\n      },\n      \"id\": 9,\n      \"image\": {\n        \"color\": [\n          0.10000000149011612,\n          0.12999999523162842,\n          0.18000000715255737,\n          0.9200000166893005\n        ],\n        \"enabled\": true,\n        \"fillAmount\": 1.0,\n        \"fillOrigin\": \"left\",\n        \"preserveAspect\": false,\n        \"raycastTarget\": false,\n        \"texture\": \"\"\n      },\n      \"name\": \"Stage Select\",\n      \"parent\": 6,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          0.0,\n          1.0\n        ],\n        \"anchorMin\": [\n          0.0,\n          1.0\n        ],\n        \"pivot\": [\n          0.0,\n          1.0\n        ],\n        \"position\": [\n          190.0,\n          -36.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          138.0,\n          40.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"center\",\n        \"bold\": true,\n        \"color\": [\n          1.0,\n          0.9700000286102295,\n          0.8600000143051147,\n          1.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 19.0,\n        \"raycastTarget\": false,\n        \"value\": \"コース選択\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      },\n      \"triggerActions\": {\n        \"actions\": [\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"buttonClick\",\n            \"inputAction\": \"\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": false,\n            \"operation\": \"loadScene\",\n            \"scene\": \"@project/scenes/StageSelect.scene.json\",\n            \"target\": 0\n          }\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"audioSource\": {\n        \"clip\": \"@project/assets/common/audio/ClearChime.wav\",\n        \"loop\": false,\n        \"maxDistance\": 20.0,\n        \"minDistance\": 1.0,\n        \"playOnStart\": false,\n        \"spatial\": false,\n        \"volume\": 0.6200000047683716\n      },\n      \"id\": 10,\n      \"name\": \"Clear Bell\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": false,\n      \"id\": 11,\n      \"name\": \"Skip Clear Animation\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      },\n      \"triggerActions\": {\n        \"actions\": [\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Confirm\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"pauseAnimationClip\",\n            \"scene\": \"\",\n            \"target\": 5\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Confirm\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"enable\",\n            \"scene\": \"\",\n            \"target\": 6\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Confirm\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"disable\",\n            \"scene\": \"\",\n            \"target\": 2\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Confirm\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"disable\",\n            \"scene\": \"\",\n            \"target\": 11\n          },\n          {\n            \"arrivalTag\": \"\",\n            \"cameraBlendSeconds\": 0.0,\n            \"clipTime\": 0.0,\n            \"contact\": \"any\",\n            \"contactTag\": \"\",\n            \"delaySeconds\": 0.0,\n            \"destination\": 0,\n            \"event\": \"inputPressed\",\n            \"inputAction\": \"Confirm\",\n            \"launchSpeed\": 12.0,\n            \"messageName\": \"\",\n            \"once\": true,\n            \"operation\": \"pauseGame\",\n            \"scene\": \"\",\n            \"target\": 0\n          }\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 13,\n      \"name\": \"Result Heading\",\n      \"parent\": 6,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"anchorMin\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"pivot\": [\n          0.5,\n          0.5\n        ],\n        \"position\": [\n          0.0,\n          0.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          550.0,\n          76.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"center\",\n        \"bold\": true,\n        \"color\": [\n          1.0,\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 56.0,\n        \"raycastTarget\": false,\n        \"value\": \"ステージクリア\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 15,\n      \"name\": \"Animated Clear Heading\",\n      \"parent\": 2,\n      \"rectTransform\": {\n        \"anchorMax\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"anchorMin\": [\n          0.5,\n          0.27000001072883606\n        ],\n        \"pivot\": [\n          0.5,\n          0.5\n        ],\n        \"position\": [\n          0.0,\n          0.0\n        ],\n        \"rotationDegrees\": 0.0,\n        \"sizeDelta\": [\n          550.0,\n          76.0\n        ]\n      },\n      \"tag\": \"\",\n      \"text\": {\n        \"alignment\": \"center\",\n        \"bold\": true,\n        \"color\": [\n          1.0,\n          1.0,\n          1.0,\n          0.0\n        ],\n        \"enabled\": true,\n        \"fontAsset\": \"\",\n        \"fontFamily\": \"M PLUS 1p\",\n        \"fontSize\": 56.0,\n        \"raycastTarget\": false,\n        \"value\": \"ステージクリア\",\n        \"verticalAlignment\": \"middle\"\n      },\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 16,\n      \"name\": \"Clear left_paper\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": false,\n        \"burst\": 0,\n        \"colorEnd\": [\n          1.0,\n          0.6600000262260437,\n          0.07000000029802322,\n          0.0\n        ],\n        \"colorStart\": [\n          1.0,\n          0.6600000262260437,\n          0.07000000029802322,\n          1.0\n        ],\n        \"coneDegrees\": 43.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -4.599999904632568,\n          0.0\n        ],\n        \"lifetime\": [\n          1.0499999523162842,\n          2.0399999618530273\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": 197.0,\n        \"seed\": 919,\n        \"size\": [\n          0.16699999570846558,\n          0.07500000298023224\n        ],\n        \"speed\": [\n          2.049999952316284,\n          4.699999809265137\n        ],\n        \"texture\": \"@project/assets/common/textures/ConfettiPaper.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 17,\n      \"name\": \"Clear left_accent\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": false,\n        \"burst\": 0,\n        \"colorEnd\": [\n          0.05999999865889549,\n          0.9399999976158142,\n          0.7699999809265137,\n          0.0\n        ],\n        \"colorStart\": [\n          0.05999999865889549,\n          0.9399999976158142,\n          0.7699999809265137,\n          1.0\n        ],\n        \"coneDegrees\": 43.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -4.599999904632568,\n          0.0\n        ],\n        \"lifetime\": [\n          1.0499999523162842,\n          2.0399999618530273\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": 197.0,\n        \"seed\": 930,\n        \"size\": [\n          0.16699999570846558,\n          0.07500000298023224\n        ],\n        \"speed\": [\n          2.049999952316284,\n          4.699999809265137\n        ],\n        \"texture\": \"@project/assets/common/textures/ConfettiPaper.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 18,\n      \"name\": \"Clear left_ribbon\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": false,\n        \"burst\": 0,\n        \"colorEnd\": [\n          1.0,\n          0.25999999046325684,\n          0.46000000834465027,\n          0.0\n        ],\n        \"colorStart\": [\n          1.0,\n          0.25999999046325684,\n          0.46000000834465027,\n          1.0\n        ],\n        \"coneDegrees\": 43.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -3.799999952316284,\n          0.0\n        ],\n        \"lifetime\": [\n          1.25,\n          2.049999952316284\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": -112.0,\n        \"seed\": 941,\n        \"size\": [\n          0.3700000047683716,\n          0.17000000178813934\n        ],\n        \"speed\": [\n          2.5,\n          4.849999904632568\n        ],\n        \"texture\": \"@project/assets/common/textures/ConfettiRibbon.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 19,\n      \"name\": \"Clear left_spark\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": true,\n        \"burst\": 0,\n        \"colorEnd\": [\n          1.0,\n          0.9399999976158142,\n          0.6399999856948853,\n          0.0\n        ],\n        \"colorStart\": [\n          1.0,\n          0.9399999976158142,\n          0.6399999856948853,\n          1.0\n        ],\n        \"coneDegrees\": 79.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -2.4000000953674316,\n          0.0\n        ],\n        \"lifetime\": [\n          0.2199999988079071,\n          0.5400000214576721\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": 65.0,\n        \"seed\": 952,\n        \"size\": [\n          0.3400000035762787,\n          0.07000000029802322\n        ],\n        \"speed\": [\n          2.200000047683716,\n          5.800000190734863\n        ],\n        \"texture\": \"@project/assets/common/textures/CrackerSpark.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 20,\n      \"name\": \"Clear right_paper\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": false,\n        \"burst\": 0,\n        \"colorEnd\": [\n          1.0,\n          0.1599999964237213,\n          0.41999998688697815,\n          0.0\n        ],\n        \"colorStart\": [\n          1.0,\n          0.1599999964237213,\n          0.41999998688697815,\n          1.0\n        ],\n        \"coneDegrees\": 43.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -4.599999904632568,\n          0.0\n        ],\n        \"lifetime\": [\n          1.0499999523162842,\n          2.0399999618530273\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": 197.0,\n        \"seed\": 972,\n        \"size\": [\n          0.16699999570846558,\n          0.07500000298023224\n        ],\n        \"speed\": [\n          2.049999952316284,\n          4.699999809265137\n        ],\n        \"texture\": \"@project/assets/common/textures/ConfettiPaper.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 21,\n      \"name\": \"Clear right_accent\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": false,\n        \"burst\": 0,\n        \"colorEnd\": [\n          0.30000001192092896,\n          0.6000000238418579,\n          1.0,\n          0.0\n        ],\n        \"colorStart\": [\n          0.30000001192092896,\n          0.6000000238418579,\n          1.0,\n          1.0\n        ],\n        \"coneDegrees\": 43.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -4.599999904632568,\n          0.0\n        ],\n        \"lifetime\": [\n          1.0499999523162842,\n          2.0399999618530273\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": 197.0,\n        \"seed\": 983,\n        \"size\": [\n          0.16699999570846558,\n          0.07500000298023224\n        ],\n        \"speed\": [\n          2.049999952316284,\n          4.699999809265137\n        ],\n        \"texture\": \"@project/assets/common/textures/ConfettiPaper.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 22,\n      \"name\": \"Clear right_ribbon\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": false,\n        \"burst\": 0,\n        \"colorEnd\": [\n          1.0,\n          0.7599999904632568,\n          0.17000000178813934,\n          0.0\n        ],\n        \"colorStart\": [\n          1.0,\n          0.7599999904632568,\n          0.17000000178813934,\n          1.0\n        ],\n        \"coneDegrees\": 43.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -3.799999952316284,\n          0.0\n        ],\n        \"lifetime\": [\n          1.25,\n          2.049999952316284\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": -112.0,\n        \"seed\": 994,\n        \"size\": [\n          0.3700000047683716,\n          0.17000000178813934\n        ],\n        \"speed\": [\n          2.5,\n          4.849999904632568\n        ],\n        \"texture\": \"@project/assets/common/textures/ConfettiRibbon.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"id\": 23,\n      \"name\": \"Clear right_spark\",\n      \"parent\": 1,\n      \"particleEmitter\": {\n        \"additive\": true,\n        \"burst\": 0,\n        \"colorEnd\": [\n          0.8100000023841858,\n          0.9800000190734863,\n          1.0,\n          0.0\n        ],\n        \"colorStart\": [\n          0.8100000023841858,\n          0.9800000190734863,\n          1.0,\n          1.0\n        ],\n        \"coneDegrees\": 79.0,\n        \"duration\": 0.15000000596046448,\n        \"gravity\": [\n          0.0,\n          -2.4000000953674316,\n          0.0\n        ],\n        \"lifetime\": [\n          0.2199999988079071,\n          0.5400000214576721\n        ],\n        \"localSpace\": false,\n        \"loop\": false,\n        \"maxParticles\": 176,\n        \"playOnStart\": false,\n        \"radius\": 0.14000000059604645,\n        \"rate\": 0.0,\n        \"rotationSpeed\": 65.0,\n        \"seed\": 1005,\n        \"size\": [\n          0.3400000035762787,\n          0.07000000029802322\n        ],\n        \"speed\": [\n          2.200000047683716,\n          5.800000190734863\n        ],\n        \"texture\": \"@project/assets/common/textures/CrackerSpark.png\"\n      },\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"audioSource\": {\n        \"clip\": \"@project/assets/common/audio/ClearCracker.wav\",\n        \"loop\": false,\n        \"maxDistance\": 20.0,\n        \"minDistance\": 1.0,\n        \"playOnStart\": false,\n        \"spatial\": false,\n        \"volume\": 0.5899999737739563\n      },\n      \"id\": 24,\n      \"name\": \"Clear Cracker\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    },\n    {\n      \"active\": true,\n      \"audioSource\": {\n        \"clip\": \"@project/assets/common/audio/ClearCracker.wav\",\n        \"loop\": false,\n        \"maxDistance\": 20.0,\n        \"minDistance\": 1.0,\n        \"playOnStart\": false,\n        \"spatial\": false,\n        \"volume\": 0.5899999737739563\n      },\n      \"id\": 25,\n      \"name\": \"Clear Cracker Right\",\n      \"parent\": 1,\n      \"tag\": \"\",\n      \"transform\": {\n        \"rotation\": [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ],\n        \"scale\": [\n          1.0,\n          1.0,\n          1.0\n        ],\n        \"translation\": [\n          0.0,\n          0.0,\n          0.0\n        ]\n      }\n    }\n  ],\n  \"version\": 89\n}\n",
         "objects": [
           {
-            "source": 1,
-            "instance": 116
+            "instance": 116,
+            "source": 1
           },
           {
-            "source": 2,
-            "instance": 117
+            "instance": 117,
+            "source": 2
           },
           {
-            "source": 3,
-            "instance": 118
+            "instance": 118,
+            "source": 3
           },
           {
-            "source": 4,
-            "instance": 119
+            "instance": 119,
+            "source": 4
           },
           {
-            "source": 5,
-            "instance": 120
+            "instance": 120,
+            "source": 5
           },
           {
-            "source": 6,
-            "instance": 121
+            "instance": 121,
+            "source": 6
           },
           {
-            "source": 7,
-            "instance": 122
+            "instance": 122,
+            "source": 7
           },
           {
-            "source": 8,
-            "instance": 123
+            "instance": 123,
+            "source": 8
           },
           {
-            "source": 9,
-            "instance": 124
+            "instance": 124,
+            "source": 9
           },
           {
-            "source": 10,
-            "instance": 125
+            "instance": 125,
+            "source": 10
           },
           {
-            "source": 11,
-            "instance": 108
+            "instance": 108,
+            "source": 11
           },
           {
-            "source": 12,
-            "instance": 127
+            "instance": 128,
+            "source": 13
           },
           {
-            "source": 13,
-            "instance": 128
+            "instance": 130,
+            "source": 15
           },
           {
-            "source": 14,
-            "instance": 129
+            "instance": 134,
+            "source": 16
           },
           {
-            "source": 15,
-            "instance": 130
+            "instance": 135,
+            "source": 17
+          },
+          {
+            "instance": 136,
+            "source": 18
+          },
+          {
+            "instance": 137,
+            "source": 19
+          },
+          {
+            "instance": 138,
+            "source": 20
+          },
+          {
+            "instance": 139,
+            "source": 21
+          },
+          {
+            "instance": 140,
+            "source": 22
+          },
+          {
+            "instance": 141,
+            "source": 23
+          },
+          {
+            "instance": 142,
+            "source": 24
+          },
+          {
+            "instance": 143,
+            "source": 25
           }
+        ],
+        "root": 116,
+        "source": 1
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4997,7 +5648,7 @@
       "active": true,
       "canvas": {
         "enabled": true,
-        "matchWidthOrHeight": 0,
+        "matchWidthOrHeight": 0.0,
         "referenceSize": [
           1280.0,
           720.0
@@ -5008,169 +5659,103 @@
       "id": 117,
       "name": "Clear Presentation",
       "parent": 116,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 2
+      },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 2,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": true,
       "id": 118,
-      "name": "Clear Heading Backdrop",
+      "name": "Clear Heading Shadow",
       "parent": 117,
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
-        "anchorMax": [
-          0,
-          1
-        ],
-        "pivot": [
-          0,
-          1
-        ],
-        "position": [
-          46,
-          -162
-        ],
-        "sizeDelta": [
-          350,
-          72
-        ]
-      },
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "prefabLink": {
-        "root": 116,
-        "source": 3,
         "asset": "",
         "baseline": "",
-        "objects": []
+        "objects": [],
+        "root": 116,
+        "source": 3
       },
-      "image": {
-        "color": [
-          0.035,
-          0.055,
-          0.065,
-          0
-        ],
-        "enabled": true,
-        "fillAmount": 1,
-        "fillOrigin": "left",
-        "preserveAspect": false,
-        "raycastTarget": false,
-        "texture": "@project/assets/textures/PrototypeWhite.png"
-      }
-    },
-    {
-      "active": true,
-      "id": 130,
-      "name": "Animated Clear Heading",
-      "parent": 117,
       "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
         "anchorMax": [
-          0,
-          1
+          0.5,
+          0.27000001072883606
+        ],
+        "anchorMin": [
+          0.5,
+          0.27000001072883606
         ],
         "pivot": [
-          0,
-          1
+          0.5,
+          0.5
         ],
         "position": [
-          62,
-          -166
+          3.0,
+          3.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          620,
-          62
+          550.0,
+          76.0
         ]
       },
       "tag": "",
       "text": {
-        "alignment": "left",
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          0.83,
-          0.4,
-          0
+          0.05999999865889549,
+          0.07999999821186066,
+          0.12999999523162842,
+          0.0
         ],
         "enabled": true,
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 43,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 56.0,
         "raycastTarget": false,
         "value": "ステージクリア",
         "verticalAlignment": "middle"
       },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 15,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
@@ -5178,94 +5763,74 @@
       "id": 119,
       "name": "Skip Hint",
       "parent": 117,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 4
+      },
       "rectTransform": {
-        "anchorMin": [
-          1,
-          1
-        ],
         "anchorMax": [
-          1,
-          1
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          1.0,
+          1.0
         ],
         "pivot": [
-          1,
-          1
+          1.0,
+          1.0
         ],
         "position": [
-          -42,
-          -31
+          -48.0,
+          -29.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          230,
-          38
+          230.0,
+          34.0
         ]
       },
       "tag": "",
       "text": {
         "alignment": "right",
-        "bold": false,
+        "bold": true,
         "color": [
-          1,
-          1,
-          1,
-          0.85
+          1.0,
+          1.0,
+          0.9599999785423279,
+          1.0
         ],
         "enabled": true,
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 19,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 17.0,
         "raycastTarget": false,
         "value": "決定でスキップ",
         "verticalAlignment": "middle"
       },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 4,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "id": 120,
-      "name": "Clear Animation",
-      "parent": 116,
       "active": true,
       "animationPlayer": {
         "asset": "@project/assets/common/animations/StageClear.clip.json",
@@ -5276,29 +5841,54 @@
           },
           {
             "slot": 2,
-            "target": 127
-          },
-          {
-            "slot": 3,
             "target": 118
           }
         ],
         "loop": false,
         "playOnStart": false
       },
+      "id": 120,
+      "name": "Clear Animation",
+      "parent": 116,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 5
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0.38,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.7329999804496765,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "animationClipMarker",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "playAudio",
@@ -5307,15 +5897,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "animationClipFinished",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "enable",
@@ -5324,15 +5914,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "animationClipFinished",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -5341,15 +5931,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "animationClipFinished",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -5358,15 +5948,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "animationClipFinished",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "pauseGame",
@@ -5374,20 +5964,13 @@
             "target": 0
           }
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 5,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": false,
       "canvas": {
         "enabled": true,
-        "matchWidthOrHeight": 0,
+        "matchWidthOrHeight": 0.0,
         "referenceSize": [
           1280.0,
           720.0
@@ -5398,38 +5981,45 @@
       "id": 121,
       "name": "Skywind Clear Overlay",
       "parent": 116,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 6
+      },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -5438,15 +6028,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Restart",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "restartScene",
@@ -5454,202 +6044,208 @@
             "target": 0
           }
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 6,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": true,
       "id": 122,
-      "image": {
-        "color": [
-          0.035,
-          0.055,
-          0.065,
-          0.67
-        ],
-        "enabled": true,
-        "fillAmount": 1,
-        "fillOrigin": "left",
-        "preserveAspect": false,
-        "raycastTarget": false,
-        "texture": "@project/assets/textures/PrototypeWhite.png"
-      },
-      "name": "Result Background",
+      "name": "Result Heading Shadow",
       "parent": 121,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 7
+      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
         "anchorMax": [
-          1,
-          1
+          0.5,
+          0.27000001072883606
+        ],
+        "anchorMin": [
+          0.5,
+          0.27000001072883606
         ],
         "pivot": [
-          0,
-          1
+          0.5,
+          0.5
         ],
         "position": [
-          0,
-          0
+          3.0,
+          3.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          0,
-          212
+          550.0,
+          76.0
         ]
       },
       "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.05999999865889549,
+          0.07999999821186066,
+          0.12999999523162842,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 56.0,
+        "raycastTarget": false,
+        "value": "ステージクリア",
+        "verticalAlignment": "middle"
+      },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 7,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": true,
-      "id": 123,
-      "name": "Retry",
-      "parent": 121,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
-        "anchorMax": [
-          0,
-          1
-        ],
-        "pivot": [
-          0,
-          1
-        ],
-        "position": [
-          62,
-          -30
-        ],
-        "sizeDelta": [
-          226,
-          48
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.25,
-          0.29,
-          0.25,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "もう一度",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
-        "bold": true,
-        "color": [
-          1,
-          1,
-          0.92,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle"
-      },
       "button": {
+        "disabledColor": [
+          0.6299999952316284,
+          0.6299999952316284,
+          0.6299999952316284,
+          0.8199999928474426
+        ],
         "enabled": true,
+        "highlightedColor": [
+          0.6000000238418579,
+          1.0,
+          0.8999999761581421,
+          1.0
+        ],
+        "initialSelection": true,
         "interactable": true,
         "navigation": true,
-        "initialSelection": true,
         "normalColor": [
-          0.77,
-          0.8,
-          0.75,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          1,
-          0.8,
-          1
+          0.8299999833106995,
+          0.8299999833106995,
+          0.8100000023841858,
+          1.0
         ],
         "pressedColor": [
-          0.85,
-          0.78,
-          0.56,
-          1
+          0.4000000059604645,
+          0.7699999809265137,
+          0.6499999761581421,
+          1.0
+        ]
+      },
+      "id": 123,
+      "image": {
+        "color": [
+          0.10000000149011612,
+          0.12999999523162842,
+          0.18000000715255737,
+          0.9200000166893005
         ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Retry",
+      "parent": 121,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 8
+      },
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          1.0
+        ],
+        "position": [
+          40.0,
+          -36.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          138.0,
+          40.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          0.9700000286102295,
+          0.8600000143051147,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "もう一度",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "restartScene",
@@ -5657,133 +6253,135 @@
             "target": 0
           }
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 8,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": true,
-      "id": 124,
-      "name": "Stage Select",
-      "parent": 121,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
-        "anchorMax": [
-          0,
-          1
-        ],
-        "pivot": [
-          0,
-          1
-        ],
-        "position": [
-          303,
-          -30
-        ],
-        "sizeDelta": [
-          226,
-          48
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.25,
-          0.29,
-          0.25,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "セレクトへ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
-        "bold": true,
-        "color": [
-          1,
-          1,
-          0.92,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle"
-      },
       "button": {
+        "disabledColor": [
+          0.6299999952316284,
+          0.6299999952316284,
+          0.6299999952316284,
+          0.8199999928474426
+        ],
         "enabled": true,
+        "highlightedColor": [
+          0.6000000238418579,
+          1.0,
+          0.8999999761581421,
+          1.0
+        ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.77,
-          0.8,
-          0.75,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          1,
-          0.8,
-          1
+          0.8299999833106995,
+          0.8299999833106995,
+          0.8100000023841858,
+          1.0
         ],
         "pressedColor": [
-          0.85,
-          0.78,
-          0.56,
-          1
+          0.4000000059604645,
+          0.7699999809265137,
+          0.6499999761581421,
+          1.0
+        ]
+      },
+      "id": 124,
+      "image": {
+        "color": [
+          0.10000000149011612,
+          0.12999999523162842,
+          0.18000000715255737,
+          0.9200000166893005
         ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Stage Select",
+      "parent": 121,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 9
+      },
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          1.0
+        ],
+        "position": [
+          190.0,
+          -36.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          138.0,
+          40.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          0.9700000286102295,
+          0.8600000143051147,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "コース選択",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -5791,243 +6389,47 @@
             "target": 0
           }
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 9,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": true,
       "audioSource": {
-        "clip": "@project/assets/street/audio/ClockBell.wav",
+        "clip": "@project/assets/common/audio/ClearChime.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.62
+        "volume": 0.6200000047683716
       },
       "id": 125,
       "name": "Clear Bell",
       "parent": 116,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "prefabLink": {
-        "root": 116,
-        "source": 10,
         "asset": "",
         "baseline": "",
-        "objects": []
-      }
-    },
-    {
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "id": 108,
-      "name": "Skip wind relay clear",
-      "parent": 116,
-      "active": false,
-      "triggerActions": {
-        "actions": [
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0,
-            "destination": 0,
-            "event": "inputPressed",
-            "inputAction": "Confirm",
-            "launchSpeed": 12,
-            "messageName": "",
-            "once": true,
-            "operation": "pauseAnimationClip",
-            "scene": "",
-            "target": 120
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0,
-            "destination": 0,
-            "event": "inputPressed",
-            "inputAction": "Confirm",
-            "launchSpeed": 12,
-            "messageName": "",
-            "once": true,
-            "operation": "enable",
-            "scene": "",
-            "target": 121
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0,
-            "destination": 0,
-            "event": "inputPressed",
-            "inputAction": "Confirm",
-            "launchSpeed": 12,
-            "messageName": "",
-            "once": true,
-            "operation": "disable",
-            "scene": "",
-            "target": 117
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0,
-            "destination": 0,
-            "event": "inputPressed",
-            "inputAction": "Confirm",
-            "launchSpeed": 12,
-            "messageName": "",
-            "once": true,
-            "operation": "disable",
-            "scene": "",
-            "target": 108
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0,
-            "destination": 0,
-            "event": "inputPressed",
-            "inputAction": "Confirm",
-            "launchSpeed": 12,
-            "messageName": "",
-            "once": true,
-            "operation": "pauseGame",
-            "scene": "",
-            "target": 0
-          }
-        ]
-      },
-      "prefabLink": {
+        "objects": [],
         "root": 116,
-        "source": 11,
-        "asset": "",
-        "baseline": "",
-        "objects": []
-      }
-    },
-    {
-      "active": true,
-      "id": 127,
-      "image": {
-        "color": [
-          1,
-          0.79,
-          0.33,
-          0
-        ],
-        "enabled": true,
-        "fillAmount": 1,
-        "fillOrigin": "left",
-        "preserveAspect": false,
-        "raycastTarget": false,
-        "texture": "@project/assets/textures/PrototypeWhite.png"
-      },
-      "name": "Animated Clear Accent",
-      "parent": 117,
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
-        "anchorMax": [
-          0,
-          1
-        ],
-        "pivot": [
-          0,
-          1
-        ],
-        "position": [
-          62,
-          -94
-        ],
-        "sizeDelta": [
-          84,
-          4
-        ]
+        "source": 10
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 12,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
@@ -6035,137 +6437,143 @@
       "id": 128,
       "name": "Result Heading",
       "parent": 121,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 13
+      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
         "anchorMax": [
-          0,
-          1
+          0.5,
+          0.27000001072883606
+        ],
+        "anchorMin": [
+          0.5,
+          0.27000001072883606
         ],
         "pivot": [
-          0,
-          1
+          0.5,
+          0.5
         ],
         "position": [
-          62,
-          -166
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          620,
-          62
+          550.0,
+          76.0
         ]
       },
       "tag": "",
       "text": {
-        "alignment": "left",
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          0.83,
-          0.4,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "enabled": true,
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 43,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 56.0,
         "raycastTarget": false,
         "value": "ステージクリア",
         "verticalAlignment": "middle"
       },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 13,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
       "active": true,
-      "id": 129,
-      "image": {
-        "color": [
-          1,
-          0.79,
-          0.33,
-          1
-        ],
-        "enabled": true,
-        "fillAmount": 1,
-        "fillOrigin": "left",
-        "preserveAspect": false,
-        "raycastTarget": false,
-        "texture": "@project/assets/textures/PrototypeWhite.png"
+      "id": 130,
+      "name": "Animated Clear Heading",
+      "parent": 117,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 15
       },
-      "name": "Result Accent",
-      "parent": 121,
       "rectTransform": {
-        "anchorMin": [
-          0,
-          1
-        ],
         "anchorMax": [
-          0,
-          1
+          0.5,
+          0.27000001072883606
+        ],
+        "anchorMin": [
+          0.5,
+          0.27000001072883606
         ],
         "pivot": [
-          0,
-          1
+          0.5,
+          0.5
         ],
         "position": [
-          62,
-          -94
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          84,
-          4
+          550.0,
+          76.0
         ]
       },
       "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "M PLUS 1p",
+        "fontSize": 56.0,
+        "raycastTarget": false,
+        "value": "ステージクリア",
+        "verticalAlignment": "middle"
+      },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "prefabLink": {
-        "root": 116,
-        "source": 14,
-        "asset": "",
-        "baseline": "",
-        "objects": []
       }
     },
     {
@@ -6173,25 +6581,6 @@
       "id": 131,
       "name": "ゲーム音量",
       "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "script": {
         "asset": "@project/assets/common/scripts/ApplyGameVolume.lua",
         "enabled": true,
@@ -6208,12 +6597,39 @@
           {
             "name": "source3",
             "target": 125
+          },
+          {
+            "name": "source4",
+            "target": 142
+          },
+          {
+            "name": "source5",
+            "target": 143
           }
         ],
         "scenes": [],
         "state": {
-          "sourceCount": 3
+          "sourceCount": 5
         }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
@@ -6221,25 +6637,6 @@
       "id": 132,
       "name": "コースのクリア記録",
       "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "script": {
         "asset": "@project/assets/common/scripts/RecordCourseClear.lua",
         "enabled": true,
@@ -6249,42 +6646,944 @@
         "state": {
           "saveKey": "courseClearRelay"
         }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 133,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroSmile.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": false
+      },
+      "name": "Hero Smile",
+      "parent": 94,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 134,
+      "name": "Clear left_paper",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          1.0,
+          0.6600000262260437,
+          0.07000000029802322,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.6600000262260437,
+          0.07000000029802322,
+          1.0
+        ],
+        "coneDegrees": 43.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -4.599999904632568,
+          0.0
+        ],
+        "lifetime": [
+          1.0499999523162842,
+          2.0399999618530273
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 197.0,
+        "seed": 919,
+        "size": [
+          0.16699999570846558,
+          0.07500000298023224
+        ],
+        "speed": [
+          2.049999952316284,
+          4.699999809265137
+        ],
+        "texture": "@project/assets/common/textures/ConfettiPaper.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 16
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 135,
+      "name": "Clear left_accent",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.05999999865889549,
+          0.9399999976158142,
+          0.7699999809265137,
+          0.0
+        ],
+        "colorStart": [
+          0.05999999865889549,
+          0.9399999976158142,
+          0.7699999809265137,
+          1.0
+        ],
+        "coneDegrees": 43.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -4.599999904632568,
+          0.0
+        ],
+        "lifetime": [
+          1.0499999523162842,
+          2.0399999618530273
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 197.0,
+        "seed": 930,
+        "size": [
+          0.16699999570846558,
+          0.07500000298023224
+        ],
+        "speed": [
+          2.049999952316284,
+          4.699999809265137
+        ],
+        "texture": "@project/assets/common/textures/ConfettiPaper.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 17
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 136,
+      "name": "Clear left_ribbon",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          1.0,
+          0.25999999046325684,
+          0.46000000834465027,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.25999999046325684,
+          0.46000000834465027,
+          1.0
+        ],
+        "coneDegrees": 43.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -3.799999952316284,
+          0.0
+        ],
+        "lifetime": [
+          1.25,
+          2.049999952316284
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": -112.0,
+        "seed": 941,
+        "size": [
+          0.3700000047683716,
+          0.17000000178813934
+        ],
+        "speed": [
+          2.5,
+          4.849999904632568
+        ],
+        "texture": "@project/assets/common/textures/ConfettiRibbon.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 18
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 137,
+      "name": "Clear left_spark",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          1.0,
+          0.9399999976158142,
+          0.6399999856948853,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.9399999976158142,
+          0.6399999856948853,
+          1.0
+        ],
+        "coneDegrees": 79.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -2.4000000953674316,
+          0.0
+        ],
+        "lifetime": [
+          0.2199999988079071,
+          0.5400000214576721
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 65.0,
+        "seed": 952,
+        "size": [
+          0.3400000035762787,
+          0.07000000029802322
+        ],
+        "speed": [
+          2.200000047683716,
+          5.800000190734863
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 19
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 138,
+      "name": "Clear right_paper",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          1.0,
+          0.1599999964237213,
+          0.41999998688697815,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.1599999964237213,
+          0.41999998688697815,
+          1.0
+        ],
+        "coneDegrees": 43.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -4.599999904632568,
+          0.0
+        ],
+        "lifetime": [
+          1.0499999523162842,
+          2.0399999618530273
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 197.0,
+        "seed": 972,
+        "size": [
+          0.16699999570846558,
+          0.07500000298023224
+        ],
+        "speed": [
+          2.049999952316284,
+          4.699999809265137
+        ],
+        "texture": "@project/assets/common/textures/ConfettiPaper.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 20
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 139,
+      "name": "Clear right_accent",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.30000001192092896,
+          0.6000000238418579,
+          1.0,
+          0.0
+        ],
+        "colorStart": [
+          0.30000001192092896,
+          0.6000000238418579,
+          1.0,
+          1.0
+        ],
+        "coneDegrees": 43.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -4.599999904632568,
+          0.0
+        ],
+        "lifetime": [
+          1.0499999523162842,
+          2.0399999618530273
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 197.0,
+        "seed": 983,
+        "size": [
+          0.16699999570846558,
+          0.07500000298023224
+        ],
+        "speed": [
+          2.049999952316284,
+          4.699999809265137
+        ],
+        "texture": "@project/assets/common/textures/ConfettiPaper.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 21
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 140,
+      "name": "Clear right_ribbon",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          1.0,
+          0.7599999904632568,
+          0.17000000178813934,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.7599999904632568,
+          0.17000000178813934,
+          1.0
+        ],
+        "coneDegrees": 43.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -3.799999952316284,
+          0.0
+        ],
+        "lifetime": [
+          1.25,
+          2.049999952316284
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": -112.0,
+        "seed": 994,
+        "size": [
+          0.3700000047683716,
+          0.17000000178813934
+        ],
+        "speed": [
+          2.5,
+          4.849999904632568
+        ],
+        "texture": "@project/assets/common/textures/ConfettiRibbon.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 22
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 141,
+      "name": "Clear right_spark",
+      "parent": 116,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.8100000023841858,
+          0.9800000190734863,
+          1.0,
+          0.0
+        ],
+        "colorStart": [
+          0.8100000023841858,
+          0.9800000190734863,
+          1.0,
+          1.0
+        ],
+        "coneDegrees": 79.0,
+        "duration": 0.15000000596046448,
+        "gravity": [
+          0.0,
+          -2.4000000953674316,
+          0.0
+        ],
+        "lifetime": [
+          0.2199999988079071,
+          0.5400000214576721
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 176,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 65.0,
+        "seed": 1005,
+        "size": [
+          0.3400000035762787,
+          0.07000000029802322
+        ],
+        "speed": [
+          2.200000047683716,
+          5.800000190734863
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 23
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/common/audio/ClearCracker.wav",
+        "loop": false,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.5899999737739563
+      },
+      "id": 142,
+      "name": "Clear Cracker",
+      "parent": 116,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 24
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/common/audio/ClearCracker.wav",
+        "loop": false,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.5899999737739563
+      },
+      "id": 143,
+      "name": "Clear Cracker Right",
+      "parent": 116,
+      "prefabLink": {
+        "asset": "",
+        "baseline": "",
+        "objects": [],
+        "root": 116,
+        "source": 25
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 144,
+      "name": "Player Movement Particles",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/common/scripts/PlayerParticles.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 69
+          },
+          {
+            "name": "dust",
+            "target": 145
+          },
+          {
+            "name": "flecks",
+            "target": 146
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "feetOffset": 0.5
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 145,
+      "name": "Player Dust",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.7799999713897705,
+          0.9100000262260437,
+          0.9599999785423279,
+          0.0
+        ],
+        "colorStart": [
+          0.7799999713897705,
+          0.9100000262260437,
+          0.9599999785423279,
+          0.5799999833106995
+        ],
+        "coneDegrees": 83.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          0.15000000596046448,
+          0.0
+        ],
+        "lifetime": [
+          0.2199999988079071,
+          0.49000000953674316
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.20000000298023224,
+        "rate": 0.0,
+        "rotationSpeed": 50.0,
+        "seed": 539,
+        "size": [
+          0.30000001192092896,
+          0.6800000071525574
+        ],
+        "speed": [
+          0.6499999761581421,
+          1.850000023841858
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 146,
+      "name": "Player Landing Flecks",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.7799999713897705,
+          0.9100000262260437,
+          0.9599999785423279,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.949999988079071,
+          0.7799999713897705,
+          0.9200000166893005
+        ],
+        "coneDegrees": 81.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "lifetime": [
+          0.20999999344348907,
+          0.4399999976158142
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.17000000178813934,
+        "rate": 0.0,
+        "rotationSpeed": 170.0,
+        "seed": 540,
+        "size": [
+          0.1899999976158142,
+          0.03999999910593033
+        ],
+        "speed": [
+          1.2999999523162842,
+          3.4000000953674316
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     }
   ],
   "projectRoot": "..",
-  "version": 83,
-  "fog": {
-    "color": [
-      0.74,
-      0.88,
-      0.95
-    ],
-    "enabled": true,
-    "end": 119,
-    "start": 28,
-    "strength": 0.73
-  },
-  "lighting": {
-    "ambient": 0.55,
-    "color": [
-      1.0,
-      1.0,
-      1.0
-    ],
-    "direction": [
-      1.0,
-      -2.0,
-      1.0
-    ],
-    "intensity": 0.800000011920929,
-    "shadows": {
-      "bias": 0.0005000000237487257,
-      "enabled": false,
-      "extent": 30.0,
-      "normalBias": 0.019999999552965164,
-      "resolution": 1024,
-      "strength": 0.800000011920929
-    }
-  }
+  "version": 89
 }

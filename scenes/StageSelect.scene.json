@@ -1,9 +1,7 @@
 {
   "format": "EngineScene",
-  "version": 77,
-  "projectRoot": "..",
   "lighting": {
-    "ambient": 0.65,
+    "ambient": 0.6499999761581421,
     "color": [
       1.0,
       1.0,
@@ -26,50 +24,50 @@
   },
   "objects": [
     {
+      "active": true,
+      "audioListener": {},
+      "camera": {
+        "farClip": 75.0,
+        "nearClip": 0.10000000149011612,
+        "primary": true,
+        "verticalFovDegrees": 45.0
+      },
       "id": 1,
       "name": "Select showcase camera",
-      "active": true,
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          8.55,
-          -15.8
-        ],
         "rotation": [
-          0.24934128799830768,
-          0,
-          0,
-          0.9684156762978101
+          0.24934129416942596,
+          0.0,
+          0.0,
+          0.9684156775474548
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          8.550000190734863,
+          -15.800000190734863
         ]
-      },
-      "camera": {
-        "primary": true,
-        "verticalFovDegrees": 45,
-        "nearClip": 0.1,
-        "farClip": 75
-      },
-      "audioListener": {}
+      }
     },
     {
       "active": true,
       "directionalLight": {
         "color": [
-          1,
-          0.94,
-          0.83
+          1.0,
+          0.9399999976158142,
+          0.8299999833106995
         ],
-        "intensity": 1.12,
+        "intensity": 1.1200000047683716,
         "shadows": {
           "bias": 0.00019999999494757503,
           "enabled": true,
-          "extent": 25,
+          "extent": 25.0,
           "normalBias": 0.02500000037252903,
           "resolution": 2048,
           "strength": 0.5
@@ -87,41 +85,20 @@
           0.7651181221008301
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
     {
-      "id": 3,
-      "name": "Ring showcase stand",
       "active": true,
-      "parent": 4,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
+      "id": 3,
       "mesh": {
         "model": "@project/assets/select/models/ShowcaseTurntable.glb"
       },
@@ -136,57 +113,57 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 4,
-      "name": "Ring showcase",
-      "active": true,
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "translation": [
-          -7.1,
-          0.46,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          0.89,
-          0.89,
-          0.89
-        ]
-      }
-    },
-    {
-      "id": 5,
-      "name": "Miniature ring",
-      "active": true,
+      },
+      "name": "Ring showcase stand",
       "parent": 4,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          0.02,
-          0
-        ],
         "rotation": [
-          0,
           0.0,
-          0,
+          0.0,
+          0.0,
           1.0
         ],
         "scale": [
-          0.44,
-          0.44,
-          0.44
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 4,
+      "name": "Ring showcase",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.7900000214576721,
+          0.7900000214576721,
+          0.7900000214576721
+        ],
+        "translation": [
+          -9.489999771118164,
+          0.46000000834465027,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 5,
       "mesh": {
         "model": "@project/assets/ring/models/FestivalRing.glb"
       },
@@ -201,32 +178,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 6,
-      "name": "player",
-      "active": true,
+      },
+      "name": "Miniature ring",
       "parent": 4,
       "tag": "",
       "transform": {
-        "translation": [
-          0.55,
-          0.36,
-          -0.8
-        ],
         "rotation": [
-          0,
-          0.9914448613738104,
-          0,
-          -0.1305261922200516
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.56,
-          0.56,
-          0.56
+          0.4399999976158142,
+          0.4399999976158142,
+          0.4399999976158142
+        ],
+        "translation": [
+          0.0,
+          0.019999999552965164,
+          0.0
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 6,
       "mesh": {
         "model": "@project/assets/ring/models/FestivalPlayer.glb"
       },
@@ -241,32 +218,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 7,
-      "name": "chibi",
-      "active": true,
+      },
+      "name": "player",
       "parent": 4,
       "tag": "",
       "transform": {
-        "translation": [
-          -1.27,
-          0.29,
-          0.15
-        ],
         "rotation": [
-          0,
-          0.8870108331782218,
-          0,
-          -0.4617486132350338
+          0.0,
+          0.9914448857307434,
+          0.0,
+          -0.13052618503570557
         ],
         "scale": [
-          0.56,
-          0.56,
-          0.56
+          0.5600000023841858,
+          0.5600000023841858,
+          0.5600000023841858
+        ],
+        "translation": [
+          0.550000011920929,
+          0.36000001430511475,
+          -0.800000011920929
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 7,
       "mesh": {
         "model": "@project/assets/ring/models/FestivalChibi.glb"
       },
@@ -281,32 +258,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 8,
-      "name": "charger",
-      "active": true,
+      },
+      "name": "chibi",
       "parent": 4,
       "tag": "",
       "transform": {
-        "translation": [
-          1.35,
-          0.36,
-          0.6
-        ],
         "rotation": [
-          0,
-          0.8433914458128856,
-          0,
-          0.5372996083468239
+          0.0,
+          0.8870108127593994,
+          0.0,
+          -0.4617486000061035
         ],
         "scale": [
-          0.56,
-          0.56,
-          0.56
+          0.5600000023841858,
+          0.5600000023841858,
+          0.5600000023841858
+        ],
+        "translation": [
+          -1.2699999809265137,
+          0.28999999165534973,
+          0.15000000596046448
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 8,
       "mesh": {
         "model": "@project/assets/ring/models/FestivalCharger.glb"
       },
@@ -321,32 +298,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 9,
-      "name": "heavy",
-      "active": true,
+      },
+      "name": "charger",
       "parent": 4,
       "tag": "",
       "transform": {
-        "translation": [
-          -0.4,
-          0.47,
-          1.3
-        ],
         "rotation": [
-          0,
-          0.3007057995042731,
-          0,
-          0.9537169507482269
+          0.0,
+          0.8433914184570313,
+          0.0,
+          0.537299633026123
         ],
         "scale": [
-          0.74,
-          0.74,
-          0.74
+          0.5600000023841858,
+          0.5600000023841858,
+          0.5600000023841858
+        ],
+        "translation": [
+          1.350000023841858,
+          0.36000001430511475,
+          0.6000000238418579
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 9,
       "mesh": {
         "model": "@project/assets/ring/models/FestivalHeavy.glb"
       },
@@ -361,57 +338,57 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "heavy",
+      "parent": 4,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.30070579051971436,
+          0.0,
+          0.9537169337272644
+        ],
+        "scale": [
+          0.7400000095367432,
+          0.7400000095367432,
+          0.7400000095367432
+        ],
+        "translation": [
+          -0.4000000059604645,
+          0.4699999988079071,
+          1.2999999523162842
+        ]
       }
     },
     {
+      "active": true,
       "id": 10,
       "name": "Town showcase",
-      "active": true,
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          0.46,
-          0
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.89,
-          0.89,
-          0.89
+          0.7900000214576721,
+          0.7900000214576721,
+          0.7900000214576721
+        ],
+        "translation": [
+          -3.1649999618530273,
+          0.46000000834465027,
+          0.0
         ]
       }
     },
     {
-      "id": 11,
-      "name": "Miniature canal street",
       "active": true,
-      "parent": 10,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
+      "id": 11,
       "mesh": {
         "model": "@project/assets/select/models/MiniatureCanalStreet.glb"
       },
@@ -426,32 +403,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 12,
-      "name": "Clock tower",
-      "active": true,
+      },
+      "name": "Miniature canal street",
       "parent": 10,
       "tag": "",
       "transform": {
-        "translation": [
-          0.58,
-          -0.43,
-          1.08
-        ],
         "rotation": [
-          0,
           0.0,
-          0,
+          0.0,
+          0.0,
           1.0
         ],
         "scale": [
-          0.095,
-          0.095,
-          0.095
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 12,
       "mesh": {
         "model": "@project/assets/outlet/models/OutletClockTower.glb"
       },
@@ -466,32 +443,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 13,
-      "name": "Bakery",
-      "active": true,
+      },
+      "name": "Clock tower",
       "parent": 10,
       "tag": "",
       "transform": {
-        "translation": [
-          -1.42,
-          -0.43,
-          -0.92
-        ],
         "rotation": [
-          0,
-          -0.12186934340514748,
-          0,
-          0.992546151641322
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.3,
-          0.3,
-          0.3
+          0.0949999988079071,
+          0.0949999988079071,
+          0.0949999988079071
+        ],
+        "translation": [
+          0.5799999833106995,
+          -0.4300000071525574,
+          1.0800000429153442
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 13,
       "mesh": {
         "model": "@project/assets/outlet/models/Bakery.glb"
       },
@@ -506,32 +483,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 14,
-      "name": "Florist",
-      "active": true,
+      },
+      "name": "Bakery",
       "parent": 10,
       "tag": "",
       "transform": {
-        "translation": [
-          1.27,
-          -0.43,
-          -0.98
-        ],
         "rotation": [
-          0,
-          0.12186934340514748,
-          0,
-          0.992546151641322
+          0.0,
+          -0.12186934053897858,
+          0.0,
+          0.9925461411476135
         ],
         "scale": [
-          0.3,
-          0.3,
-          0.3
+          0.30000001192092896,
+          0.30000001192092896,
+          0.30000001192092896
+        ],
+        "translation": [
+          -1.4199999570846558,
+          -0.4300000071525574,
+          -0.9200000166893005
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 14,
       "mesh": {
         "model": "@project/assets/outlet/models/Florist.glb"
       },
@@ -546,32 +523,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 15,
-      "name": "Cafe",
-      "active": true,
+      },
+      "name": "Florist",
       "parent": 10,
       "tag": "",
       "transform": {
-        "translation": [
-          -1.31,
-          -0.43,
-          0.62
-        ],
         "rotation": [
-          0,
-          -0.15643446504023087,
-          0,
-          0.9876883405951378
+          0.0,
+          0.12186934053897858,
+          0.0,
+          0.9925461411476135
         ],
         "scale": [
-          0.3,
-          0.3,
-          0.3
+          0.30000001192092896,
+          0.30000001192092896,
+          0.30000001192092896
+        ],
+        "translation": [
+          1.2699999809265137,
+          -0.4300000071525574,
+          -0.9800000190734863
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 15,
       "mesh": {
         "model": "@project/assets/outlet/models/Cafe.glb"
       },
@@ -586,32 +563,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 16,
-      "name": "Market stall",
-      "active": true,
+      },
+      "name": "Cafe",
       "parent": 10,
       "tag": "",
       "transform": {
-        "translation": [
-          0.18,
-          -0.43,
-          -0.8
-        ],
         "rotation": [
-          0,
           0.0,
-          0,
-          1.0
+          -0.15643446147441864,
+          0.0,
+          0.9876883625984192
         ],
         "scale": [
-          0.21,
-          0.21,
-          0.21
+          0.30000001192092896,
+          0.30000001192092896,
+          0.30000001192092896
+        ],
+        "translation": [
+          -1.309999942779541,
+          -0.4300000071525574,
+          0.6200000047683716
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 16,
       "mesh": {
         "model": "@project/assets/outlet/models/CanvasFoodStall.glb"
       },
@@ -626,97 +603,97 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Market stall",
+      "parent": 10,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.20999999344348907,
+          0.20999999344348907,
+          0.20999999344348907
+        ],
+        "translation": [
+          0.18000000715255737,
+          -0.4300000071525574,
+          -0.800000011920929
+        ]
       }
     },
     {
+      "active": true,
       "id": 17,
       "name": "Wind showcase",
-      "active": true,
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          7.1,
-          0.46,
-          0
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.89,
-          0.89,
-          0.89
+          0.7900000214576721,
+          0.7900000214576721,
+          0.7900000214576721
+        ],
+        "translation": [
+          3.1649999618530273,
+          0.46000000834465027,
+          0.0
         ]
       }
     },
     {
+      "active": true,
       "id": 18,
+      "mesh": {
+        "model": "@project/assets/skywind/models/FloatingIsland01.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Floating island",
-      "active": true,
       "parent": 17,
       "tag": "",
       "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.3499999940395355,
+          0.3499999940395355,
+          0.3499999940395355
+        ],
         "translation": [
-          -1.22,
+          -1.2200000286102295,
           0.25,
-          -0.92
-        ],
-        "rotation": [
-          0,
-          0.0,
-          0,
-          1.0
-        ],
-        "scale": [
-          0.35,
-          0.35,
-          0.35
+          -0.9200000166893005
         ]
-      },
-      "mesh": {
-        "model": "@project/assets/skywind/models/FloatingIsland01.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
-          0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
-          1.0
-        ],
-        "visible": true
       }
     },
     {
+      "active": true,
       "id": 19,
-      "name": "Floating island",
-      "active": true,
-      "parent": 17,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0.62,
-          0.83,
-          0.52
-        ],
-        "rotation": [
-          0,
-          0.0,
-          0,
-          1.0
-        ],
-        "scale": [
-          0.37,
-          0.37,
-          0.37
-        ]
-      },
       "mesh": {
         "model": "@project/assets/skywind/models/FloatingIsland01.glb"
       },
@@ -731,32 +708,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Floating island",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.3700000047683716,
+          0.3700000047683716,
+          0.3700000047683716
+        ],
+        "translation": [
+          0.6200000047683716,
+          0.8299999833106995,
+          0.5199999809265137
+        ]
       }
     },
     {
+      "active": true,
       "id": 20,
-      "name": "Floating island",
-      "active": true,
-      "parent": 17,
-      "tag": "",
-      "transform": {
-        "translation": [
-          1.44,
-          1.64,
-          1.24
-        ],
-        "rotation": [
-          0,
-          0.0,
-          0,
-          1.0
-        ],
-        "scale": [
-          0.23,
-          0.23,
-          0.23
-        ]
-      },
       "mesh": {
         "model": "@project/assets/skywind/models/FloatingIsland01.glb"
       },
@@ -771,32 +748,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 21,
-      "name": "Windmill",
-      "active": true,
+      },
+      "name": "Floating island",
       "parent": 17,
       "tag": "",
       "transform": {
-        "translation": [
-          0.62,
-          0.83,
-          0.52
-        ],
         "rotation": [
-          0,
           0.0,
-          0,
+          0.0,
+          0.0,
           1.0
         ],
         "scale": [
-          0.45,
-          0.45,
-          0.45
+          0.23000000417232513,
+          0.23000000417232513,
+          0.23000000417232513
+        ],
+        "translation": [
+          1.440000057220459,
+          1.6399999856948853,
+          1.2400000095367432
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 21,
       "mesh": {
         "model": "@project/assets/skywind/models/SkyMill.glb"
       },
@@ -811,32 +788,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 22,
-      "name": "Turning miniature sails",
-      "active": true,
+      },
+      "name": "Windmill",
       "parent": 17,
       "tag": "",
       "transform": {
-        "translation": [
-          0.62,
-          2.355,
-          -0.083
-        ],
         "rotation": [
-          0,
           0.0,
-          0,
+          0.0,
+          0.0,
           1.0
         ],
         "scale": [
-          0.45,
-          0.45,
-          0.45
+          0.44999998807907104,
+          0.44999998807907104,
+          0.44999998807907104
+        ],
+        "translation": [
+          0.6200000047683716,
+          0.8299999833106995,
+          0.5199999809265137
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 22,
       "mesh": {
         "model": "@project/assets/skywind/models/ClothSails.glb"
       },
@@ -852,134 +829,134 @@
         ],
         "visible": true
       },
+      "name": "Turning miniature sails",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.44999998807907104,
+          0.44999998807907104,
+          0.44999998807907104
+        ],
+        "translation": [
+          0.6200000047683716,
+          2.3550000190734863,
+          -0.08299999684095383
+        ]
+      },
       "transformAnimation": {
         "interpolation": "linear",
         "keys": [
           {
             "rotation": [
-              0,
-              0,
+              0.0,
+              0.0,
               0.0,
               1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              0.7071067811865476,
-              0.7071067811865476
+              0.0,
+              0.0,
+              0.7071067690849304,
+              0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 0.75,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
+              0.0,
+              0.0,
               1.0,
-              6.123233995736766e-17
+              6.123234262925839e-17
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 1.5,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              0.7071067811865476,
-              -0.7071067811865475
+              0.0,
+              0.0,
+              0.7071067690849304,
+              -0.7071067690849304
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 2.25,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
             "rotation": [
-              0,
-              0,
-              1.2246467991473532e-16,
+              0.0,
+              0.0,
+              1.2246468525851679e-16,
               -1.0
             ],
             "scale": [
-              1,
-              1,
-              1
+              1.0,
+              1.0,
+              1.0
             ],
             "seconds": 3.0,
             "translation": [
-              0,
-              0,
-              0
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
         "mode": "loop",
         "playOnStart": true,
-        "speed": 1
+        "speed": 1.0
       }
     },
     {
-      "id": 23,
-      "name": "Miniature wind current",
       "active": true,
-      "parent": 17,
-      "tag": "",
-      "transform": {
-        "translation": [
-          -0.35,
-          -0.15,
-          -0.03
-        ],
-        "rotation": [
-          0,
-          0.0,
-          0,
-          1.0
-        ],
-        "scale": [
-          0.24,
-          0.24,
-          0.24
-        ]
-      },
+      "id": 23,
       "mesh": {
         "model": "@project/assets/skywind/models/RisingAirRibbons.glb"
       },
@@ -994,301 +971,301 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Miniature wind current",
+      "parent": 17,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.23999999463558197,
+          0.23999999463558197,
+          0.23999999463558197
+        ],
+        "translation": [
+          -0.3499999940395355,
+          -0.15000000596046448,
+          -0.029999999329447746
+        ]
       }
     },
     {
+      "active": true,
+      "canvas": {
+        "background": true,
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 0
+      },
       "id": 24,
       "name": "Select background",
-      "active": true,
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "canvas": {
-        "enabled": true,
-        "referenceSize": [
-          1280,
-          720
+          1.0,
+          1.0,
+          1.0
         ],
-        "scaleWithScreen": true,
-        "matchWidthOrHeight": 0.5,
-        "sortOrder": 0,
-        "background": true
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 25,
-      "name": "Mint counter backdrop",
       "active": true,
-      "parent": 24,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
+      "id": 25,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/CounterBackdrop.png"
       },
+      "name": "Mint counter backdrop",
+      "parent": 24,
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          1280,
-          720
+          1280.0,
+          720.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/CounterBackdrop.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
+      "active": true,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 2
+      },
       "id": 26,
       "name": "Stage select menu",
-      "active": true,
       "parent": 0,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "canvas": {
-        "enabled": true,
-        "referenceSize": [
-          1280,
-          720
+          1.0,
+          1.0,
+          1.0
         ],
-        "scaleWithScreen": true,
-        "matchWidthOrHeight": 0.5,
-        "sortOrder": 2,
-        "background": false
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
+      "active": true,
       "id": 29,
       "name": "Game name",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          205,
-          31
+          205.0,
+          31.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          870,
-          82
+          870.0,
+          82.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "ぐるっとワールド",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 52,
+        "alignment": "center",
         "bold": true,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 52.0,
+        "raycastTarget": false,
+        "value": "ぐるっとワールド",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
+      "active": true,
       "id": 35,
       "name": "Selected game description",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          170,
-          610
+          170.0,
+          610.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          940,
-          34
+          940.0,
+          34.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "体当たりで敵を押し出し、記録に挑戦。",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 24,
+        "alignment": "center",
         "bold": false,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 24.0,
+        "raycastTarget": false,
+        "value": "体当たりで敵を押し出し、記録に挑戦。",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
+      "active": true,
       "id": 36,
       "name": "Stage selection preview",
-      "active": true,
       "parent": 0,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "script": {
         "asset": "@project/assets/select/scripts/StageSelect.lua",
         "enabled": true,
         "prefabs": [],
-        "scenes": [
-          {
-            "name": "title",
-            "path": "@project/scenes/TitleStreet.scene.json"
-          }
-        ],
         "references": [
           {
             "name": "ring",
@@ -1325,117 +1302,259 @@
           {
             "name": "extra_relay",
             "target": 56
+          },
+          {
+            "name": "manor",
+            "target": 61
+          },
+          {
+            "name": "card_manor",
+            "target": 60
+          }
+        ],
+        "scenes": [
+          {
+            "name": "title",
+            "path": "@project/scenes/TitleStreet.scene.json"
+          },
+          {
+            "name": "outlet",
+            "path": "@project/scenes/OutletPromenade.scene.json"
+          },
+          {
+            "name": "wind",
+            "path": "@project/scenes/SkywindIslands.scene.json"
+          },
+          {
+            "name": "canal",
+            "path": "@project/scenes/CanalMarket.scene.json"
+          },
+          {
+            "name": "relay",
+            "path": "@project/scenes/SkywindTwoCrossings.scene.json"
+          },
+          {
+            "name": "particle_test",
+            "path": "@project/scenes/ParticleTest.scene.json"
+          },
+          {
+            "name": "blast_bridge",
+            "path": "@project/scenes/BlastBridge.scene.json"
+          },
+          {
+            "name": "canal_towers",
+            "path": "@project/scenes/CanalTowers.scene.json"
+          },
+          {
+            "name": "haunted_manor",
+            "path": "@project/scenes/HauntedManor.scene.json"
           }
         ],
         "state": {
-          "standHeight": 0.46,
-          "selectedLift": 0.18
+          "cardTint": {
+            "normal": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "selected": [
+              1,
+              0.92,
+              0.73,
+              1
+            ]
+          },
+          "courses": {
+            "canal": {
+              "button": "extra_canal",
+              "description": "運河沿いの店を巡り、三つのスタンプを届ける。",
+              "preview": "outlet",
+              "saveKey": "courseClearCanal",
+              "title": "運河の商店街",
+              "unlockKey": "courseClearOutlet"
+            },
+            "haunted_manor": {
+              "description": "崩れた大階段を渡り、屋敷の奥の鐘を鳴らす。",
+              "preview": "haunted_manor"
+            },
+            "outlet": {
+              "description": "スタンプを集め、時計台へ。",
+              "preview": "outlet",
+              "saveKey": "courseClearOutlet"
+            },
+            "relay": {
+              "button": "extra_relay",
+              "description": "上昇風に乗り、ふたつの横風を渡る。",
+              "preview": "wind",
+              "saveKey": "courseClearRelay",
+              "title": "ふたつの横風",
+              "unlockKey": "courseClearWind"
+            },
+            "ring": {
+              "description": "体当たりで敵を押し出す。",
+              "preview": "ring"
+            },
+            "wind": {
+              "description": "風に乗って、雲の上へ。",
+              "preview": "wind",
+              "saveKey": "courseClearWind"
+            }
+          },
+          "initialCourse": "ring",
+          "labels": {
+            "clearedSuffix": "　クリア"
+          },
+          "previews": [
+            {
+              "card": "card_ring",
+              "name": "ring",
+              "object": "ring"
+            },
+            {
+              "card": "card_outlet",
+              "name": "outlet",
+              "object": "outlet"
+            },
+            {
+              "card": "card_wind",
+              "name": "wind",
+              "object": "wind"
+            },
+            {
+              "card": "card_manor",
+              "name": "haunted_manor",
+              "object": "manor"
+            }
+          ],
+          "selectedLift": 0.18,
+          "standHeight": 0.46
         }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 37,
-      "name": "おしだせリング button",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          150,
-          499
-        ],
-        "sizeDelta": [
-          316,
-          65
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/WoodenTicket.png",
-        "color": [
-          1,
-          0.92,
-          0.73,
-          1
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": true,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "initialSelection": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 37,
+      "image": {
+        "color": [
+          1.0,
+          0.9200000166893005,
+          0.7300000190734863,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "おしだせリング button",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          37.0,
+          499.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          65.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -1444,15 +1563,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "ring",
             "once": false,
             "operation": "sendScriptMessage",
@@ -1463,188 +1582,190 @@
       }
     },
     {
+      "active": true,
       "id": 38,
       "name": "おしだせリング",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          155,
-          501
+          42.0,
+          501.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          306,
-          60
+          274.0,
+          60.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "おしだせリング",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 28,
+        "alignment": "center",
         "bold": true,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 28.0,
+        "raycastTarget": false,
+        "value": "おしだせリング",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 40,
-      "name": "時計台アウトレット button",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          482,
-          499
-        ],
-        "sizeDelta": [
-          316,
-          65
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/WoodenTicket.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 40,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "時計台アウトレット button",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          353.0,
+          499.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          65.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
-            "messageName": "",
+            "launchSpeed": 12.0,
+            "messageName": "play_outlet",
             "once": false,
-            "operation": "loadScene",
-            "scene": "@project/scenes/OutletPromenade.scene.json",
-            "target": 0
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "outlet",
             "once": false,
             "operation": "sendScriptMessage",
@@ -1655,188 +1776,190 @@
       }
     },
     {
+      "active": true,
       "id": 41,
       "name": "時計台アウトレット",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          487,
-          501
+          358.0,
+          501.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          306,
-          60
+          274.0,
+          60.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "時計台アウトレット",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 28,
+        "alignment": "center",
         "bold": true,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 28.0,
+        "raycastTarget": false,
+        "value": "時計台アウトレット",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 43,
-      "name": "風見の浮島 button",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          814,
-          499
-        ],
-        "sizeDelta": [
-          316,
-          65
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/WoodenTicket.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 43,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "風見の浮島 button",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          669.0,
+          499.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          65.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
-            "messageName": "",
+            "launchSpeed": 12.0,
+            "messageName": "play_wind",
             "once": false,
-            "operation": "loadScene",
-            "scene": "@project/scenes/SkywindIslands.scene.json",
-            "target": 0
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "wind",
             "once": false,
             "operation": "sendScriptMessage",
@@ -1847,171 +1970,173 @@
       }
     },
     {
+      "active": true,
       "id": 44,
       "name": "風見の浮島",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          819,
-          501
+          674.0,
+          501.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          306,
-          60
+          274.0,
+          60.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "風見の浮島",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 28,
+        "alignment": "center",
         "bold": true,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 28.0,
+        "raycastTarget": false,
+        "value": "風見の浮島",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 46,
-      "name": "Return to Title",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          1077,
-          651
-        ],
-        "sizeDelta": [
-          156,
-          38
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/WoodenTicket.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.9,
-          0.7,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 46,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "Return to Title",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          1077.0,
+          651.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          156.0,
+          38.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "return_to_title",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2020,15 +2145,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "return_to_title",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2039,155 +2164,178 @@
       }
     },
     {
+      "active": true,
       "id": 47,
       "name": "Return to Title label",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          1077,
-          651
+          1077.0,
+          651.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          156,
-          38
+          156.0,
+          38.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "タイトルへ",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 20,
+        "alignment": "center",
         "bold": false,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 20.0,
+        "raycastTarget": false,
+        "value": "タイトルへ",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
+      "active": true,
       "id": 48,
       "name": "Menu navigation",
-      "active": true,
       "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          220,
-          657
+          591.0,
+          652.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          840,
-          38
+          471.0,
+          38.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "value": "方向キー／Lスティックで選ぶ　　Enter／A／クリックで決定",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 17,
+        "alignment": "center",
         "bold": false,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 14.0,
+        "raycastTarget": false,
+        "value": "方向キー／Lスティックで選ぶ　　Enter／A／クリックで決定",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 49,
-      "name": "Town showcase stand",
       "active": true,
+      "id": 49,
+      "mesh": {
+        "model": "@project/assets/select/models/ShowcaseTurntable.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Town showcase stand",
       "parent": 10,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
-      },
+      }
+    },
+    {
+      "active": true,
+      "id": 50,
       "mesh": {
         "model": "@project/assets/select/models/ShowcaseTurntable.glb"
       },
@@ -2202,72 +2350,32 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "id": 50,
+      },
       "name": "Wind showcase stand",
-      "active": true,
       "parent": 17,
       "tag": "",
       "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/select/models/ShowcaseTurntable.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
-          0.0,
-          0.0
-        ],
-        "uvScale": [
+          1.0,
           1.0,
           1.0
         ],
-        "visible": true
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 51,
-      "name": "Wooden display counter",
       "active": true,
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
+      "id": 51,
       "mesh": {
         "model": "@project/assets/select/models/WoodenShowcaseCounter.glb"
       },
@@ -2282,97 +2390,118 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Wooden display counter",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
-      "id": 52,
-      "name": "おしだせリング model hit area",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          150,
-          175
-        ],
-        "sizeDelta": [
-          316,
-          324
-        ]
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": false,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 52,
+      "name": "おしだせリング model hit area",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          37.0,
+          163.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          336.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -2381,15 +2510,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "ring",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2400,111 +2529,111 @@
       }
     },
     {
-      "id": 53,
-      "name": "時計台アウトレット model hit area",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          482,
-          175
-        ],
-        "sizeDelta": [
-          316,
-          324
-        ]
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": false,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 53,
+      "name": "時計台アウトレット model hit area",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          353.0,
+          163.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          336.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
-            "messageName": "",
+            "launchSpeed": 12.0,
+            "messageName": "play_outlet",
             "once": false,
-            "operation": "loadScene",
-            "scene": "@project/scenes/OutletPromenade.scene.json",
-            "target": 0
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "outlet",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2515,111 +2644,111 @@
       }
     },
     {
-      "id": 54,
-      "name": "風見の浮島 model hit area",
       "active": true,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          814,
-          175
-        ],
-        "sizeDelta": [
-          316,
-          324
-        ]
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": false,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 54,
+      "name": "風見の浮島 model hit area",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          669.0,
+          163.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          336.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
-            "messageName": "",
+            "launchSpeed": 12.0,
+            "messageName": "play_wind",
             "once": false,
-            "operation": "loadScene",
-            "scene": "@project/scenes/SkywindIslands.scene.json",
-            "target": 0
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "wind",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2630,125 +2759,142 @@
       }
     },
     {
-      "id": 55,
-      "name": "運河の商店街 ボタン",
       "active": false,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          482,
-          567
-        ],
-        "sizeDelta": [
-          316,
-          36
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/WoodenTicket.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 55,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "運河の商店街 ボタン",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          353.0,
+          568.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          36.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.20999999344348907,
+          0.25,
+          0.20999999344348907,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 21.0,
+        "raycastTarget": false,
+        "value": "運河の商店街",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
-            "messageName": "",
+            "launchSpeed": 12.0,
+            "messageName": "play_canal",
             "once": false,
-            "operation": "loadScene",
-            "scene": "@project/scenes/CanalMarket.scene.json",
-            "target": 0
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "canal",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2756,144 +2902,145 @@
             "target": 36
           }
         ]
-      },
-      "text": {
-        "enabled": true,
-        "value": "運河の商店街",
-        "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 21,
-        "bold": true,
-        "color": [
-          0.21,
-          0.25,
-          0.21,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
       }
     },
     {
-      "id": 56,
-      "name": "ふたつの横風 ボタン",
       "active": false,
-      "parent": 26,
-      "tag": "",
-      "transform": {
-        "translation": [
-          0,
-          0,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
-        "anchorMax": [
-          0,
-          0
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          814,
-          567
-        ],
-        "sizeDelta": [
-          316,
-          36
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/select/textures/WoodenTicket.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": false,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          0.94,
-          0.84,
-          1
-        ],
-        "pressedColor": [
-          0.91,
-          0.8,
-          0.63,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 56,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "ふたつの横風 ボタン",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          669.0,
+          568.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          284.0,
+          36.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.20999999344348907,
+          0.25,
+          0.20999999344348907,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 21.0,
+        "raycastTarget": false,
+        "value": "ふたつの横風",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
-            "messageName": "",
+            "launchSpeed": 12.0,
+            "messageName": "play_relay",
             "once": false,
-            "operation": "loadScene",
-            "scene": "@project/scenes/SkywindTwoCrossings.scene.json",
-            "target": 0
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "relay",
             "once": false,
             "operation": "sendScriptMessage",
@@ -2901,23 +3048,762 @@
             "target": 36
           }
         ]
-      },
-      "text": {
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
         "enabled": true,
-        "value": "ふたつの横風",
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 57,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "Particle Test",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          40.0,
+          651.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          171.0,
+          38.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.20999999344348907,
+          0.25,
+          0.20999999344348907,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
         "fontFamily": "UD Digi Kyokasho NK",
-        "fontSize": 21,
+        "fontSize": 18.0,
+        "raycastTarget": false,
+        "value": "パーティクルテスト",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "open_particle_test",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 58,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "Blast Bridge",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          224.0,
+          651.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          166.0,
+          38.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.20999999344348907,
+          0.25,
+          0.20999999344348907,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 18.0,
+        "raycastTarget": false,
+        "value": "爆破で架ける橋",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "open_blast_bridge",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 59,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "Canal Towers",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          403.0,
+          651.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          169.0,
+          38.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.20999999344348907,
+          0.25,
+          0.20999999344348907,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 18.0,
+        "raycastTarget": false,
+        "value": "運河立体市場",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "open_canal_towers",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 60,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/select/textures/WoodenTicket.png"
+      },
+      "name": "Moonshadow Manor",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          985.0,
+          499.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          258.0,
+          65.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
         "bold": true,
         "color": [
-          0.21,
+          0.20999999344348907,
           0.25,
-          0.21,
-          1
+          0.20999999344348907,
+          1.0
         ],
-        "alignment": "center",
-        "verticalAlignment": "middle",
-        "raycastTarget": false
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 27.0,
+        "raycastTarget": false,
+        "value": "月影屋敷",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "open_haunted_manor",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonFocus",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "haunted_manor",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 61,
+      "name": "Moonshadow manor showcase",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.7900000214576721,
+          0.7900000214576721,
+          0.7900000214576721
+        ],
+        "translation": [
+          9.489999771118164,
+          0.46000000834465027,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 62,
+      "mesh": {
+        "model": "@project/assets/select/models/ShowcaseTurntable.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Manor display stand",
+      "parent": 61,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 63,
+      "mesh": {
+        "model": "@project/assets/manor/models/ManorShowcase.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Miniature Moonshadow Manor",
+      "parent": 61,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.9399999976158142,
+          0.8399999737739563,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 64,
+      "name": "月影屋敷 model hit area",
+      "parent": 26,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          985.0,
+          163.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          258.0,
+          336.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "haunted_manor",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonFocus",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "haunted_manor",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 36
+          }
+        ]
       }
     }
-  ]
+  ],
+  "projectRoot": "..",
+  "version": 89
 }

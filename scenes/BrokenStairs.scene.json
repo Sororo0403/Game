@@ -1,0 +1,4921 @@
+{
+  "fog": {
+    "color": [
+      0.5699999928474426,
+      0.6700000166893005,
+      0.6600000262260437
+    ],
+    "enabled": true,
+    "end": 88.0,
+    "start": 28.0,
+    "strength": 0.7799999713897705
+  },
+  "format": "EngineScene",
+  "lighting": {
+    "ambient": 0.6399999856948853,
+    "color": [
+      1.0,
+      0.9100000262260437,
+      0.7699999809265137
+    ],
+    "direction": [
+      0.6800000071525574,
+      -1.0,
+      0.49000000953674316
+    ],
+    "intensity": 0.8199999928474426,
+    "shadows": {
+      "bias": 0.0005000000237487257,
+      "enabled": false,
+      "extent": 38.0,
+      "normalBias": 0.019999999552965164,
+      "resolution": 1024,
+      "strength": 0.699999988079071
+    }
+  },
+  "objects": [
+    {
+      "active": true,
+      "audioListener": {},
+      "character": {
+        "coyoteTime": 0.07999999821186066,
+        "gravity": 20.0,
+        "gravityDirection": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "groundSnapDistance": 0.11999999731779099,
+        "inputEnabled": true,
+        "jumpBufferTime": 0.11999999731779099,
+        "jumpSpeed": 7.5,
+        "moveSpeed": 5.400000095367432,
+        "stepHeight": 0.36000001430511475,
+        "terminalSpeed": 30.0
+      },
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.3199999928474426,
+          0.6499999761581421,
+          0.3199999928474426
+        ],
+        "halfHeight": 0.3499999940395355,
+        "isTrigger": false,
+        "radius": 0.3499999940395355,
+        "shape": "Capsule"
+      },
+      "id": 1,
+      "name": "Player",
+      "parent": 0,
+      "respawn": {
+        "axis": "Y",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "threshold": -5.150000095367432,
+        "useStartPosition": true,
+        "whenAbove": false
+      },
+      "script": {
+        "asset": "@project/assets/outlet/scripts/OutletCombat.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "impactFlash",
+            "target": 85
+          },
+          {
+            "name": "visual",
+            "target": 2
+          },
+          {
+            "name": "life",
+            "target": 78
+          },
+          {
+            "name": "attackFlash",
+            "target": 79
+          },
+          {
+            "name": "hitSparks",
+            "target": 80
+          },
+          {
+            "name": "respawnRequest",
+            "target": 84
+          },
+          {
+            "name": "attackSound",
+            "target": 81
+          },
+          {
+            "name": "hitSound",
+            "target": 82
+          },
+          {
+            "name": "damageSound",
+            "target": 83
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "attackDistance": 2.45,
+          "attackSeconds": 0.24,
+          "attackShape": {
+            "expansionEnd": 0.65,
+            "startScale": 0.48
+          },
+          "cooldownSeconds": 0.37,
+          "invulnerabilitySeconds": 1.15,
+          "lifeLabel": "ライフ %d / %d",
+          "maximumLife": 3,
+          "targets": [
+            {
+              "hitMessage": "outlet_hit",
+              "tag": "outlet_rush_enemy"
+            },
+            {
+              "tag": "outlet_customer"
+            }
+          ],
+          "visual": {
+            "attackSquash": 0.16,
+            "hitParticles": 10,
+            "invulnerabilityFlashSeconds": 0.12,
+            "invulnerabilityTint": 0.45,
+            "turnRate": 16
+          }
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.25,
+          0.7099999785423279,
+          -4.25
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 2,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroBody.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Hero Body",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 3,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroEyes.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Hero Eyes",
+      "parent": 2,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.07000000029802322,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "camera": {
+        "farClip": 220.0,
+        "nearClip": 0.10000000149011612,
+        "primary": true,
+        "verticalFovDegrees": 52.0
+      },
+      "followCamera": {
+        "avoidObstacles": true,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          0.0,
+          1.6799999475479126,
+          4.199999809265137
+        ],
+        "offset": [
+          0.0,
+          5.21999979019165,
+          -7.300000190734863
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 8.0,
+        "target": 1
+      },
+      "id": 4,
+      "name": "Outlet Follow Camera",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.25,
+          5.929999828338623,
+          -11.550000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 5,
+      "name": "Broken stair stage controller",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/broken-stairs/scripts/BrokenStairs.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "upperCamera",
+            "target": 4
+          },
+          {
+            "name": "passageCamera",
+            "target": 6
+          },
+          {
+            "name": "treads",
+            "target": 8
+          },
+          {
+            "name": "ramp",
+            "target": 20
+          },
+          {
+            "name": "chime",
+            "target": 63
+          },
+          {
+            "name": "confetti",
+            "target": 64
+          },
+          {
+            "name": "mode",
+            "target": 70
+          },
+          {
+            "name": "hint",
+            "target": 71
+          },
+          {
+            "name": "clear",
+            "target": 72
+          }
+        ],
+        "scenes": [
+          {
+            "name": "select",
+            "path": "@project/scenes/StageSelect.scene.json"
+          }
+        ],
+        "state": {}
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "camera": {
+        "farClip": 220.0,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 65.0
+      },
+      "followCamera": {
+        "avoidObstacles": false,
+        "clearance": 0.30000001192092896,
+        "lookOffset": [
+          0.0,
+          0.23999999463558197,
+          1.4500000476837158
+        ],
+        "offset": [
+          0.0,
+          1.25,
+          -2.700000047683716
+        ],
+        "orbit": {
+          "enabled": false,
+          "maximumDistance": 20.0,
+          "maximumPitch": 75.0,
+          "minimumDistance": 2.0,
+          "minimumPitch": -75.0,
+          "mouseSensitivity": 0.18000000715255737,
+          "stickSpeed": 120.0,
+          "zoomSensitivity": 1.0
+        },
+        "smoothing": 18.0,
+        "target": 1
+      },
+      "id": 6,
+      "name": "Lower passage follow camera",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.25,
+          -0.25,
+          2.5999999046325684
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          5.400000095367432,
+          0.20000000298023224,
+          4.730000019073486
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 7,
+      "name": "Entrance plaza",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.20000000298023224,
+          -3.9700000286102295
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 8,
+      "name": "Real stair colliders",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 9,
+      "name": "First stair row 1 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.12999999523162842,
+          1.309999942779541
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 10,
+      "name": "First stair row 2 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.4300000071525574,
+          2.4100000858306885
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 11,
+      "name": "Crumbling tread in first flight",
+      "parent": 8,
+      "script": {
+        "asset": "@project/assets/broken-stairs/scripts/CrumblingTread.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "surface",
+            "target": 89
+          },
+          {
+            "name": "intact",
+            "target": 90
+          },
+          {
+            "name": "leftPiece",
+            "target": 91
+          },
+          {
+            "name": "middlePiece",
+            "target": 92
+          },
+          {
+            "name": "rightPiece",
+            "target": 93
+          },
+          {
+            "name": "dust",
+            "target": 94
+          },
+          {
+            "name": "player",
+            "target": 1
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "halfDepth": 0.5500000000000003,
+          "halfWidth": 1.37,
+          "resetSeconds": 5,
+          "warningSeconds": 0.85
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.8300000429153442,
+          0.7300000190734863,
+          3.509999990463257
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.18000000715255737,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 12,
+      "name": "First stair row 3 fragment 2",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          3.0199999809265137,
+          0.7300000190734863,
+          3.509999990463257
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.524999976158142,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 13,
+      "name": "First stair row 4 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.6749999523162842,
+          1.0299999713897705,
+          4.610000133514404
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.11500000208616257,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 14,
+      "name": "First stair row 4 fragment 2",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          3.0850000381469727,
+          1.0299999713897705,
+          4.610000133514404
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 15,
+      "name": "First stair row 5 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          1.3300000429153442,
+          5.710000038146973
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.18000000715255737,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 16,
+      "name": "First stair row 6 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -3.0199999809265137,
+          1.6299999952316284,
+          6.809999942779541
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.4700000286102295,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 17,
+      "name": "First stair row 6 fragment 2",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.7300000190734863,
+          1.6299999952316284,
+          6.809999942779541
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.3200000524520874,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 18,
+      "name": "First stair row 7 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.8799999952316284,
+          1.9299999475479126,
+          7.909999847412109
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.0199999809265137,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 19,
+      "name": "First stair row 8 fragment 1",
+      "parent": 8,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.18000000715255737,
+          2.2300000190734863,
+          9.010000228881836
+        ]
+      }
+    },
+    {
+      "active": false,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.07199999690055847,
+          4.560701847076416
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 20,
+      "name": "Broad slope collider for comparison",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          -0.13273315131664276,
+          0.0,
+          0.0,
+          0.9911518096923828
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          1.1305370330810547,
+          5.1789445877075195
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          5.074999809265137,
+          0.13500000536441803,
+          3.375
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 21,
+      "name": "Lower repair passage",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.0449999570846558,
+          -2.434999942779541,
+          5.824999809265137
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 22,
+      "name": "Repair stair tread 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -2.1075000762939453,
+          5.635000228881836
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 23,
+      "name": "Repair stair tread 2",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -1.8200000524520874,
+          4.985000133514404
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 24,
+      "name": "Repair stair tread 3",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -1.5325000286102295,
+          4.335000038146973
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 25,
+      "name": "Repair stair tread 4",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -1.2450000047683716,
+          3.684999942779541
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 26,
+      "name": "Repair stair tread 5",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -0.9574999809265137,
+          3.0350000858306885
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 27,
+      "name": "Repair stair tread 6",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -0.6700000166893005,
+          2.384999990463257
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 28,
+      "name": "Repair stair tread 7",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -0.3824999928474426,
+          1.7350000143051147
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.32499998807907104
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 29,
+      "name": "Repair stair tread 8",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.695000171661377,
+          -0.0949999988079071,
+          1.0850000381469727
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          5.889999866485596,
+          0.17000000178813934,
+          2.375
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 30,
+      "name": "Collapsed courtyard terrace",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.550000011920929,
+          2.2300000190734863,
+          11.9350004196167
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 31,
+      "name": "Upper stair row 1 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.399999976158142,
+          2.5299999713897705,
+          14.859999656677246
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 32,
+      "name": "Upper stair row 2 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.399999976158142,
+          2.8299999237060547,
+          15.960000038146973
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.4500000476837158,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 33,
+      "name": "Upper stair row 3 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.3499999940395355,
+          3.130000114440918,
+          17.059999465942383
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.19499999284744263,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 34,
+      "name": "Upper stair row 3 fragment 2",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          4.40500020980835,
+          3.130000114440918,
+          17.059999465942383
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.399999976158142,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 35,
+      "name": "Upper stair row 4 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.4000000059604645,
+          3.430000066757202,
+          18.15999984741211
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.200000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 36,
+      "name": "Upper stair row 5 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.399999976158142,
+          3.7300000190734863,
+          19.260000228881836
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.18000000715255737,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 37,
+      "name": "Upper stair row 6 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.6200000047683716,
+          4.03000020980835,
+          20.360000610351563
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.7949999570846558,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 38,
+      "name": "Upper stair row 6 fragment 2",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.805000066757202,
+          4.03000020980835,
+          20.360000610351563
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.7599999904632568,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 39,
+      "name": "Upper stair row 7 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          2.8399999141693115,
+          4.329999923706055,
+          21.459999084472656
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.8499999046325684,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 40,
+      "name": "Upper stair row 8 fragment 1",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.75,
+          4.630000114440918,
+          22.559999465942383
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          4.755000114440918,
+          0.23000000417232513,
+          3.5950000286102295
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 41,
+      "name": "Clock terrace",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.9950000047683716,
+          4.570000171661377,
+          26.704999923706055
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 42,
+      "mesh": {
+        "model": "@project/assets/outlet/models/ArcadeGate.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Weathered gate around the exit",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.9200000166893005,
+          0.9200000166893005,
+          0.9200000166893005
+        ],
+        "translation": [
+          1.350000023841858,
+          4.809999942779541,
+          27.799999237060547
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 43,
+      "mesh": {
+        "model": "@project/assets/outlet/models/OutletClockTower.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Clock tower beyond the ruined hall",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234262925839e-17
+        ],
+        "scale": [
+          0.5099999904632568,
+          0.5099999904632568,
+          0.5099999904632568
+        ],
+        "translation": [
+          1.350000023841858,
+          0.0,
+          34.099998474121094
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          4.175000190734863,
+          0.16500000655651093,
+          7.849999904632568
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 44,
+      "name": "Left shop quay",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -9.274999618530273,
+          -0.26499998569488525,
+          0.05000000074505806
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          4.119999885559082,
+          0.16500000655651093,
+          7.769999980926514
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 45,
+      "name": "Right shop quay",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          9.75,
+          -0.3149999976158142,
+          0.17000000178813934
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.0999999046325684,
+          0.16500000655651093,
+          6.5
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 46,
+      "name": "Upper side ruin",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -9.199999809265137,
+          -0.014999999664723873,
+          18.299999237060547
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          3.5,
+          0.16500000655651093,
+          7.5
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 47,
+      "name": "East upper embankment",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          11.699999809265137,
+          -0.16500000655651093,
+          20.799999237060547
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          9.149999618530273,
+          0.16500000655651093,
+          4.349999904632568
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 48,
+      "name": "Far clock foundations",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.75,
+          -0.3149999976158142,
+          34.75
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 49,
+      "mesh": {
+        "model": "@project/assets/outlet/models/Bakery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Bakery beside the canal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          0.8899999856948853,
+          0.8899999856948853,
+          0.8899999856948853
+        ],
+        "translation": [
+          -8.699999809265137,
+          -0.10000000149011612,
+          -1.9500000476837158
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 50,
+      "mesh": {
+        "model": "@project/assets/outlet/models/Books.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Books beside the canal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          0.8700000047683716,
+          0.8700000047683716,
+          0.8700000047683716
+        ],
+        "translation": [
+          -8.899999618530273,
+          -0.10000000149011612,
+          4.300000190734863
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 51,
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Florist beside the canal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          0.9300000071525574,
+          0.9300000071525574,
+          0.9300000071525574
+        ],
+        "translation": [
+          8.979999542236328,
+          -0.15000000596046448,
+          1.940000057220459
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 52,
+      "mesh": {
+        "model": "@project/assets/outlet/models/Pottery.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Pottery beside the canal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          0.7699999809265137,
+          0.7699999809265137,
+          0.7699999809265137
+        ],
+        "translation": [
+          9.199999809265137,
+          -0.15000000596046448,
+          -4.460000038146973
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 53,
+      "mesh": {
+        "model": "@project/assets/outlet/models/Cafe.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Cafe beside the canal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421
+        ],
+        "translation": [
+          -9.800000190734863,
+          0.15000000596046448,
+          17.420000076293945
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 54,
+      "mesh": {
+        "model": "@project/assets/outlet/models/Florist.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Florist beside the canal",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          0.9100000262260437,
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        "translation": [
+          11.199999809265137,
+          0.0,
+          21.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 55,
+      "mesh": {
+        "model": "@project/assets/outlet/models/CanvasFoodStall.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Left shuttered market booth",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.2164396196603775,
+          0.0,
+          0.9762960076332092
+        ],
+        "scale": [
+          0.7799999713897705,
+          0.7799999713897705,
+          0.7799999713897705
+        ],
+        "translation": [
+          -4.050000190734863,
+          0.0,
+          -6.400000095367432
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 56,
+      "mesh": {
+        "model": "@project/assets/outlet/models/RushMarketCrates.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Terrace market debris",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.10452846437692642,
+          0.0,
+          0.9945219159126282
+        ],
+        "scale": [
+          0.5899999737739563,
+          0.5899999737739563,
+          0.5899999737739563
+        ],
+        "translation": [
+          -4.079999923706055,
+          2.4000000953674316,
+          11.65999984741211
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 57,
+      "mesh": {
+        "model": "@project/assets/outlet/models/RushMarketCrates.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Abandoned pottery crates",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          -0.18223552405834198,
+          0.0,
+          0.9832549095153809
+        ],
+        "scale": [
+          0.6499999761581421,
+          0.6499999761581421,
+          0.6499999761581421
+        ],
+        "translation": [
+          4.239999771118164,
+          4.800000190734863,
+          28.700000762939453
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 58,
+      "mesh": {
+        "model": "@project/assets/street/models/CanalWater.obj"
+      },
+      "meshRenderer": {
+        "textures": [
+          {
+            "path": "@project/assets/street/textures/CanalRipples.png",
+            "slot": 0
+          }
+        ],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          15.0,
+          16.0
+        ],
+        "visible": true
+      },
+      "name": "Water below the stair ruins",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/street/scripts/CanalWater.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [],
+        "scenes": [],
+        "state": {
+          "speed": 0.031
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          43.0,
+          1.0,
+          47.0
+        ],
+        "translation": [
+          0.0,
+          -2.9000000953674316,
+          13.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 59,
+      "mesh": {
+        "model": "@project/assets/broken-stairs/models/BrokenStairMasonry.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Visible staircase, fragments and abutments",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 60,
+      "name": "Courtyard respawn anchor",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.3200000524520874,
+          3.109999895095825,
+          11.84000015258789
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          6.599999904632568,
+          0.9900000095367432,
+          0.6399999856948853
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 61,
+      "name": "Courtyard checkpoint",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.2799999713897705,
+          3.119999885559082,
+          10.430000305175781
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 60,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "setCheckpoint",
+            "scene": "",
+            "target": 1
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "courtyard",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 5
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          2.549999952316284,
+          1.1100000143051147,
+          0.75
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 62,
+      "name": "Finish beyond the arch",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.2999999523162842,
+          5.5,
+          27.829999923706055
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "finish",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 5
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/common/audio/ClearChime.wav",
+        "loop": false,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.6499999761581421
+      },
+      "id": 63,
+      "name": "Finish chime",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.2999999523162842,
+          5.199999809265137,
+          27.829999923706055
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 64,
+      "name": "Finish sparks",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.8999999761581421,
+          0.3499999940395355,
+          0.03999999910593033,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.7699999809265137,
+          0.3199999928474426,
+          1.0
+        ],
+        "coneDegrees": 90.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          -3.5999999046325684,
+          0.0
+        ],
+        "lifetime": [
+          0.5199999809265137,
+          1.4199999570846558
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 120,
+        "playOnStart": false,
+        "radius": 0.550000011920929,
+        "rate": 0.0,
+        "rotationSpeed": 50.0,
+        "seed": 500,
+        "size": [
+          0.3799999952316284,
+          0.11999999731779099
+        ],
+        "speed": [
+          2.5999999046325684,
+          6.5
+        ],
+        "texture": "@project/assets/common/textures/ParticleStar.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          1.2999999523162842,
+          5.630000114440918,
+          27.829999923706055
+        ]
+      }
+    },
+    {
+      "active": true,
+      "canvas": {
+        "background": true,
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 0
+      },
+      "id": 65,
+      "name": "Sky canvas",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 1
+      },
+      "id": 66,
+      "name": "Course information",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 67,
+      "image": {
+        "color": [
+          0.8799999952316284,
+          0.8700000047683716,
+          0.8199999928474426,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/street/textures/StreetMorningSky.png"
+      },
+      "name": "Canal sky",
+      "parent": 65,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          0.0,
+          0.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 68,
+      "image": {
+        "color": [
+          0.07199999690055847,
+          0.12600000202655792,
+          0.1509999930858612,
+          0.9200000166893005
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "HUD backing",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          27.0,
+          22.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          478.0,
+          125.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 69,
+      "name": "Stage title",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          43.0,
+          33.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          430.0,
+          36.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 27.0,
+        "raycastTarget": false,
+        "value": "崩れた運河回廊",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 70,
+      "name": "Collision mode",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          43.0,
+          76.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          430.0,
+          27.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": true,
+        "color": [
+          1.0,
+          0.8100000023841858,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "通常　一段ずつの当たり判定",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 71,
+      "name": "Route hint",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          43.0,
+          106.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          455.0,
+          25.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 16.0,
+        "raycastTarget": false,
+        "value": "",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 72,
+      "image": {
+        "color": [
+          0.07000000029802322,
+          0.4399999976158142,
+          0.3799999952316284,
+          0.9599999785423279
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Clear badge",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.0
+        ],
+        "anchorMin": [
+          0.5,
+          0.0
+        ],
+        "pivot": [
+          0.5,
+          0.0
+        ],
+        "position": [
+          0.0,
+          35.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          195.0,
+          45.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "クリア",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 73,
+      "image": {
+        "color": [
+          0.10000000149011612,
+          0.1899999976158142,
+          0.23000000417232513,
+          0.9399999976158142
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "ステージ選択",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          0.0
+        ],
+        "anchorMin": [
+          1.0,
+          0.0
+        ],
+        "pivot": [
+          1.0,
+          0.0
+        ],
+        "position": [
+          -26.0,
+          24.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          140.0,
+          37.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 16.0,
+        "raycastTarget": false,
+        "value": "ステージ選択",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "back",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 5
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 74,
+      "image": {
+        "color": [
+          0.10000000149011612,
+          0.1899999976158142,
+          0.23000000417232513,
+          0.9399999976158142
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "最初から",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          0.0
+        ],
+        "anchorMin": [
+          1.0,
+          0.0
+        ],
+        "pivot": [
+          1.0,
+          0.0
+        ],
+        "position": [
+          -177.0,
+          24.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          102.0,
+          37.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 16.0,
+        "raycastTarget": false,
+        "value": "最初から",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "restartScene",
+            "scene": "",
+            "target": 0
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "inputPressed",
+            "inputAction": "Restart",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "restartScene",
+            "scene": "",
+            "target": 0
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          0.8999999761581421,
+          0.699999988079071,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": false,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.9100000262260437,
+          0.800000011920929,
+          0.6299999952316284,
+          1.0
+        ]
+      },
+      "id": 75,
+      "image": {
+        "color": [
+          0.10000000149011612,
+          0.1899999976158142,
+          0.23000000417232513,
+          0.9399999976158142
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "判定を比較  H",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          0.0
+        ],
+        "anchorMin": [
+          1.0,
+          0.0
+        ],
+        "pivot": [
+          1.0,
+          0.0
+        ],
+        "position": [
+          -290.0,
+          24.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          143.0,
+          37.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 16.0,
+        "raycastTarget": false,
+        "value": "判定を比較  H",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "compare",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 5
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 76,
+      "name": "Control labels",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          1.0
+        ],
+        "pivot": [
+          0.0,
+          1.0
+        ],
+        "position": [
+          28.0,
+          -23.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          498.0,
+          25.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9900000095367432,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 15.0,
+        "raycastTarget": false,
+        "value": "移動  WASD / 矢印     ジャンプ  Space",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 77,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroSmile.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": false
+      },
+      "name": "Hero Smile",
+      "parent": 2,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 78,
+      "name": "Outlet life counter",
+      "parent": 66,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          0.0
+        ],
+        "anchorMin": [
+          1.0,
+          0.0
+        ],
+        "pivot": [
+          1.0,
+          0.0
+        ],
+        "position": [
+          -26.0,
+          69.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          180.0,
+          28.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "right",
+        "bold": true,
+        "color": [
+          0.9700000286102295,
+          0.9800000190734863,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22.0,
+        "raycastTarget": false,
+        "value": "ライフ 3 / 3",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 79,
+      "mesh": {
+        "model": "@project/assets/street/models/StreetAttackFlash.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Outlet attack flash",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.550000011920929,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 80,
+      "name": "Outlet enemy hit sparks",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          1.0,
+          0.3700000047683716,
+          0.10999999940395355,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.9100000262260437,
+          0.550000011920929,
+          1.0
+        ],
+        "coneDegrees": 88.0,
+        "duration": 0.44999998807907104,
+        "gravity": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "lifetime": [
+          0.20000000298023224,
+          0.3799999952316284
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 48,
+        "playOnStart": false,
+        "radius": 0.1599999964237213,
+        "rate": 0.0,
+        "rotationSpeed": 150.0,
+        "seed": 164,
+        "size": [
+          0.3100000023841858,
+          0.05999999865889549
+        ],
+        "speed": [
+          3.0999999046325684,
+          6.099999904632568
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetAttack.wav",
+        "loop": false,
+        "maxDistance": 15.0,
+        "minDistance": 1.0,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.41999998688697815
+      },
+      "id": 81,
+      "name": "attackSound",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetHit.wav",
+        "loop": false,
+        "maxDistance": 15.0,
+        "minDistance": 1.0,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.41999998688697815
+      },
+      "id": 82,
+      "name": "hitSound",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "audioSource": {
+        "clip": "@project/assets/street/audio/StreetDamage.wav",
+        "loop": false,
+        "maxDistance": 15.0,
+        "minDistance": 1.0,
+        "playOnStart": false,
+        "spatial": false,
+        "volume": 0.41999998688697815
+      },
+      "id": 83,
+      "name": "damageSound",
+      "parent": 1,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          0.699999988079071,
+          0.8999999761581421,
+          0.699999988079071
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": true,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 84,
+      "name": "Outlet player respawn request",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "character",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "enter",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "respawnCharacter",
+            "scene": "",
+            "target": 1
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 85,
+      "name": "Outlet Hit Flash",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.1899999976158142,
+          0.7300000190734863,
+          1.0,
+          0.0
+        ],
+        "colorStart": [
+          0.47999998927116394,
+          0.9399999976158142,
+          1.0,
+          0.800000011920929
+        ],
+        "coneDegrees": 100.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lifetime": [
+          0.09000000357627869,
+          0.1899999976158142
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.11999999731779099,
+        "rate": 0.0,
+        "rotationSpeed": 0.0,
+        "seed": 502,
+        "size": [
+          0.6000000238418579,
+          0.23999999463558197
+        ],
+        "speed": [
+          0.44999998807907104,
+          1.600000023841858
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 86,
+      "name": "Player Movement Particles",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/common/scripts/PlayerParticles.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "dust",
+            "target": 87
+          },
+          {
+            "name": "flecks",
+            "target": 88
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "feetOffset": 0.7
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 87,
+      "name": "Player Dust",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.8299999833106995,
+          0.7300000190734863,
+          0.5600000023841858,
+          0.0
+        ],
+        "colorStart": [
+          0.8299999833106995,
+          0.7300000190734863,
+          0.5600000023841858,
+          0.5799999833106995
+        ],
+        "coneDegrees": 83.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          0.15000000596046448,
+          0.0
+        ],
+        "lifetime": [
+          0.2199999988079071,
+          0.49000000953674316
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.20000000298023224,
+        "rate": 0.0,
+        "rotationSpeed": 50.0,
+        "seed": 500,
+        "size": [
+          0.30000001192092896,
+          0.6800000071525574
+        ],
+        "speed": [
+          0.6499999761581421,
+          1.850000023841858
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 88,
+      "name": "Player Landing Flecks",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.8299999833106995,
+          0.7300000190734863,
+          0.5600000023841858,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.949999988079071,
+          0.7799999713897705,
+          0.9200000166893005
+        ],
+        "coneDegrees": 81.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "lifetime": [
+          0.20999999344348907,
+          0.4399999976158142
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.17000000178813934,
+        "rate": 0.0,
+        "rotationSpeed": 170.0,
+        "seed": 501,
+        "size": [
+          0.1899999976158142,
+          0.03999999910593033
+        ],
+        "speed": [
+          1.2999999523162842,
+          3.4000000953674316
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "collider": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "filter": {
+          "layer": 0,
+          "mask": 4294967295
+        },
+        "halfExtents": [
+          1.3700000047683716,
+          0.17000000178813934,
+          0.550000011920929
+        ],
+        "halfHeight": 0.5,
+        "isTrigger": false,
+        "radius": 0.5,
+        "shape": "Box"
+      },
+      "id": 89,
+      "name": "Crumbling tread support",
+      "parent": 11,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 90,
+      "mesh": {
+        "model": "@project/assets/broken-stairs/models/CrumblingTread.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Cracked tread before falling",
+      "parent": 11,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 91,
+      "mesh": {
+        "model": "@project/assets/broken-stairs/models/CrumblingTreadPiece1.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crumbling tread piece 1",
+      "parent": 11,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 92,
+      "mesh": {
+        "model": "@project/assets/broken-stairs/models/CrumblingTreadPiece2.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crumbling tread piece 2",
+      "parent": 11,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "id": 93,
+      "mesh": {
+        "model": "@project/assets/broken-stairs/models/CrumblingTreadPiece3.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Crumbling tread piece 3",
+      "parent": 11,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 94,
+      "name": "Crumbling tread dust",
+      "parent": 11,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.5600000023841858,
+          0.44999998807907104,
+          0.3199999928474426,
+          0.0
+        ],
+        "colorStart": [
+          0.8299999833106995,
+          0.6899999976158142,
+          0.5400000214576721,
+          0.8799999952316284
+        ],
+        "coneDegrees": 87.0,
+        "duration": 0.25,
+        "gravity": [
+          0.0,
+          -0.6499999761581421,
+          0.0
+        ],
+        "lifetime": [
+          0.3400000035762787,
+          0.699999988079071
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 48,
+        "playOnStart": false,
+        "radius": 0.7599999904632568,
+        "rate": 0.0,
+        "rotationSpeed": 80.0,
+        "seed": 5846,
+        "size": [
+          0.2199999988079071,
+          0.44999998807907104
+        ],
+        "speed": [
+          0.6800000071525574,
+          1.5
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.20499999821186066,
+          0.0
+        ]
+      }
+    }
+  ],
+  "projectRoot": "..",
+  "version": 89
+}

@@ -3,39 +3,39 @@
   "game": {
     "actions": [
       {
-        "name": "Attack",
+        "gamepad": "West",
+        "gamepadAxis": null,
         "keyboard": "J",
         "mouse": null,
-        "gamepad": "West",
-        "gamepadAxis": null
+        "name": "Attack"
       },
       {
-        "name": "Restart",
+        "gamepad": "Menu",
+        "gamepadAxis": null,
         "keyboard": "R",
         "mouse": null,
-        "gamepad": "Menu",
-        "gamepadAxis": null
+        "name": "Restart"
       },
       {
-        "name": "Cancel",
+        "gamepad": "East",
+        "gamepadAxis": null,
         "keyboard": "Escape",
         "mouse": null,
-        "gamepad": "East",
-        "gamepadAxis": null
+        "name": "Cancel"
       },
       {
-        "name": "Confirm",
+        "gamepad": "North",
+        "gamepadAxis": null,
         "keyboard": "Enter",
         "mouse": null,
-        "gamepad": "North",
-        "gamepadAxis": null
+        "name": "Confirm"
       },
       {
-        "name": "FlowerHints",
+        "gamepad": "View",
+        "gamepadAxis": null,
         "keyboard": "H",
         "mouse": null,
-        "gamepad": "View",
-        "gamepadAxis": null
+        "name": "FlowerHints"
       }
     ],
     "camera": {
@@ -57,16 +57,54 @@
     },
     "cameraRelativeMovement": true,
     "format": "EngineGame",
+    "frameTimeLimit": 0.0,
+    "fullscreen": false,
     "gamepadEnabled": true,
     "height": 720,
     "input": {
       "arrowMovement": true,
+      "axisPressThreshold": 0.6000000238418579,
+      "axisReleaseThreshold": 0.4000000059604645,
       "backward": "S",
+      "camera": {
+        "mouseReset": "Middle",
+        "padReset": "RightStick",
+        "rotate": "Right",
+        "stick": "Right",
+        "wheelZoom": true
+      },
+      "dpadMovement": true,
       "forward": "W",
+      "gamepadInteract": "West",
+      "gamepadJump": "South",
       "interact": "E",
       "jump": "Space",
       "left": "A",
-      "right": "D"
+      "leftStickDeadZone": 0.15000000596046448,
+      "moveStick": "Left",
+      "right": "D",
+      "rightStickDeadZone": 0.15000000596046448,
+      "ui": {
+        "alternateSubmit": "Space",
+        "buttons": [
+          "DpadLeft",
+          "DpadRight",
+          "DpadUp",
+          "DpadDown",
+          "South"
+        ],
+        "capturesGameplay": true,
+        "keys": [
+          "Left",
+          "Right",
+          "Up",
+          "Down",
+          "Enter"
+        ],
+        "next": "Tab",
+        "pointer": "Left",
+        "reverseModifier": "Shift"
+      }
     },
     "lighting": {
       "ambient": 0.20000000298023224,
@@ -90,12 +128,40 @@
         "strength": 0.800000011920929
       }
     },
+    "persistentScriptKeys": [
+      "pushRingRecords",
+      "courseClearOutlet",
+      "courseClearWind",
+      "courseClearCanal",
+      "courseClearRelay",
+      "volumeLevel",
+      "backgroundMotion",
+      "streetBestFlowers",
+      "streetBestFullTime",
+      "streetBestClearTime",
+      "streetBestFullSplits",
+      "streetBestClearSplits",
+      "parkUnlocked",
+      "parkBestClearTime",
+      "parkBestFullTime",
+      "parkBestCleanTime",
+      "journeyBestTime",
+      "journeyBestFullTime",
+      "sunriseUnlocked",
+      "sunriseBestClearTime",
+      "sunriseBestCleanTime",
+      "sunriseJourneyBestFullTime"
+    ],
+    "rigidBodyGravity": [
+      0.0,
+      -9.800000190734863,
+      0.0
+    ],
     "scene": "resources/game/scene.json",
-    "title": "GuruttoWorld",
     "settingsId": "gurutto-world",
-    "persistentScriptKeys": ["pushRingRecords",
-      "courseClearOutlet", "courseClearWind", "courseClearCanal", "courseClearRelay", "volumeLevel", "backgroundMotion", "streetBestFlowers", "streetBestFullTime", "streetBestClearTime", "streetBestFullSplits", "streetBestClearSplits", "parkUnlocked", "parkBestClearTime", "parkBestFullTime", "parkBestCleanTime", "journeyBestTime", "journeyBestFullTime", "sunriseUnlocked", "sunriseBestClearTime", "sunriseBestCleanTime", "sunriseJourneyBestFullTime"],
-    "version": 11,
+    "title": "GuruttoWorld",
+    "version": 19,
+    "verticalSync": true,
     "width": 1280
   },
   "startupScene": "scenes/TitleStreet.scene.json",

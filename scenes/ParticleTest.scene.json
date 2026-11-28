@@ -1,0 +1,1756 @@
+{
+  "format": "EngineScene",
+  "lighting": {
+    "ambient": 0.6499999761581421,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "direction": [
+      1.0,
+      -2.0,
+      1.0
+    ],
+    "intensity": 0.800000011920929,
+    "shadows": {
+      "bias": 0.0005000000237487257,
+      "enabled": false,
+      "extent": 30.0,
+      "normalBias": 0.019999999552965164,
+      "resolution": 1024,
+      "strength": 0.800000011920929
+    }
+  },
+  "objects": [
+    {
+      "active": true,
+      "audioListener": {},
+      "camera": {
+        "farClip": 40.0,
+        "nearClip": 0.10000000149011612,
+        "primary": true,
+        "verticalFovDegrees": 43.0
+      },
+      "id": 1,
+      "name": "Particle Test Camera",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          1.149999976158142,
+          7.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "canvas": {
+        "background": true,
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 0
+      },
+      "id": 2,
+      "name": "Lab Background Canvas",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 3,
+      "image": {
+        "color": [
+          0.03999999910593033,
+          0.05299999937415123,
+          0.0820000022649765,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Lab Background",
+      "parent": 2,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          0.0,
+          0.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 1
+      },
+      "id": 4,
+      "name": "Particle Test Controls",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 7,
+      "name": "Particle Test Controller",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/common/scripts/ParticleTest.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "lastEffect",
+            "target": 9
+          },
+          {
+            "name": "landing_1",
+            "target": 50
+          },
+          {
+            "name": "landing_2",
+            "target": 51
+          },
+          {
+            "name": "hit_1",
+            "target": 52
+          },
+          {
+            "name": "hit_2",
+            "target": 53
+          },
+          {
+            "name": "splash_1",
+            "target": 54
+          },
+          {
+            "name": "splash_2",
+            "target": 55
+          },
+          {
+            "name": "wind_1",
+            "target": 56
+          }
+        ],
+        "scenes": [
+          {
+            "name": "select",
+            "path": "@project/scenes/StageSelect.scene.json"
+          }
+        ],
+        "state": {
+          "effects": {
+            "hit": {
+              "label": "ヒット",
+              "layers": [
+                {
+                  "count": 16,
+                  "emitter": "hit_1"
+                },
+                {
+                  "count": 5,
+                  "emitter": "hit_2"
+                }
+              ]
+            },
+            "landing": {
+              "label": "着地",
+              "layers": [
+                {
+                  "count": 20,
+                  "emitter": "landing_1"
+                },
+                {
+                  "count": 12,
+                  "emitter": "landing_2"
+                }
+              ]
+            },
+            "splash": {
+              "label": "水しぶき",
+              "layers": [
+                {
+                  "count": 30,
+                  "emitter": "splash_1"
+                },
+                {
+                  "count": 16,
+                  "emitter": "splash_2"
+                }
+              ]
+            },
+            "wind": {
+              "label": "風",
+              "layers": [
+                {
+                  "count": 20,
+                  "emitter": "wind_1"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 8,
+      "name": "Test Title",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.0
+        ],
+        "anchorMin": [
+          0.5,
+          0.0
+        ],
+        "pivot": [
+          0.5,
+          0.0
+        ],
+        "position": [
+          0.0,
+          36.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          950.0,
+          45.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          0.9300000071525574,
+          0.9599999785423279,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 30.0,
+        "raycastTarget": false,
+        "value": "パーティクルテスト",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 9,
+      "name": "Selected Effect",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.0
+        ],
+        "anchorMin": [
+          0.5,
+          0.0
+        ],
+        "pivot": [
+          0.5,
+          0.0
+        ],
+        "position": [
+          0.0,
+          85.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          950.0,
+          45.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.699999988079071,
+          0.7699999809265137,
+          0.8899999856948853,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "下のボタンからエフェクトを選ぶ",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "colorTint": {
+        "color": [
+          0.2199999988079071,
+          0.28999999165534973,
+          0.41999998688697815
+        ]
+      },
+      "id": 21,
+      "mesh": {
+        "model": "@project/assets/models/box/box.glb"
+      },
+      "meshRenderer": {
+        "textures": [
+          {
+            "path": "@project/assets/textures/PrototypeWhite.png",
+            "slot": 0
+          }
+        ],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Preview Floor",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.25,
+          0.11999999731779099,
+          1.350000023841858
+        ],
+        "translation": [
+          0.0,
+          -0.36000001430511475,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.47999998927116394,
+          0.5,
+          0.550000011920929,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          0.7599999904632568,
+          0.8600000143051147,
+          1.0,
+          1.0
+        ],
+        "initialSelection": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.5400000214576721,
+          0.6700000166893005,
+          0.9399999976158142,
+          1.0
+        ]
+      },
+      "id": 30,
+      "image": {
+        "color": [
+          0.054999999701976776,
+          0.07500000298023224,
+          0.14000000059604645,
+          0.8799999952316284
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Particle landing",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          1.0
+        ],
+        "anchorMin": [
+          0.5,
+          1.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "position": [
+          -420.0,
+          -55.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          154.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.8700000047683716,
+          0.9100000262260437,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "着地",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "landing",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 7
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.47999998927116394,
+          0.5,
+          0.550000011920929,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          0.7599999904632568,
+          0.8600000143051147,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.5400000214576721,
+          0.6700000166893005,
+          0.9399999976158142,
+          1.0
+        ]
+      },
+      "id": 31,
+      "image": {
+        "color": [
+          0.054999999701976776,
+          0.07500000298023224,
+          0.14000000059604645,
+          0.8799999952316284
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Particle hit",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          1.0
+        ],
+        "anchorMin": [
+          0.5,
+          1.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "position": [
+          -252.0,
+          -55.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          154.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.8700000047683716,
+          0.9100000262260437,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "ヒット",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "hit",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 7
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.47999998927116394,
+          0.5,
+          0.550000011920929,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          0.7599999904632568,
+          0.8600000143051147,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.5400000214576721,
+          0.6700000166893005,
+          0.9399999976158142,
+          1.0
+        ]
+      },
+      "id": 32,
+      "image": {
+        "color": [
+          0.054999999701976776,
+          0.07500000298023224,
+          0.14000000059604645,
+          0.8799999952316284
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Particle splash",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          1.0
+        ],
+        "anchorMin": [
+          0.5,
+          1.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "position": [
+          -84.0,
+          -55.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          154.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.8700000047683716,
+          0.9100000262260437,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "水しぶき",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "splash",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 7
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.47999998927116394,
+          0.5,
+          0.550000011920929,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          0.7599999904632568,
+          0.8600000143051147,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.5400000214576721,
+          0.6700000166893005,
+          0.9399999976158142,
+          1.0
+        ]
+      },
+      "id": 33,
+      "image": {
+        "color": [
+          0.054999999701976776,
+          0.07500000298023224,
+          0.14000000059604645,
+          0.8799999952316284
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Particle wind",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          1.0
+        ],
+        "anchorMin": [
+          0.5,
+          1.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "position": [
+          84.0,
+          -55.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          154.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.8700000047683716,
+          0.9100000262260437,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "風",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "wind",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 7
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.47999998927116394,
+          0.5,
+          0.550000011920929,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          0.7599999904632568,
+          0.8600000143051147,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.5400000214576721,
+          0.6700000166893005,
+          0.9399999976158142,
+          1.0
+        ]
+      },
+      "id": 34,
+      "image": {
+        "color": [
+          0.054999999701976776,
+          0.07500000298023224,
+          0.14000000059604645,
+          0.8799999952316284
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Particle clear",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          1.0
+        ],
+        "anchorMin": [
+          0.5,
+          1.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "position": [
+          252.0,
+          -55.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          154.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.8700000047683716,
+          0.9100000262260437,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "消去",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "clear",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 7
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.47999998927116394,
+          0.5,
+          0.550000011920929,
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          0.7599999904632568,
+          0.8600000143051147,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.5400000214576721,
+          0.6700000166893005,
+          0.9399999976158142,
+          1.0
+        ]
+      },
+      "id": 35,
+      "image": {
+        "color": [
+          0.054999999701976776,
+          0.07500000298023224,
+          0.14000000059604645,
+          0.8799999952316284
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Particle back",
+      "parent": 4,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          1.0
+        ],
+        "anchorMin": [
+          0.5,
+          1.0
+        ],
+        "pivot": [
+          0.5,
+          1.0
+        ],
+        "position": [
+          420.0,
+          -55.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          154.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": false,
+        "color": [
+          0.8700000047683716,
+          0.9100000262260437,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "UD Digi Kyokasho NK",
+        "fontSize": 19.0,
+        "raycastTarget": false,
+        "value": "戻る",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "back",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 7
+          }
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 50,
+      "name": "Particle landing_1",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.8299999833106995,
+          0.7300000190734863,
+          0.5600000023841858,
+          0.0
+        ],
+        "colorStart": [
+          0.8299999833106995,
+          0.7300000190734863,
+          0.5600000023841858,
+          0.5799999833106995
+        ],
+        "coneDegrees": 83.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          0.15000000596046448,
+          0.0
+        ],
+        "lifetime": [
+          0.2199999988079071,
+          0.49000000953674316
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.20000000298023224,
+        "rate": 0.0,
+        "rotationSpeed": 50.0,
+        "seed": 500,
+        "size": [
+          0.30000001192092896,
+          0.6800000071525574
+        ],
+        "speed": [
+          0.6499999761581421,
+          1.850000023841858
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.15000000596046448,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 51,
+      "name": "Particle landing_2",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.8299999833106995,
+          0.7300000190734863,
+          0.5600000023841858,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.949999988079071,
+          0.7799999713897705,
+          0.9200000166893005
+        ],
+        "coneDegrees": 81.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "lifetime": [
+          0.20999999344348907,
+          0.4399999976158142
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.17000000178813934,
+        "rate": 0.0,
+        "rotationSpeed": 170.0,
+        "seed": 501,
+        "size": [
+          0.1899999976158142,
+          0.03999999910593033
+        ],
+        "speed": [
+          1.2999999523162842,
+          3.4000000953674316
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.12999999523162842,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 52,
+      "name": "Particle hit_1",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.6800000071525574,
+          0.6187999844551086,
+          0.3264000117778778,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.9100000262260437,
+          0.47999998927116394,
+          0.9599999785423279
+        ],
+        "coneDegrees": 126.0,
+        "duration": 0.25,
+        "gravity": [
+          0.0,
+          -2.1500000953674316,
+          0.0
+        ],
+        "lifetime": [
+          0.14000000059604645,
+          0.33000001311302185
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 100,
+        "playOnStart": false,
+        "radius": 0.14000000059604645,
+        "rate": 0.0,
+        "rotationSpeed": 80.0,
+        "seed": 5330,
+        "size": [
+          0.3400000035762787,
+          0.052000001072883606
+        ],
+        "speed": [
+          2.0999999046325684,
+          5.099999904632568
+        ],
+        "texture": "@project/assets/common/textures/ParticleStar.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.699999988079071,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 53,
+      "name": "Particle hit_2",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.1899999976158142,
+          0.7300000190734863,
+          1.0,
+          0.0
+        ],
+        "colorStart": [
+          0.47999998927116394,
+          0.9399999976158142,
+          1.0,
+          0.800000011920929
+        ],
+        "coneDegrees": 100.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lifetime": [
+          0.09000000357627869,
+          0.1899999976158142
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.11999999731779099,
+        "rate": 0.0,
+        "rotationSpeed": 0.0,
+        "seed": 502,
+        "size": [
+          0.6000000238418579,
+          0.23999999463558197
+        ],
+        "speed": [
+          0.44999998807907104,
+          1.600000023841858
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.699999988079071,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 54,
+      "name": "Particle splash_1",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.33000001311302185,
+          0.7099999785423279,
+          0.8500000238418579,
+          0.0
+        ],
+        "colorStart": [
+          0.5799999833106995,
+          0.8899999856948853,
+          1.0,
+          0.8799999952316284
+        ],
+        "coneDegrees": 58.0,
+        "duration": 0.5,
+        "gravity": [
+          0.0,
+          -10.0,
+          0.0
+        ],
+        "lifetime": [
+          0.27000001072883606,
+          0.550000011920929
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.18000000715255737,
+        "rate": 0.0,
+        "rotationSpeed": 0.0,
+        "seed": 344,
+        "size": [
+          0.17000000178813934,
+          0.03500000014901161
+        ],
+        "speed": [
+          1.399999976158142,
+          4.599999904632568
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.12999999523162842,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 55,
+      "name": "Particle splash_2",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.46000000834465027,
+          0.8100000023841858,
+          0.9399999976158142,
+          0.0
+        ],
+        "colorStart": [
+          0.7400000095367432,
+          0.9599999785423279,
+          1.0,
+          0.75
+        ],
+        "coneDegrees": 78.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          -0.699999988079071,
+          0.0
+        ],
+        "lifetime": [
+          0.18000000715255737,
+          0.49000000953674316
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.20000000298023224,
+        "rate": 0.0,
+        "rotationSpeed": 90.0,
+        "seed": 554,
+        "size": [
+          0.23999999463558197,
+          0.6000000238418579
+        ],
+        "speed": [
+          0.6499999761581421,
+          1.899999976158142
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.12999999523162842,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 56,
+      "name": "Particle wind_1",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.29919999837875366,
+          0.6051999926567078,
+          0.6800000071525574,
+          0.0
+        ],
+        "colorStart": [
+          0.4399999976158142,
+          0.8899999856948853,
+          1.0,
+          0.9599999785423279
+        ],
+        "coneDegrees": 13.0,
+        "duration": 0.25,
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lifetime": [
+          0.23000000417232513,
+          0.49000000953674316
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 105,
+        "playOnStart": false,
+        "radius": 0.23000000417232513,
+        "rate": 0.0,
+        "rotationSpeed": 80.0,
+        "seed": 5563,
+        "size": [
+          0.2800000011920929,
+          0.07500000298023224
+        ],
+        "speed": [
+          2.200000047683716,
+          4.699999809265137
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          -0.5,
+          0.8660253882408142
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.800000011920929,
+          0.8500000238418579,
+          0.0
+        ]
+      }
+    }
+  ],
+  "projectRoot": "..",
+  "version": 89
+}

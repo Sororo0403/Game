@@ -1,66 +1,42 @@
 {
   "format": "EnginePrefab",
-  "version": 2,
-  "root": 1,
   "nextSourceId": 7,
+  "root": 1,
   "scene": {
     "format": "EngineScene",
-    "version": 83,
     "objects": [
       {
+        "active": true,
         "id": 1,
         "name": "start-island",
-        "tag": "",
         "parent": 0,
-        "active": true,
+        "tag": "",
         "transform": {
-          "translation": [
-            0,
-            0,
-            0
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
-        "id": 2,
-        "name": "Starting Island Collider",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            0.0,
-            -0.3,
-            3.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
         "collider": {
           "center": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ],
           "filter": {
             "layer": 0,
@@ -68,39 +44,40 @@
           },
           "halfExtents": [
             3.0,
-            0.3,
+            0.30000001192092896,
             3.0
           ],
           "halfHeight": 0.5,
           "isTrigger": false,
           "radius": 0.5,
           "shape": "Box"
+        },
+        "id": 2,
+        "name": "Starting Island Collider",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            -0.30000001192092896,
+            3.0
+          ]
         }
       },
       {
-        "id": 3,
-        "name": "Starting Island",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            0.0,
-            0.0,
-            3.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.5384615384615385,
-            0.8,
-            2.027027027027027
-          ]
-        },
+        "id": 3,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -115,83 +92,106 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Starting Island",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.5384615659713745,
+            0.800000011920929,
+            2.027027130126953
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            3.0
+          ]
         }
       },
       {
+        "active": true,
         "id": 4,
         "name": "Player Spawn",
-        "tag": "stage-spawn",
         "parent": 1,
-        "active": true,
+        "tag": "stage-spawn",
         "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
           "translation": [
             0.0,
             0.0,
             1.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
           ]
         }
       },
       {
+        "active": true,
         "id": 5,
         "name": "Route Sign",
-        "tag": "stage-decor:roadside",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:roadside",
         "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
           "translation": [
             -2.0,
             0.0,
             3.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
           ]
         }
       },
       {
+        "active": true,
         "id": 6,
         "name": "out",
-        "tag": "stage-exit:walk",
         "parent": 1,
-        "active": true,
+        "tag": "stage-exit:walk",
         "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
           "translation": [
             0.0,
             0.0,
             6.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
           ]
         }
       }
-    ]
-  }
+    ],
+    "version": 89
+  },
+  "version": 2
 }

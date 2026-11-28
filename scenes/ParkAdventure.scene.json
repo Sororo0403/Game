@@ -1,18 +1,18 @@
 {
-  "format": "EngineScene",
   "fog": {
     "color": [
-      0.77,
-      0.89,
-      0.95
+      0.7699999809265137,
+      0.8899999856948853,
+      0.949999988079071
     ],
     "enabled": true,
-    "end": 95,
-    "start": 42,
+    "end": 95.0,
+    "start": 42.0,
     "strength": 0.5
   },
+  "format": "EngineScene",
   "lighting": {
-    "ambient": 0.4,
+    "ambient": 0.4000000059604645,
     "color": [
       1.0,
       1.0,
@@ -38,15 +38,19 @@
       "active": true,
       "audioListener": {},
       "character": {
-        "airFloatDelay": 0.25,
-        "airFloatDuration": 0.85,
         "coyoteTime": 0.07999999821186066,
         "gravity": 20.0,
+        "gravityDirection": [
+          0.0,
+          -1.0,
+          0.0
+        ],
         "groundSnapDistance": 0.11999999731779099,
+        "inputEnabled": true,
         "jumpBufferTime": 0.11999999731779099,
         "jumpSpeed": 7.5,
-        "moveSpeed": 4.6,
-        "stepHeight": 0.36,
+        "moveSpeed": 4.599999904632568,
+        "stepHeight": 0.36000001430511475,
         "terminalSpeed": 30.0
       },
       "collider": {
@@ -64,22 +68,37 @@
           0.6499999761581421,
           0.3199999928474426
         ],
-        "halfHeight": 0.35,
+        "halfHeight": 0.3499999940395355,
         "isTrigger": false,
-        "radius": 0.35,
+        "radius": 0.3499999940395355,
         "shape": "Capsule"
       },
       "id": 1,
       "name": "Player",
       "parent": 0,
       "respawn": {
-        "minimumY": -3,
+        "axis": "Y",
         "position": [
           0.0,
           0.0,
           0.0
         ],
-        "useStartPosition": true
+        "threshold": -3.0,
+        "useStartPosition": true,
+        "whenAbove": false
+      },
+      "script": {
+        "asset": "@project/assets/park/scripts/ParkHeroFacing.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "visual",
+            "target": 2
+          }
+        ],
+        "scenes": [],
+        "state": {}
       },
       "tag": "",
       "transform": {
@@ -95,23 +114,10 @@
           1.0
         ],
         "translation": [
-          0,
-          0.7,
-          0
+          0.0,
+          0.699999988079071,
+          0.0
         ]
-      },
-      "script": {
-        "asset": "@project/assets/park/scripts/ParkHeroFacing.lua",
-        "enabled": true,
-        "prefabs": [],
-        "references": [
-          {
-            "name": "visual",
-            "target": 2
-          }
-        ],
-        "scenes": [],
-        "state": {}
       }
     },
     {
@@ -157,40 +163,40 @@
     {
       "active": true,
       "id": 3,
+      "mesh": {
+        "model": "@project/assets/models/hero/StreetHeroEyes.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Park Hero Eyes",
       "parent": 2,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          -0.07,
-          0
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/models/hero/StreetHeroEyes.glb"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
+          0.0,
+          -0.07000000029802322,
+          0.0
         ]
       }
     },
@@ -206,14 +212,14 @@
         "avoidObstacles": true,
         "clearance": 0.30000001192092896,
         "lookOffset": [
-          0,
-          1.05,
-          2.8
+          0.0,
+          1.0499999523162842,
+          2.799999952316284
         ],
         "offset": [
-          0,
-          5,
-          -7.8
+          0.0,
+          5.0,
+          -7.800000190734863
         ],
         "orbit": {
           "enabled": false,
@@ -282,7 +288,7 @@
         "shadows": {
           "bias": 0.00019999999494757503,
           "enabled": true,
-          "extent": 55,
+          "extent": 55.0,
           "normalBias": 0.02500000037252903,
           "resolution": 2048,
           "strength": 0.7900000214576721
@@ -300,14 +306,14 @@
           0.7651181221008301
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -335,9 +341,9 @@
       },
       "colorTint": {
         "color": [
-          0.43,
-          0.59,
-          0.29
+          0.4300000071525574,
+          0.5899999737739563,
+          0.28999999165534973
         ]
       },
       "id": 6,
@@ -372,13 +378,13 @@
           1.0
         ],
         "scale": [
-          6,
-          0.3,
+          6.0,
+          0.30000001192092896,
           4.5
         ],
         "translation": [
-          0,
-          -0.33,
+          0.0,
+          -0.33000001311302185,
           -0.5
         ]
       }
@@ -407,9 +413,9 @@
       },
       "colorTint": {
         "color": [
-          0.74,
-          0.64,
-          0.49
+          0.7400000095367432,
+          0.6399999856948853,
+          0.49000000953674316
         ]
       },
       "id": 7,
@@ -445,13 +451,13 @@
         ],
         "scale": [
           5.5,
-          0.1,
-          0.6
+          0.10000000149011612,
+          0.6000000238418579
         ],
         "translation": [
-          0,
-          -0.1,
-          3.4
+          0.0,
+          -0.10000000149011612,
+          3.4000000953674316
         ]
       }
     },
@@ -459,9 +465,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.22,
-          0.61,
-          0.72
+          0.2199999988079071,
+          0.6100000143051147,
+          0.7200000286102295
         ]
       },
       "id": 8,
@@ -496,13 +502,13 @@
           1.0
         ],
         "scale": [
-          6,
-          0.05,
+          6.0,
+          0.05000000074505806,
           4.5
         ],
         "translation": [
-          0,
-          -0.72,
+          0.0,
+          -0.7200000286102295,
           8.5
         ]
       }
@@ -531,9 +537,9 @@
       },
       "colorTint": {
         "color": [
-          0.74,
-          0.64,
-          0.49
+          0.7400000095367432,
+          0.6399999856948853,
+          0.49000000953674316
         ]
       },
       "id": 9,
@@ -569,13 +575,13 @@
         ],
         "scale": [
           5.5,
-          0.1,
-          0.6
+          0.10000000149011612,
+          0.6000000238418579
         ],
         "translation": [
-          0,
-          -0.1,
-          13.6
+          0.0,
+          -0.10000000149011612,
+          13.600000381469727
         ]
       }
     },
@@ -603,9 +609,9 @@
       },
       "colorTint": {
         "color": [
-          0.45,
-          0.62,
-          0.3
+          0.44999998807907104,
+          0.6200000047683716,
+          0.30000001192092896
         ]
       },
       "id": 10,
@@ -640,14 +646,14 @@
           1.0
         ],
         "scale": [
-          6,
-          0.28,
-          7.9
+          6.0,
+          0.2800000011920929,
+          7.900000095367432
         ],
         "translation": [
-          0,
-          -0.28,
-          22.1
+          0.0,
+          -0.2800000011920929,
+          22.100000381469727
         ]
       }
     },
@@ -675,9 +681,9 @@
       },
       "colorTint": {
         "color": [
-          0.81,
-          0.79,
-          0.69
+          0.8100000023841858,
+          0.7900000214576721,
+          0.6899999976158142
         ]
       },
       "id": 11,
@@ -712,14 +718,14 @@
           1.0
         ],
         "scale": [
-          0.81,
-          0.17,
-          0.72
+          0.8100000023841858,
+          0.17000000178813934,
+          0.7200000286102295
         ],
         "translation": [
-          -3.6,
-          -0.13,
-          5.65
+          -3.5999999046325684,
+          -0.12999999523162842,
+          5.650000095367432
         ]
       }
     },
@@ -747,9 +753,9 @@
       },
       "colorTint": {
         "color": [
-          0.81,
-          0.79,
-          0.69
+          0.8100000023841858,
+          0.7900000214576721,
+          0.6899999976158142
         ]
       },
       "id": 12,
@@ -784,14 +790,14 @@
           1.0
         ],
         "scale": [
-          0.81,
-          0.17,
-          0.72
+          0.8100000023841858,
+          0.17000000178813934,
+          0.7200000286102295
         ],
         "translation": [
-          -3.6,
-          -0.13,
-          8.4
+          -3.5999999046325684,
+          -0.12999999523162842,
+          8.399999618530273
         ]
       }
     },
@@ -819,9 +825,9 @@
       },
       "colorTint": {
         "color": [
-          0.81,
-          0.79,
-          0.69
+          0.8100000023841858,
+          0.7900000214576721,
+          0.6899999976158142
         ]
       },
       "id": 13,
@@ -856,19 +862,28 @@
           1.0
         ],
         "scale": [
-          0.81,
-          0.17,
-          0.72
+          0.8100000023841858,
+          0.17000000178813934,
+          0.7200000286102295
         ],
         "translation": [
-          -3.6,
-          -0.13,
-          11.15
+          -3.5999999046325684,
+          -0.12999999523162842,
+          11.149999618530273
         ]
       }
     },
     {
       "active": true,
+      "audioSource": {
+        "clip": "@project/assets/street/audio/Checkpoint.wav",
+        "loop": false,
+        "maxDistance": 14.0,
+        "minDistance": 2.0,
+        "playOnStart": false,
+        "spatial": true,
+        "volume": 0.3400000035762787
+      },
       "collider": {
         "center": [
           0.0,
@@ -891,9 +906,9 @@
       },
       "colorTint": {
         "color": [
-          0.65,
-          0.43,
-          0.24
+          0.6499999761581421,
+          0.4300000071525574,
+          0.23999999463558197
         ]
       },
       "id": 14,
@@ -917,6 +932,25 @@
         ],
         "visible": true
       },
+      "motionPath": {
+        "mode": "pingPong",
+        "playOnStart": true,
+        "points": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -6.699999809265137
+          ]
+        ],
+        "segmentSeconds": 2.700000047683716,
+        "smooth": true,
+        "waypointWaitSeconds": 1.350000023841858
+      },
       "name": "Park Pond Ferry",
       "parent": 0,
       "tag": "",
@@ -928,57 +962,44 @@
           1.0
         ],
         "scale": [
-          1.38,
-          0.19,
-          1.07
+          1.3799999952316284,
+          0.1899999976158142,
+          1.0700000524520874
         ],
         "translation": [
-          0,
-          -0.16,
-          11.85
+          0.0,
+          -0.1599999964237213,
+          11.850000381469727
         ]
-      },
-      "motionPath": {
-        "points": [
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            -6.7
-          ]
-        ],
-        "segmentSeconds": 2.7,
-        "smooth": true,
-        "waypointWaitSeconds": 1.35,
-        "playOnStart": true,
-        "mode": "pingPong"
-      },
-      "audioSource": {
-        "clip": "@project/assets/street/audio/Checkpoint.wav",
-        "loop": false,
-        "maxDistance": 14,
-        "minDistance": 2,
-        "playOnStart": false,
-        "spatial": true,
-        "volume": 0.34
       }
     },
     {
       "active": true,
       "id": 15,
+      "mesh": {
+        "model": "@project/assets/street/models/ArrivalOak.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Park Oak 1",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
           1.0,
@@ -986,131 +1007,95 @@
           1.0
         ],
         "translation": [
-          -5.1,
-          0,
-          1
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/ArrivalOak.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
+          -5.099999904632568,
           0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
           1.0
-        ],
-        "visible": true
+        ]
       }
     },
     {
       "active": true,
       "id": 16,
+      "mesh": {
+        "model": "@project/assets/street/models/ArrivalOak.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Park Oak 2",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          0.85,
-          0.85,
-          0.85
-        ],
-        "translation": [
-          5.1,
-          0,
-          -1
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/ArrivalOak.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
           0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
+          0.0,
+          0.0,
           1.0
         ],
-        "visible": true
+        "scale": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "translation": [
+          5.099999904632568,
+          0.0,
+          -1.0
+        ]
       }
     },
     {
       "active": true,
       "id": 17,
+      "mesh": {
+        "model": "@project/assets/street/models/ArrivalOak.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Park Oak 3",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          0.95,
-          0.95,
-          0.95
-        ],
-        "translation": [
-          -5,
-          0,
-          16
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/ArrivalOak.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
           0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
+          0.0,
+          0.0,
           1.0
         ],
-        "visible": true
+        "scale": [
+          0.949999988079071,
+          0.949999988079071,
+          0.949999988079071
+        ],
+        "translation": [
+          -5.0,
+          0.0,
+          16.0
+        ]
       }
     },
     {
       "active": true,
       "id": 18,
-      "name": "Park Oak 4",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1.1,
-          1.1,
-          1.1
-        ],
-        "translation": [
-          5,
-          0,
-          18
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -1125,6 +1110,27 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Oak 4",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.100000023841858,
+          1.100000023841858,
+          1.100000023841858
+        ],
+        "translation": [
+          5.0,
+          0.0,
+          18.0
+        ]
       }
     },
     {
@@ -1151,9 +1157,9 @@
       },
       "colorTint": {
         "color": [
-          0.68,
-          0.64,
-          0.48
+          0.6800000071525574,
+          0.6399999856948853,
+          0.47999998927116394
         ]
       },
       "id": 19,
@@ -1188,14 +1194,14 @@
           1.0
         ],
         "scale": [
-          2.6,
-          0.29,
+          2.5999999046325684,
+          0.28999999165534973,
           0.75
         ],
         "translation": [
-          0,
+          0.0,
           0.5,
-          37.55
+          37.54999923706055
         ]
       }
     },
@@ -1224,8 +1230,8 @@
       "colorTint": {
         "color": [
           0.75,
-          0.69,
-          0.52
+          0.6899999976158142,
+          0.5199999809265137
         ]
       },
       "id": 20,
@@ -1260,14 +1266,14 @@
           1.0
         ],
         "scale": [
-          2.6,
-          0.35,
-          0.8
+          2.5999999046325684,
+          0.3499999940395355,
+          0.800000011920929
         ],
         "translation": [
-          0,
-          0.68,
-          39.1
+          0.0,
+          0.6800000071525574,
+          39.099998474121094
         ]
       }
     },
@@ -1295,9 +1301,9 @@
       },
       "colorTint": {
         "color": [
-          0.54,
-          0.34,
-          0.23
+          0.5400000214576721,
+          0.3400000035762787,
+          0.23000000417232513
         ]
       },
       "id": 21,
@@ -1332,14 +1338,14 @@
           1.0
         ],
         "scale": [
-          0.16,
+          0.1599999964237213,
           0.75,
-          0.16
+          0.1599999964237213
         ],
         "translation": [
-          -2.2,
-          1.79,
-          39.6
+          -2.200000047683716,
+          1.7899999618530273,
+          39.599998474121094
         ]
       }
     },
@@ -1367,9 +1373,9 @@
       },
       "colorTint": {
         "color": [
-          0.54,
-          0.34,
-          0.23
+          0.5400000214576721,
+          0.3400000035762787,
+          0.23000000417232513
         ]
       },
       "id": 22,
@@ -1404,14 +1410,14 @@
           1.0
         ],
         "scale": [
-          0.16,
+          0.1599999964237213,
           0.75,
-          0.16
+          0.1599999964237213
         ],
         "translation": [
-          2.2,
-          1.79,
-          39.6
+          2.200000047683716,
+          1.7899999618530273,
+          39.599998474121094
         ]
       }
     },
@@ -1419,9 +1425,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.49,
-          0.3,
-          0.22
+          0.49000000953674316,
+          0.30000001192092896,
+          0.2199999988079071
         ]
       },
       "id": 23,
@@ -1457,13 +1463,13 @@
         ],
         "scale": [
           2.5,
-          0.1,
-          0.49
+          0.10000000149011612,
+          0.49000000953674316
         ],
         "translation": [
-          0,
-          2.58,
-          39.6
+          0.0,
+          2.5799999237060547,
+          39.599998474121094
         ]
       }
     },
@@ -1507,13 +1513,13 @@
       "id": 25,
       "image": {
         "color": [
-          0.035,
-          0.075,
-          0.1,
-          0.9
+          0.03500000014901161,
+          0.07500000298023224,
+          0.10000000149011612,
+          0.8999999761581421
         ],
         "enabled": true,
-        "fillAmount": 1,
+        "fillAmount": 1.0,
         "fillOrigin": "left",
         "preserveAspect": false,
         "raycastTarget": false,
@@ -1523,43 +1529,44 @@
       "parent": 24,
       "rectTransform": {
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "anchorMin": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          24,
-          33
+          24.0,
+          33.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          760,
-          52
+          760.0,
+          52.0
         ]
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -1582,9 +1589,10 @@
           0.0
         ],
         "position": [
-          42,
-          35
+          42.0,
+          35.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           1150.0,
           44.0
@@ -1601,8 +1609,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 24,
+        "fontSize": 24.0,
         "raycastTarget": false,
         "value": "公園の池  /  飛び石を跳ぶか、いかだに乗って向こう岸へ",
         "verticalAlignment": "middle"
@@ -1645,9 +1654,9 @@
           1.0
         ],
         "translation": [
-          0,
-          0.7,
-          14.7
+          0.0,
+          0.699999988079071,
+          14.699999809265137
         ]
       }
     },
@@ -1664,9 +1673,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          6,
-          0.9,
-          0.8
+          6.0,
+          0.8999999761581421,
+          0.800000011920929
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -1690,24 +1699,24 @@
           1.0
         ],
         "translation": [
-          0,
-          0.7,
-          14.7
+          0.0,
+          0.699999988079071,
+          14.699999809265137
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 27,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "setCheckpoint",
@@ -1716,15 +1725,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "far_bank",
             "once": true,
             "operation": "sendScriptMessage",
@@ -1747,9 +1756,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.8,
-          0.8,
-          0.55
+          1.7999999523162842,
+          0.800000011920929,
+          0.550000011920929
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -1773,8 +1782,8 @@
           1.0
         ],
         "translation": [
-          0,
-          1.73,
+          0.0,
+          1.7300000190734863,
           39.25
         ]
       },
@@ -1782,15 +1791,15 @@
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "vista_enter",
             "once": false,
             "operation": "sendScriptMessage",
@@ -1799,15 +1808,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "exit",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "vista_exit",
             "once": false,
             "operation": "sendScriptMessage",
@@ -1821,7 +1830,7 @@
       "active": false,
       "canvas": {
         "enabled": true,
-        "matchWidthOrHeight": 0,
+        "matchWidthOrHeight": 0.0,
         "referenceSize": [
           1280.0,
           720.0
@@ -1835,35 +1844,35 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -1878,13 +1887,13 @@
       "id": 31,
       "image": {
         "color": [
-          0.015,
-          0.035,
-          0.05,
-          0.55
+          0.014999999664723873,
+          0.03500000014901161,
+          0.05000000074505806,
+          0.550000011920929
         ],
         "enabled": true,
-        "fillAmount": 1,
+        "fillAmount": 1.0,
         "fillOrigin": "left",
         "preserveAspect": false,
         "raycastTarget": false,
@@ -1894,43 +1903,44 @@
       "parent": 30,
       "rectTransform": {
         "anchorMax": [
-          1,
-          1
+          1.0,
+          1.0
         ],
         "anchorMin": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -1939,13 +1949,13 @@
       "id": 32,
       "image": {
         "color": [
-          0.035,
-          0.075,
-          0.1,
-          0.97
+          0.03500000014901161,
+          0.07500000298023224,
+          0.10000000149011612,
+          0.9700000286102295
         ],
         "enabled": true,
-        "fillAmount": 1,
+        "fillAmount": 1.0,
         "fillOrigin": "left",
         "preserveAspect": false,
         "raycastTarget": false,
@@ -1963,35 +1973,36 @@
           0.5
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          -480,
-          -156
+          -480.0,
+          -156.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          960,
-          340
+          960.0,
+          340.0
         ]
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -2010,16 +2021,17 @@
           0.5
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          -438,
-          -132
+          -438.0,
+          -132.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          880,
-          55
+          880.0,
+          55.0
         ]
       },
       "tag": "",
@@ -2027,34 +2039,35 @@
         "alignment": "left",
         "bold": true,
         "color": [
-          1,
-          0.83,
-          0.4,
-          1
+          1.0,
+          0.8299999833106995,
+          0.4000000059604645,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 40,
+        "fontSize": 40.0,
         "raycastTarget": false,
         "value": "PARK CLEAR",
         "verticalAlignment": "middle"
       },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -2073,16 +2086,17 @@
           0.5
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          -438,
-          -70
+          -438.0,
+          -70.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          880,
-          170
+          880.0,
+          170.0
         ]
       },
       "tag": "",
@@ -2090,156 +2104,159 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          1,
-          0.95,
-          1
+          1.0,
+          1.0,
+          0.949999988079071,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 25,
+        "fontSize": 25.0,
         "raycastTarget": false,
         "value": "池を渡り、庭のスイッチを踏んで展望台に着いた！",
         "verticalAlignment": "middle"
       },
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
     {
       "active": true,
-      "id": 35,
-      "name": "Park Retry Button",
-      "parent": 30,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0.5,
-          0.5
-        ],
-        "anchorMax": [
-          0.5,
-          0.5
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          -438,
-          106
-        ],
-        "sizeDelta": [
-          208,
-          50
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.25,
-          0.29,
-          0.25,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "公園をもう一度",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
-        "bold": true,
-        "color": [
-          1,
-          1,
-          0.92,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": true,
-        "normalColor": [
-          0.77,
-          0.8,
-          0.75,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          1,
-          0.8,
-          1
-        ],
-        "pressedColor": [
-          0.85,
-          0.78,
-          0.56,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.800000011920929,
+          1.0
+        ],
+        "initialSelection": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7699999809265137,
+          0.800000011920929,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8500000238418579,
+          0.7799999713897705,
+          0.5600000023841858,
+          1.0
+        ]
+      },
+      "id": 35,
+      "image": {
+        "color": [
+          0.25,
+          0.28999999165534973,
+          0.25,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "Park Retry Button",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          -438.0,
+          106.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          208.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22.0,
+        "raycastTarget": false,
+        "value": "公園をもう一度",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -2251,122 +2268,124 @@
     },
     {
       "active": true,
-      "id": 36,
-      "name": "Park Title Button",
-      "parent": 30,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0.5,
-          0.5
-        ],
-        "anchorMax": [
-          0.5,
-          0.5
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          -214,
-          106
-        ],
-        "sizeDelta": [
-          208,
-          50
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.25,
-          0.29,
-          0.25,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "タイトルへ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
-        "bold": true,
-        "color": [
-          1,
-          1,
-          0.92,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.77,
-          0.8,
-          0.75,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          1,
-          0.8,
-          1
-        ],
-        "pressedColor": [
-          0.85,
-          0.78,
-          0.56,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.800000011920929,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7699999809265137,
+          0.800000011920929,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8500000238418579,
+          0.7799999713897705,
+          0.5600000023841858,
+          1.0
+        ]
+      },
+      "id": 36,
+      "image": {
+        "color": [
+          0.25,
+          0.28999999165534973,
+          0.25,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "Park Title Button",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          -214.0,
+          106.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          208.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22.0,
+        "raycastTarget": false,
+        "value": "タイトルへ",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -2381,25 +2400,6 @@
       "id": 37,
       "name": "Park Course Controller",
       "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "translation": [
-          0.0,
-          0.7300000190734863,
-          12.0
-        ]
-      },
       "script": {
         "asset": "@project/assets/park/scripts/ParkSwitchGarden.lua",
         "enabled": true,
@@ -2492,29 +2492,56 @@
           {
             "name": "goalFinish",
             "target": 154
+          },
+          {
+            "name": "switchParticles",
+            "target": 159
+          },
+          {
+            "name": "gateParticles",
+            "target": 160
           }
         ],
         "scenes": [],
         "state": {
-          "totalFlowers": 3,
-          "nearDockZ": 5.15,
           "farDockZ": 11.85,
-          "pondReturnZ": 13.65
+          "nearDockZ": 5.15,
+          "pondReturnZ": 13.65,
+          "totalFlowers": 3
         }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.7300000190734863,
+          12.0
+        ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Restart",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "restartScene",
@@ -2527,80 +2554,80 @@
     {
       "active": true,
       "id": 38,
+      "mesh": {
+        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Park Dock Marker",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0.707106781,
-          0,
-          0.707106781
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0.025,
+          0.0,
+          0.02500000037252903,
           3.5
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
         ]
       }
     },
     {
       "active": true,
       "id": 39,
+      "mesh": {
+        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Park Dock Marker",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0.707106781,
-          0,
-          0.707106781
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          -3.6,
-          0.025,
+          -3.5999999046325684,
+          0.02500000037252903,
           3.5
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
         ]
       }
     },
@@ -2628,9 +2655,9 @@
       },
       "colorTint": {
         "color": [
-          0.71,
-          0.62,
-          0.44
+          0.7099999785423279,
+          0.6200000047683716,
+          0.4399999976158142
         ]
       },
       "id": 40,
@@ -2665,14 +2692,14 @@
           1.0
         ],
         "scale": [
-          1.15,
-          0.22,
-          0.7
+          1.149999976158142,
+          0.2199999988079071,
+          0.699999988079071
         ],
         "translation": [
-          -3.6,
-          0.09,
-          20.1
+          -3.5999999046325684,
+          0.09000000357627869,
+          20.100000381469727
         ]
       }
     },
@@ -2700,9 +2727,9 @@
       },
       "colorTint": {
         "color": [
-          0.71,
-          0.62,
-          0.44
+          0.7099999785423279,
+          0.6200000047683716,
+          0.4399999976158142
         ]
       },
       "id": 41,
@@ -2737,14 +2764,14 @@
           1.0
         ],
         "scale": [
-          1.15,
-          0.31,
-          0.7
+          1.149999976158142,
+          0.3100000023841858,
+          0.699999988079071
         ],
         "translation": [
-          -3.6,
-          0.32,
-          21.65
+          -3.5999999046325684,
+          0.3199999928474426,
+          21.649999618530273
         ]
       }
     },
@@ -2772,9 +2799,9 @@
       },
       "colorTint": {
         "color": [
-          0.71,
-          0.62,
-          0.44
+          0.7099999785423279,
+          0.6200000047683716,
+          0.4399999976158142
         ]
       },
       "id": 42,
@@ -2810,13 +2837,13 @@
         ],
         "scale": [
           1.25,
-          0.55,
-          0.88
+          0.550000011920929,
+          0.8799999952316284
         ],
         "translation": [
-          -3.6,
-          0.53,
-          23.35
+          -3.5999999046325684,
+          0.5299999713897705,
+          23.350000381469727
         ]
       }
     },
@@ -2845,8 +2872,8 @@
       "colorTint": {
         "color": [
           0.25,
-          0.45,
-          0.24
+          0.44999998807907104,
+          0.23999999463558197
         ]
       },
       "id": 43,
@@ -2881,14 +2908,14 @@
           1.0
         ],
         "scale": [
-          1.46,
-          0.62,
-          0.26
+          1.4600000381469727,
+          0.6200000047683716,
+          0.25999999046325684
         ],
         "translation": [
           3.0,
-          0.62,
-          21.65
+          0.6200000047683716,
+          21.649999618530273
         ]
       }
     },
@@ -2917,8 +2944,8 @@
       "colorTint": {
         "color": [
           0.25,
-          0.45,
-          0.24
+          0.44999998807907104,
+          0.23999999463558197
         ]
       },
       "id": 44,
@@ -2954,13 +2981,13 @@
         ],
         "scale": [
           0.25,
-          0.62,
+          0.6200000047683716,
           0.375
         ],
         "translation": [
-          1.65,
-          0.62,
-          22.275
+          1.649999976158142,
+          0.6200000047683716,
+          22.274999618530273
         ]
       }
     },
@@ -2989,8 +3016,8 @@
       "colorTint": {
         "color": [
           0.25,
-          0.45,
-          0.24
+          0.44999998807907104,
+          0.23999999463558197
         ]
       },
       "id": 45,
@@ -3025,14 +3052,14 @@
           1.0
         ],
         "scale": [
-          1.65,
-          0.62,
-          0.26
+          1.649999976158142,
+          0.6200000047683716,
+          0.25999999046325684
         ],
         "translation": [
-          3.55,
-          0.62,
-          25.05
+          3.549999952316284,
+          0.6200000047683716,
+          25.049999237060547
         ]
       }
     },
@@ -3040,9 +3067,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.83,
-          0.49,
-          0.26
+          0.8299999833106995,
+          0.49000000953674316,
+          0.25999999046325684
         ]
       },
       "id": 46,
@@ -3077,14 +3104,14 @@
           1.0
         ],
         "scale": [
-          0.57,
-          0.035,
-          0.57
+          0.5699999928474426,
+          0.03500000014901161,
+          0.5699999928474426
         ],
         "translation": [
-          -3.6,
-          1.11,
-          23.45
+          -3.5999999046325684,
+          1.1100000143051147,
+          23.450000762939453
         ]
       }
     },
@@ -3092,9 +3119,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.83,
-          0.49,
-          0.26
+          0.8299999833106995,
+          0.49000000953674316,
+          0.25999999046325684
         ]
       },
       "id": 47,
@@ -3129,13 +3156,13 @@
           1.0
         ],
         "scale": [
-          0.57,
-          0.035,
-          0.57
+          0.5699999928474426,
+          0.03500000014901161,
+          0.5699999928474426
         ],
         "translation": [
-          3.65,
-          0.03,
+          3.6500000953674316,
+          0.029999999329447746,
           23.75
         ]
       }
@@ -3153,9 +3180,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          6.23,
-          1.6,
-          0.18
+          6.230000019073486,
+          1.600000023841858,
+          0.18000000715255737
         ],
         "halfHeight": 0.5,
         "isTrigger": false,
@@ -3174,14 +3201,14 @@
           1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          1.6,
-          27
+          0.0,
+          1.600000023841858,
+          27.0
         ]
       }
     },
@@ -3198,9 +3225,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.58,
-          0.44,
-          0.58
+          0.5799999833106995,
+          0.4399999976158142,
+          0.5799999833106995
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -3224,24 +3251,24 @@
           1.0
         ],
         "translation": [
-          -3.6,
-          1.57,
-          23.45
+          -3.5999999046325684,
+          1.5700000524520874,
+          23.450000762939453
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "west",
             "once": true,
             "operation": "sendScriptMessage",
@@ -3264,9 +3291,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.58,
-          0.44,
-          0.58
+          0.5799999833106995,
+          0.4399999976158142,
+          0.5799999833106995
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -3290,8 +3317,8 @@
           1.0
         ],
         "translation": [
-          3.65,
-          0.49,
+          3.6500000953674316,
+          0.49000000953674316,
           23.75
         ]
       },
@@ -3299,15 +3326,15 @@
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "east",
             "once": true,
             "operation": "sendScriptMessage",
@@ -3321,9 +3348,9 @@
       "active": true,
       "collider": {
         "center": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ],
         "filter": {
           "layer": 0,
@@ -3336,7 +3363,7 @@
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
-        "radius": 0.68,
+        "radius": 0.6800000071525574,
         "shape": "Sphere"
       },
       "id": 51,
@@ -3346,12 +3373,12 @@
       "meshRenderer": {
         "textures": [],
         "uvOffset": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "uvScale": [
-          1,
-          1
+          1.0,
+          1.0
         ],
         "visible": true
       },
@@ -3360,34 +3387,35 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.44927536231884063,
-          3.263157894736842,
-          0.5794392523364486
+          0.4492753744125366,
+          3.263157844543457,
+          0.5794392228126526
         ],
         "translation": [
-          0.6811594202898551,
-          5.894736842105264,
-          0.09345794392523364
+          0.6811594367027283,
+          5.8947367668151855,
+          0.09345794469118118
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "ferry_flower",
             "once": true,
             "operation": "sendScriptMessage",
@@ -3396,14 +3424,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -3417,9 +3446,9 @@
       "active": true,
       "collider": {
         "center": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ],
         "filter": {
           "layer": 0,
@@ -3432,7 +3461,7 @@
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
-        "radius": 0.68,
+        "radius": 0.6800000071525574,
         "shape": "Sphere"
       },
       "id": 52,
@@ -3442,12 +3471,12 @@
       "meshRenderer": {
         "textures": [],
         "uvOffset": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "uvScale": [
-          1,
-          1
+          1.0,
+          1.0
         ],
         "visible": true
       },
@@ -3456,34 +3485,35 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.72,
-          0.72,
-          0.72
+          0.7200000286102295,
+          0.7200000286102295,
+          0.7200000286102295
         ],
         "translation": [
-          -3.6,
-          0.96,
-          8.4
+          -3.5999999046325684,
+          0.9599999785423279,
+          8.399999618530273
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "stone_flower",
             "once": true,
             "operation": "sendScriptMessage",
@@ -3492,14 +3522,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -3513,9 +3544,9 @@
       "active": true,
       "collider": {
         "center": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ],
         "filter": {
           "layer": 0,
@@ -3528,7 +3559,7 @@
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
-        "radius": 0.68,
+        "radius": 0.6800000071525574,
         "shape": "Sphere"
       },
       "id": 53,
@@ -3538,12 +3569,12 @@
       "meshRenderer": {
         "textures": [],
         "uvOffset": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "uvScale": [
-          1,
-          1
+          1.0,
+          1.0
         ],
         "visible": true
       },
@@ -3552,34 +3583,35 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          0.72,
-          0.72,
-          0.72
+          0.7200000286102295,
+          0.7200000286102295,
+          0.7200000286102295
         ],
         "translation": [
-          -5.15,
-          0.95,
-          24.65
+          -5.150000095367432,
+          0.949999988079071,
+          24.649999618530273
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "garden_flower",
             "once": true,
             "operation": "sendScriptMessage",
@@ -3588,14 +3620,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -3610,13 +3643,13 @@
       "id": 54,
       "image": {
         "color": [
-          0.035,
-          0.075,
-          0.1,
-          0.9
+          0.03500000014901161,
+          0.07500000298023224,
+          0.10000000149011612,
+          0.8999999761581421
         ],
         "enabled": true,
-        "fillAmount": 1,
+        "fillAmount": 1.0,
         "fillOrigin": "left",
         "preserveAspect": false,
         "raycastTarget": false,
@@ -3626,43 +3659,44 @@
       "parent": 24,
       "rectTransform": {
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "anchorMin": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          812,
-          33
+          812.0,
+          33.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          52
+          320.0,
+          52.0
         ]
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -3685,12 +3719,13 @@
           0.0
         ],
         "position": [
-          830,
-          35
+          830.0,
+          35.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          350,
-          44
+          350.0,
+          44.0
         ]
       },
       "tag": "",
@@ -3704,8 +3739,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 24,
+        "fontSize": 24.0,
         "raycastTarget": false,
         "value": "花 0/3　いかだ・飛び石・庭",
         "verticalAlignment": "middle"
@@ -3731,108 +3767,109 @@
     },
     {
       "active": true,
+      "canvas": {
+        "background": true,
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 0
+      },
       "id": 56,
       "name": "Park Sky Background",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "canvas": {
-        "enabled": true,
-        "scaleWithScreen": true,
-        "referenceSize": [
-          1280,
-          720
-        ],
-        "matchWidthOrHeight": 0.5,
-        "sortOrder": 0,
-        "background": true
       }
     },
     {
       "active": true,
       "id": 57,
+      "image": {
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/street/textures/StreetMorningSky.png"
+      },
       "name": "Park Morning Sky",
       "parent": 56,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          1,
-          1
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
           0.5,
           0.5
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": false,
-        "texture": "@project/assets/street/textures/StreetMorningSky.png",
-        "color": [
-          1,
-          1,
-          1,
-          1
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
       "active": true,
       "colorTint": {
         "color": [
-          0.43,
-          0.59,
-          0.32
+          0.4300000071525574,
+          0.5899999737739563,
+          0.3199999928474426
         ]
       },
       "id": 58,
@@ -3867,14 +3904,14 @@
           1.0
         ],
         "scale": [
-          52,
-          0.45,
-          66
+          52.0,
+          0.44999998807907104,
+          66.0
         ],
         "translation": [
-          0,
-          -4.4,
-          17
+          0.0,
+          -4.400000095367432,
+          17.0
         ]
       }
     },
@@ -3882,9 +3919,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.67,
-          0.66,
-          0.58
+          0.6700000166893005,
+          0.6600000262260437,
+          0.5799999833106995
         ]
       },
       "id": 59,
@@ -3919,14 +3956,14 @@
           1.0
         ],
         "scale": [
-          5.52,
-          0.31,
-          0.14
+          5.519999980926514,
+          0.3100000023841858,
+          0.14000000059604645
         ],
         "translation": [
-          0,
+          0.0,
           -0.5,
-          4.02
+          4.019999980926514
         ]
       }
     },
@@ -3934,9 +3971,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.67,
-          0.66,
-          0.58
+          0.6700000166893005,
+          0.6600000262260437,
+          0.5799999833106995
         ]
       },
       "id": 60,
@@ -3971,14 +4008,14 @@
           1.0
         ],
         "scale": [
-          5.52,
-          0.31,
-          0.14
+          5.519999980926514,
+          0.3100000023841858,
+          0.14000000059604645
         ],
         "translation": [
-          0,
+          0.0,
           -0.5,
-          12.98
+          12.979999542236328
         ]
       }
     },
@@ -3986,9 +4023,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.65,
-          0.65,
-          0.58
+          0.6499999761581421,
+          0.6499999761581421,
+          0.5799999833106995
         ]
       },
       "id": 61,
@@ -4023,13 +4060,13 @@
           1.0
         ],
         "scale": [
-          0.14,
-          0.28,
+          0.14000000059604645,
+          0.2800000011920929,
           4.5
         ],
         "translation": [
-          -6.13,
-          -0.56,
+          -6.130000114440918,
+          -0.5600000023841858,
           8.5
         ]
       }
@@ -4038,9 +4075,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.65,
-          0.65,
-          0.58
+          0.6499999761581421,
+          0.6499999761581421,
+          0.5799999833106995
         ]
       },
       "id": 62,
@@ -4075,13 +4112,13 @@
           1.0
         ],
         "scale": [
-          0.14,
-          0.28,
+          0.14000000059604645,
+          0.2800000011920929,
           4.5
         ],
         "translation": [
-          6.13,
-          -0.56,
+          6.130000114440918,
+          -0.5600000023841858,
           8.5
         ]
       }
@@ -4089,27 +4126,6 @@
     {
       "active": true,
       "id": 63,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.3,
-          2.3,
-          2.3
-        ],
-        "translation": [
-          -9,
-          -3.93,
-          -1
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4124,32 +4140,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.299999952316284,
+          2.299999952316284,
+          2.299999952316284
+        ],
+        "translation": [
+          -9.0,
+          -3.930000066757202,
+          -1.0
+        ]
       }
     },
     {
       "active": true,
       "id": 64,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.4,
-          2.4,
-          2.4
-        ],
-        "translation": [
-          9,
-          -3.93,
-          1
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4164,20 +4180,56 @@
           1.0
         ],
         "visible": true
-      }
-    },
-    {
-      "active": true,
-      "id": 65,
+      },
       "name": "Park Perimeter Oak",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.4000000953674316,
+          2.4000000953674316,
+          2.4000000953674316
+        ],
+        "translation": [
+          9.0,
+          -3.930000066757202,
+          1.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 65,
+      "mesh": {
+        "model": "@project/assets/street/models/ArrivalOak.glb"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
           2.25,
@@ -4185,51 +4237,15 @@
           2.25
         ],
         "translation": [
-          -9,
-          -3.93,
-          9
+          -9.0,
+          -3.930000066757202,
+          9.0
         ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/ArrivalOak.glb"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
-          0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
-          1.0
-        ],
-        "visible": true
       }
     },
     {
       "active": true,
       "id": 66,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.1,
-          2.1,
-          2.1
-        ],
-        "translation": [
-          10,
-          -3.93,
-          11
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4244,32 +4260,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.0999999046325684,
+          2.0999999046325684,
+          2.0999999046325684
+        ],
+        "translation": [
+          10.0,
+          -3.930000066757202,
+          11.0
+        ]
       }
     },
     {
       "active": true,
       "id": 67,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.7,
-          2.7,
-          2.7
-        ],
-        "translation": [
-          -10,
-          -3.93,
-          19
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4284,32 +4300,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.700000047683716,
+          2.700000047683716,
+          2.700000047683716
+        ],
+        "translation": [
+          -10.0,
+          -3.930000066757202,
+          19.0
+        ]
       }
     },
     {
       "active": true,
       "id": 68,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.4,
-          2.4,
-          2.4
-        ],
-        "translation": [
-          10,
-          -3.93,
-          23
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4324,32 +4340,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.4000000953674316,
+          2.4000000953674316,
+          2.4000000953674316
+        ],
+        "translation": [
+          10.0,
+          -3.930000066757202,
+          23.0
+        ]
       }
     },
     {
       "active": true,
       "id": 69,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.6,
-          2.6,
-          2.6
-        ],
-        "translation": [
-          -11,
-          -3.93,
-          32
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4364,32 +4380,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.5999999046325684,
+          2.5999999046325684,
+          2.5999999046325684
+        ],
+        "translation": [
+          -11.0,
+          -3.930000066757202,
+          32.0
+        ]
       }
     },
     {
       "active": true,
       "id": 70,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2.6,
-          2.6,
-          2.6
-        ],
-        "translation": [
-          12,
-          -3.93,
-          34
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4404,32 +4420,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          2.5999999046325684,
+          2.5999999046325684,
+          2.5999999046325684
+        ],
+        "translation": [
+          12.0,
+          -3.930000066757202,
+          34.0
+        ]
       }
     },
     {
       "active": true,
       "id": 71,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          3.4,
-          3.4,
-          3.4
-        ],
-        "translation": [
-          0,
-          -3.93,
-          41
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4444,32 +4460,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          3.4000000953674316,
+          3.4000000953674316,
+          3.4000000953674316
+        ],
+        "translation": [
+          0.0,
+          -3.930000066757202,
+          41.0
+        ]
       }
     },
     {
       "active": true,
       "id": 72,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          3.2,
-          3.2,
-          3.2
-        ],
-        "translation": [
-          -7,
-          -3.93,
-          39
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4484,32 +4500,32 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          3.200000047683716,
+          3.200000047683716,
+          3.200000047683716
+        ],
+        "translation": [
+          -7.0,
+          -3.930000066757202,
+          39.0
+        ]
       }
     },
     {
       "active": true,
       "id": 73,
-      "name": "Park Perimeter Oak",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          3.2,
-          3.2,
-          3.2
-        ],
-        "translation": [
-          7,
-          -3.93,
-          40
-        ]
-      },
       "mesh": {
         "model": "@project/assets/street/models/ArrivalOak.glb"
       },
@@ -4524,15 +4540,36 @@
           1.0
         ],
         "visible": true
+      },
+      "name": "Park Perimeter Oak",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          3.200000047683716,
+          3.200000047683716,
+          3.200000047683716
+        ],
+        "translation": [
+          7.0,
+          -3.930000066757202,
+          40.0
+        ]
       }
     },
     {
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 74,
@@ -4567,14 +4604,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          -6,
-          0,
-          0
+          -6.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4582,9 +4619,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 75,
@@ -4619,14 +4656,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          -5,
-          0,
-          0
+          -5.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4634,9 +4671,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 76,
@@ -4671,14 +4708,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          -4,
-          0,
-          0
+          -4.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4686,9 +4723,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 77,
@@ -4723,14 +4760,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          -3,
-          0,
-          0
+          -3.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4738,9 +4775,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 78,
@@ -4775,14 +4812,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          -2,
-          0,
-          0
+          -2.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4790,9 +4827,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 79,
@@ -4827,14 +4864,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          -1,
-          0,
-          0
+          -1.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4842,9 +4879,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 80,
@@ -4879,14 +4916,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4894,9 +4931,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 81,
@@ -4931,14 +4968,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          1,
-          0,
-          0
+          1.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4946,9 +4983,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 82,
@@ -4983,14 +5020,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          2,
-          0,
-          0
+          2.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -4998,9 +5035,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 83,
@@ -5035,14 +5072,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          3,
-          0,
-          0
+          3.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -5050,9 +5087,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 84,
@@ -5087,14 +5124,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          4,
-          0,
-          0
+          4.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -5102,9 +5139,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 85,
@@ -5139,14 +5176,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          5,
-          0,
-          0
+          5.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -5154,9 +5191,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.22,
-          0.15
+          0.3100000023841858,
+          0.2199999988079071,
+          0.15000000596046448
         ]
       },
       "id": 86,
@@ -5191,14 +5228,14 @@
           1.0
         ],
         "scale": [
-          0.065,
-          1.6,
-          0.085
+          0.06499999761581421,
+          1.600000023841858,
+          0.08500000089406967
         ],
         "translation": [
-          6,
-          0,
-          0
+          6.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -5206,9 +5243,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.4,
-          0.28,
-          0.18
+          0.4000000059604645,
+          0.2800000011920929,
+          0.18000000715255737
         ]
       },
       "id": 87,
@@ -5243,14 +5280,14 @@
           1.0
         ],
         "scale": [
-          6.23,
-          0.09,
-          0.11
+          6.230000019073486,
+          0.09000000357627869,
+          0.10999999940395355
         ],
         "translation": [
-          0,
-          -0.96,
-          0
+          0.0,
+          -0.9599999785423279,
+          0.0
         ]
       }
     },
@@ -5258,9 +5295,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.4,
-          0.28,
-          0.18
+          0.4000000059604645,
+          0.2800000011920929,
+          0.18000000715255737
         ]
       },
       "id": 88,
@@ -5295,14 +5332,14 @@
           1.0
         ],
         "scale": [
-          6.23,
-          0.09,
-          0.11
+          6.230000019073486,
+          0.09000000357627869,
+          0.10999999940395355
         ],
         "translation": [
-          0,
-          1.12,
-          0
+          0.0,
+          1.1200000047683716,
+          0.0
         ]
       }
     },
@@ -5310,9 +5347,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.72,
-          0.68,
-          0.54
+          0.7200000286102295,
+          0.6800000071525574,
+          0.5400000214576721
         ]
       },
       "id": 89,
@@ -5348,13 +5385,13 @@
         ],
         "scale": [
           0.25,
-          1.46,
-          0.26
+          1.4600000381469727,
+          0.25999999046325684
         ],
         "translation": [
-          -6,
-          1.46,
-          27
+          -6.0,
+          1.4600000381469727,
+          27.0
         ]
       }
     },
@@ -5362,9 +5399,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.72,
-          0.68,
-          0.54
+          0.7200000286102295,
+          0.6800000071525574,
+          0.5400000214576721
         ]
       },
       "id": 90,
@@ -5400,13 +5437,13 @@
         ],
         "scale": [
           0.25,
-          1.46,
-          0.26
+          1.4600000381469727,
+          0.25999999046325684
         ],
         "translation": [
-          6,
-          1.46,
-          27
+          6.0,
+          1.4600000381469727,
+          27.0
         ]
       }
     },
@@ -5414,9 +5451,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.22,
-          0.61,
-          0.72
+          0.2199999988079071,
+          0.6100000143051147,
+          0.7200000286102295
         ]
       },
       "id": 91,
@@ -5451,13 +5488,13 @@
           1.0
         ],
         "scale": [
-          6,
-          0.05,
+          6.0,
+          0.05000000074505806,
           2.75
         ],
         "translation": [
-          0,
-          -0.72,
+          0.0,
+          -0.7200000286102295,
           32.75
         ]
       }
@@ -5486,9 +5523,9 @@
       },
       "colorTint": {
         "color": [
-          0.48,
-          0.64,
-          0.31
+          0.47999998927116394,
+          0.6399999856948853,
+          0.3100000023841858
         ]
       },
       "id": 92,
@@ -5523,14 +5560,14 @@
           1.0
         ],
         "scale": [
-          6,
-          0.4,
-          2.05
+          6.0,
+          0.4000000059604645,
+          2.049999952316284
         ],
         "translation": [
-          0,
-          0.14,
-          37.55
+          0.0,
+          0.14000000059604645,
+          37.54999923706055
         ]
       }
     },
@@ -5558,9 +5595,9 @@
       },
       "colorTint": {
         "color": [
-          0.82,
-          0.77,
-          0.61
+          0.8199999928474426,
+          0.7699999809265137,
+          0.6100000143051147
         ]
       },
       "id": 93,
@@ -5595,14 +5632,14 @@
           1.0
         ],
         "scale": [
-          1,
-          0.24,
-          0.65
+          1.0,
+          0.23999999463558197,
+          0.6499999761581421
         ],
         "translation": [
-          0,
-          -0.01,
-          31.6
+          0.0,
+          -0.009999999776482582,
+          31.600000381469727
         ]
       }
     },
@@ -5630,9 +5667,9 @@
       },
       "colorTint": {
         "color": [
-          0.92,
-          0.66,
-          0.37
+          0.9200000166893005,
+          0.6600000262260437,
+          0.3700000047683716
         ]
       },
       "id": 94,
@@ -5656,6 +5693,25 @@
         ],
         "visible": true
       },
+      "motionPath": {
+        "mode": "pingPong",
+        "playOnStart": true,
+        "points": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.049999952316284,
+            0.0,
+            0.0
+          ]
+        ],
+        "segmentSeconds": 1.899999976158142,
+        "smooth": true,
+        "waypointWaitSeconds": 0.6000000238418579
+      },
       "name": "Vista Sliding Jump Stone",
       "parent": 0,
       "tag": "",
@@ -5667,34 +5723,15 @@
           1.0
         ],
         "scale": [
-          1,
+          1.0,
           0.25,
-          0.65
+          0.6499999761581421
         ],
         "translation": [
-          0,
-          0.11,
-          34
+          0.0,
+          0.10999999940395355,
+          34.0
         ]
-      },
-      "motionPath": {
-        "mode": "pingPong",
-        "playOnStart": true,
-        "points": [
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            2.05,
-            0,
-            0
-          ]
-        ],
-        "segmentSeconds": 1.9,
-        "smooth": true,
-        "waypointWaitSeconds": 0.6
       }
     },
     {
@@ -5721,9 +5758,9 @@
       },
       "colorTint": {
         "color": [
-          0.7,
-          0.69,
-          0.61
+          0.699999988079071,
+          0.6899999976158142,
+          0.6100000143051147
         ]
       },
       "id": 95,
@@ -5758,14 +5795,14 @@
           1.0
         ],
         "scale": [
-          1.17,
-          0.24,
-          0.47
+          1.1699999570846558,
+          0.23999999463558197,
+          0.4699999988079071
         ],
         "translation": [
-          4.7,
-          -0.15,
-          30.44
+          4.699999809265137,
+          -0.15000000596046448,
+          30.440000534057617
         ]
       }
     },
@@ -5793,9 +5830,9 @@
       },
       "colorTint": {
         "color": [
-          0.7,
-          0.69,
-          0.61
+          0.699999988079071,
+          0.6899999976158142,
+          0.6100000143051147
         ]
       },
       "id": 96,
@@ -5830,14 +5867,14 @@
           1.0
         ],
         "scale": [
-          1.17,
-          0.24,
-          0.47
+          1.1699999570846558,
+          0.23999999463558197,
+          0.4699999988079071
         ],
         "translation": [
-          4.7,
-          -0.06,
-          31.38
+          4.699999809265137,
+          -0.05999999865889549,
+          31.3799991607666
         ]
       }
     },
@@ -5865,9 +5902,9 @@
       },
       "colorTint": {
         "color": [
-          0.7,
-          0.69,
-          0.61
+          0.699999988079071,
+          0.6899999976158142,
+          0.6100000143051147
         ]
       },
       "id": 97,
@@ -5902,14 +5939,14 @@
           1.0
         ],
         "scale": [
-          1.17,
-          0.24,
-          0.47
+          1.1699999570846558,
+          0.23999999463558197,
+          0.4699999988079071
         ],
         "translation": [
-          4.7,
-          0.03,
-          32.32
+          4.699999809265137,
+          0.029999999329447746,
+          32.31999969482422
         ]
       }
     },
@@ -5937,9 +5974,9 @@
       },
       "colorTint": {
         "color": [
-          0.7,
-          0.69,
-          0.61
+          0.699999988079071,
+          0.6899999976158142,
+          0.6100000143051147
         ]
       },
       "id": 98,
@@ -5974,14 +6011,14 @@
           1.0
         ],
         "scale": [
-          1.17,
-          0.24,
-          0.47
+          1.1699999570846558,
+          0.23999999463558197,
+          0.4699999988079071
         ],
         "translation": [
-          4.7,
-          0.12,
-          33.26
+          4.699999809265137,
+          0.11999999731779099,
+          33.2599983215332
         ]
       }
     },
@@ -6009,9 +6046,9 @@
       },
       "colorTint": {
         "color": [
-          0.7,
-          0.69,
-          0.61
+          0.699999988079071,
+          0.6899999976158142,
+          0.6100000143051147
         ]
       },
       "id": 99,
@@ -6046,14 +6083,14 @@
           1.0
         ],
         "scale": [
-          1.17,
-          0.24,
-          0.47
+          1.1699999570846558,
+          0.23999999463558197,
+          0.4699999988079071
         ],
         "translation": [
-          4.7,
-          0.21,
-          34.2
+          4.699999809265137,
+          0.20999999344348907,
+          34.20000076293945
         ]
       }
     },
@@ -6081,9 +6118,9 @@
       },
       "colorTint": {
         "color": [
-          0.7,
-          0.69,
-          0.61
+          0.699999988079071,
+          0.6899999976158142,
+          0.6100000143051147
         ]
       },
       "id": 100,
@@ -6118,94 +6155,94 @@
           1.0
         ],
         "scale": [
-          1.17,
-          0.24,
-          0.47
+          1.1699999570846558,
+          0.23999999463558197,
+          0.4699999988079071
         ],
         "translation": [
-          4.7,
-          0.3,
-          35.14
+          4.699999809265137,
+          0.30000001192092896,
+          35.13999938964844
         ]
       }
     },
     {
       "active": true,
       "id": 101,
+      "mesh": {
+        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Vista Jump Route Arrow",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0.707106781,
-          0,
-          0.707106781
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0.035,
-          29.35
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
+          0.0,
+          0.03500000014901161,
+          29.350000381469727
         ]
       }
     },
     {
       "active": true,
       "id": 102,
+      "mesh": {
+        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Vista Walkway Arrow",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0.707106781,
-          0,
-          0.707106781
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          4.7,
-          0.035,
-          29.42
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
+          4.699999809265137,
+          0.03500000014901161,
+          29.420000076293945
         ]
       }
     },
@@ -6228,9 +6265,9 @@
           1.0
         ],
         "translation": [
-          0,
-          0.7,
-          28.6
+          0.0,
+          0.699999988079071,
+          28.600000381469727
         ]
       }
     },
@@ -6247,9 +6284,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          5.8,
-          0.85,
-          0.42
+          5.800000190734863,
+          0.8500000238418579,
+          0.41999998688697815
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -6273,24 +6310,24 @@
           1.0
         ],
         "translation": [
-          0,
-          0.7,
-          28.6
+          0.0,
+          0.699999988079071,
+          28.600000381469727
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 103,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "setCheckpoint",
@@ -6305,11 +6342,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/Checkpoint.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.45
+        "volume": 0.44999998807907104
       },
       "id": 105,
       "name": "Park Switch Cue",
@@ -6317,20 +6354,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -6339,11 +6376,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/GearMechanism.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.48
+        "volume": 0.47999998927116394
       },
       "id": 106,
       "name": "Park Gate Cue",
@@ -6351,20 +6388,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -6373,11 +6410,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/FlowerPickup.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.38
+        "volume": 0.3799999952316284
       },
       "id": 107,
       "name": "Park Flower Cue",
@@ -6385,20 +6422,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -6407,11 +6444,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/StreetClear.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.42
+        "volume": 0.41999998688697815
       },
       "id": 108,
       "name": "Park Clear Cue",
@@ -6419,20 +6456,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -6449,9 +6486,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.64,
-          0.48,
-          0.45
+          0.6399999856948853,
+          0.47999998927116394,
+          0.44999998807907104
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -6459,6 +6496,25 @@
         "shape": "Box"
       },
       "id": 109,
+      "motionPath": {
+        "mode": "pingPong",
+        "playOnStart": true,
+        "points": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.25
+          ]
+        ],
+        "segmentSeconds": 2.450000047683716,
+        "smooth": true,
+        "waypointWaitSeconds": 0.44999998807907104
+      },
       "name": "Garden Moving Cart",
       "parent": 0,
       "tag": "",
@@ -6475,24 +6531,24 @@
           1.0
         ],
         "translation": [
-          0,
-          0.48,
-          20.7
+          0.0,
+          0.47999998927116394,
+          20.700000762939453
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 27,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "teleport",
@@ -6501,15 +6557,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "playAudio",
@@ -6518,15 +6574,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "cart_hit",
             "once": false,
             "operation": "sendScriptMessage",
@@ -6534,34 +6590,15 @@
             "target": 37
           }
         ]
-      },
-      "motionPath": {
-        "mode": "pingPong",
-        "playOnStart": true,
-        "points": [
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            4.25
-          ]
-        ],
-        "segmentSeconds": 2.45,
-        "smooth": true,
-        "waypointWaitSeconds": 0.45
       }
     },
     {
       "active": true,
       "colorTint": {
         "color": [
-          0.85,
-          0.43,
-          0.2
+          0.8500000238418579,
+          0.4300000071525574,
+          0.20000000298023224
         ]
       },
       "id": 110,
@@ -6596,14 +6633,14 @@
           1.0
         ],
         "scale": [
-          0.55,
-          0.32,
-          0.38
+          0.550000011920929,
+          0.3199999928474426,
+          0.3799999952316284
         ],
         "translation": [
-          0,
-          -0.03,
-          0
+          0.0,
+          -0.029999999329447746,
+          0.0
         ]
       }
     },
@@ -6611,9 +6648,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.54,
-          0.31,
-          0.16
+          0.5400000214576721,
+          0.3100000023841858,
+          0.1599999964237213
         ]
       },
       "id": 111,
@@ -6648,14 +6685,14 @@
           1.0
         ],
         "scale": [
-          0.56,
-          0.055,
-          0.055
+          0.5600000023841858,
+          0.054999999701976776,
+          0.054999999701976776
         ],
         "translation": [
-          0,
-          0.39,
-          0.32
+          0.0,
+          0.38999998569488525,
+          0.3199999928474426
         ]
       }
     },
@@ -6663,9 +6700,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.24,
-          0.23,
-          0.2
+          0.23999999463558197,
+          0.23000000417232513,
+          0.20000000298023224
         ]
       },
       "id": 112,
@@ -6700,14 +6737,14 @@
           1.0
         ],
         "scale": [
-          0.11,
-          0.14,
-          0.3
+          0.10999999940395355,
+          0.14000000059604645,
+          0.30000001192092896
         ],
         "translation": [
-          -0.51,
-          -0.33,
-          0
+          -0.5099999904632568,
+          -0.33000001311302185,
+          0.0
         ]
       }
     },
@@ -6715,9 +6752,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.24,
-          0.23,
-          0.2
+          0.23999999463558197,
+          0.23000000417232513,
+          0.20000000298023224
         ]
       },
       "id": 113,
@@ -6752,14 +6789,14 @@
           1.0
         ],
         "scale": [
-          0.11,
-          0.14,
-          0.3
+          0.10999999940395355,
+          0.14000000059604645,
+          0.30000001192092896
         ],
         "translation": [
-          0.51,
-          -0.33,
-          0
+          0.5099999904632568,
+          -0.33000001311302185,
+          0.0
         ]
       }
     },
@@ -6767,9 +6804,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.67,
-          0.6,
-          0.42
+          0.6700000166893005,
+          0.6000000238418579,
+          0.41999998688697815
         ]
       },
       "id": 114,
@@ -6804,14 +6841,14 @@
           1.0
         ],
         "scale": [
-          0.72,
-          0.011,
-          2.6
+          0.7200000286102295,
+          0.010999999940395355,
+          2.5999999046325684
         ],
         "translation": [
-          0,
-          0.011,
-          22.825
+          0.0,
+          0.010999999940395355,
+          22.825000762939453
         ]
       }
     },
@@ -6820,11 +6857,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/StreetDamage.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.31
+        "volume": 0.3100000023841858
       },
       "id": 116,
       "name": "Garden Cart Contact Cue",
@@ -6832,20 +6869,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -6874,8 +6911,8 @@
       "colorTint": {
         "color": [
           0.25,
-          0.45,
-          0.24
+          0.44999998807907104,
+          0.23999999463558197
         ]
       },
       "id": 117,
@@ -6911,12 +6948,12 @@
         ],
         "scale": [
           0.25,
-          0.62,
-          0.325
+          0.6200000047683716,
+          0.32499998807907104
         ],
         "translation": [
-          1.65,
-          0.62,
+          1.649999976158142,
+          0.6200000047683716,
           24.375
         ]
       }
@@ -6925,9 +6962,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.72,
-          0.65,
-          0.47
+          0.7200000286102295,
+          0.6499999761581421,
+          0.4699999988079071
         ]
       },
       "id": 118,
@@ -6962,14 +6999,14 @@
           1.0
         ],
         "scale": [
-          2.1,
-          0.013,
-          0.62
+          2.0999999046325684,
+          0.013000000268220901,
+          0.6200000047683716
         ],
         "translation": [
           -0.25,
-          0.013,
-          23.45
+          0.013000000268220901,
+          23.450000762939453
         ]
       }
     },
@@ -6981,20 +7018,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -7022,9 +7059,9 @@
       },
       "colorTint": {
         "color": [
-          0.81,
+          0.8100000023841858,
           0.5,
-          0.28
+          0.2800000011920929
         ]
       },
       "id": 120,
@@ -7059,14 +7096,14 @@
           1.0
         ],
         "scale": [
-          0.84,
-          0.2,
-          1.4
+          0.8399999737739563,
+          0.20000000298023224,
+          1.399999976158142
         ],
         "translation": [
           -2.25,
-          -0.08,
-          30.76
+          -0.07999999821186066,
+          30.760000228881836
         ]
       }
     },
@@ -7094,9 +7131,9 @@
       },
       "colorTint": {
         "color": [
-          0.91,
-          0.66,
-          0.34
+          0.9100000262260437,
+          0.6600000262260437,
+          0.3400000035762787
         ]
       },
       "id": 121,
@@ -7131,14 +7168,14 @@
           1.0
         ],
         "scale": [
-          0.84,
-          0.2,
-          1.28
+          0.8399999737739563,
+          0.20000000298023224,
+          1.2799999713897705
         ],
         "translation": [
           -2.25,
-          0.04,
-          33.2
+          0.03999999910593033,
+          33.20000076293945
         ]
       }
     },
@@ -7146,9 +7183,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          1,
-          0.82,
-          0.34
+          1.0,
+          0.8199999928474426,
+          0.3400000035762787
         ]
       },
       "id": 122,
@@ -7183,14 +7220,14 @@
           1.0
         ],
         "scale": [
-          0.07,
-          0.03,
-          1.28
+          0.07000000029802322,
+          0.029999999329447746,
+          1.2799999713897705
         ],
         "translation": [
           -3.0,
-          0.27,
-          33.2
+          0.27000001072883606,
+          33.20000076293945
         ]
       }
     },
@@ -7198,9 +7235,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          1,
-          0.82,
-          0.34
+          1.0,
+          0.8199999928474426,
+          0.3400000035762787
         ]
       },
       "id": 123,
@@ -7235,14 +7272,14 @@
           1.0
         ],
         "scale": [
-          0.07,
-          0.03,
-          1.28
+          0.07000000029802322,
+          0.029999999329447746,
+          1.2799999713897705
         ],
         "translation": [
           -1.5,
-          0.27,
-          33.2
+          0.27000001072883606,
+          33.20000076293945
         ]
       }
     },
@@ -7270,9 +7307,9 @@
       },
       "colorTint": {
         "color": [
-          0.91,
-          0.66,
-          0.34
+          0.9100000262260437,
+          0.6600000262260437,
+          0.3400000035762787
         ]
       },
       "id": 124,
@@ -7307,54 +7344,54 @@
           1.0
         ],
         "scale": [
-          0.84,
-          0.2,
-          0.66
+          0.8399999737739563,
+          0.20000000298023224,
+          0.6600000262260437
         ],
         "translation": [
           -2.25,
-          0.19,
-          34.96
+          0.1899999976158142,
+          34.959999084472656
         ]
       }
     },
     {
       "active": true,
       "id": 125,
+      "mesh": {
+        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Vista Flower Bridge Arrow",
       "parent": 119,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0.707106781,
-          0,
-          0.707106781
+          0.0,
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
           -2.25,
-          0.035,
+          0.03500000014901161,
           28.75
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
         ]
       }
     },
@@ -7362,9 +7399,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.31,
-          0.29,
-          0.22
+          0.3100000023841858,
+          0.28999999165534973,
+          0.2199999988079071
         ]
       },
       "id": 126,
@@ -7399,14 +7436,14 @@
           1.0
         ],
         "scale": [
-          0.49,
-          0.024,
-          0.48
+          0.49000000953674316,
+          0.024000000208616257,
+          0.47999998927116394
         ],
         "translation": [
-          -1.83,
-          0.022,
-          22.44
+          -1.8300000429153442,
+          0.02199999988079071,
+          22.440000534057617
         ]
       }
     },
@@ -7414,9 +7451,9 @@
       "active": true,
       "colorTint": {
         "color": [
-          0.96,
+          0.9599999785423279,
           0.75,
-          0.26
+          0.25999999046325684
         ]
       },
       "id": 127,
@@ -7451,14 +7488,14 @@
           1.0
         ],
         "scale": [
-          0.38,
-          0.014,
-          0.37
+          0.3799999952316284,
+          0.014000000432133675,
+          0.3700000047683716
         ],
         "translation": [
-          -1.83,
-          0.052,
-          22.44
+          -1.8300000429153442,
+          0.052000001072883606,
+          22.440000534057617
         ]
       }
     },
@@ -7475,9 +7512,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.31,
-          0.37,
-          0.32
+          0.3100000023841858,
+          0.3700000047683716,
+          0.3199999928474426
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -7501,24 +7538,24 @@
           1.0
         ],
         "translation": [
-          -1.83,
-          0.43,
-          22.44
+          -1.8300000429153442,
+          0.4300000071525574,
+          22.440000534057617
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "pauseMotionPath",
@@ -7527,15 +7564,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -7544,15 +7581,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 2.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "playMotionPath",
@@ -7561,15 +7598,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -7578,15 +7615,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -7595,15 +7632,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 2.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "enable",
@@ -7612,15 +7649,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 2.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -7638,35 +7675,35 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "pauseGame",
@@ -7675,15 +7712,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -7692,15 +7729,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -7712,51 +7749,51 @@
     },
     {
       "active": false,
+      "canvas": {
+        "enabled": true,
+        "matchWidthOrHeight": 0.5,
+        "referenceSize": [
+          1280.0,
+          720.0
+        ],
+        "scaleWithScreen": true,
+        "sortOrder": 5
+      },
       "id": 130,
       "name": "Park Pause Menu",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
-      },
-      "canvas": {
-        "enabled": true,
-        "matchWidthOrHeight": 0.5,
-        "referenceSize": [
-          1280,
-          720
-        ],
-        "scaleWithScreen": true,
-        "sortOrder": 5
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "resumeGame",
@@ -7765,15 +7802,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -7782,15 +7819,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "inputPressed",
             "inputAction": "Cancel",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -7803,94 +7840,90 @@
     {
       "active": true,
       "id": 131,
+      "image": {
+        "color": [
+          0.03999999910593033,
+          0.05999999865889549,
+          0.07000000029802322,
+          0.6700000166893005
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
       "name": "Pause Backdrop",
       "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          1,
-          1
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
           0.5,
           0.5
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.04,
-          0.06,
-          0.07,
-          0.67
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
       "active": true,
       "id": 132,
+      "image": {
+        "color": [
+          0.10999999940395355,
+          0.1599999964237213,
+          0.15000000596046448,
+          0.9700000286102295
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
       "name": "Pause Panel",
       "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -7899,27 +7932,33 @@
           0.5
         ],
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          460,
-          346
+          460.0,
+          346.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": false,
-        "texture": "",
-        "color": [
-          0.11,
-          0.16,
-          0.15,
-          0.97
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
@@ -7927,31 +7966,12 @@
       "id": 133,
       "name": "Pause Heading",
       "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -7960,61 +7980,107 @@
           0.5
         ],
         "position": [
-          0,
-          -117
+          0.0,
+          -117.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          350,
-          62
+          350.0,
+          62.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "ひとやすみ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 36,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 36.0,
+        "raycastTarget": false,
+        "value": "ひとやすみ",
         "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
       "active": true,
-      "id": 134,
-      "name": "つづける",
-      "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
         ],
-        "scale": [
-          1,
-          1,
-          1
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.8500000238418579,
+          1.0
         ],
-        "translation": [
-          0,
-          0,
-          0
+        "initialSelection": true,
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7799999713897705,
+          0.8100000023841858,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8600000143051147,
+          0.7799999713897705,
+          0.550000011920929,
+          1.0
         ]
       },
+      "id": 134,
+      "image": {
+        "color": [
+          0.27000001072883606,
+          0.33000001311302185,
+          0.3100000023841858,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "つづける",
+      "parent": 130,
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -8023,87 +8089,64 @@
           0.5
         ],
         "position": [
-          0,
-          -30
+          0.0,
+          -30.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          51
+          320.0,
+          51.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.27,
-          0.33,
-          0.31,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "つづける",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 23,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "つづける",
         "verticalAlignment": "middle"
       },
-      "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "initialSelection": true,
-        "normalColor": [
-          0.78,
-          0.81,
-          0.75,
-          1
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "highlightedColor": [
-          1,
-          1,
-          0.85,
-          1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
         ],
-        "pressedColor": [
-          0.86,
-          0.78,
-          0.55,
-          1
-        ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "resumeGame",
@@ -8112,15 +8155,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -8129,15 +8172,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -8149,34 +8192,58 @@
     },
     {
       "active": true,
-      "id": 135,
-      "name": "最初からやり直す",
-      "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
         ],
-        "scale": [
-          1,
-          1,
-          1
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.8500000238418579,
+          1.0
         ],
-        "translation": [
-          0,
-          0,
-          0
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7799999713897705,
+          0.8100000023841858,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8600000143051147,
+          0.7799999713897705,
+          0.550000011920929,
+          1.0
         ]
       },
+      "id": 135,
+      "image": {
+        "color": [
+          0.27000001072883606,
+          0.33000001311302185,
+          0.3100000023841858,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "最初からやり直す",
+      "parent": 130,
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -8185,86 +8252,64 @@
           0.5
         ],
         "position": [
-          0,
-          36
+          0.0,
+          36.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          51
+          320.0,
+          51.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.27,
-          0.33,
-          0.31,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "最初からやり直す",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 23,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "最初からやり直す",
         "verticalAlignment": "middle"
       },
-      "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.78,
-          0.81,
-          0.75,
-          1
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "highlightedColor": [
-          1,
-          1,
-          0.85,
-          1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
         ],
-        "pressedColor": [
-          0.86,
-          0.78,
-          0.55,
-          1
-        ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "restartScene",
@@ -8276,34 +8321,58 @@
     },
     {
       "active": true,
-      "id": 136,
-      "name": "タイトルへ",
-      "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
+      "button": {
+        "disabledColor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
         ],
-        "scale": [
-          1,
-          1,
-          1
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.8500000238418579,
+          1.0
         ],
-        "translation": [
-          0,
-          0,
-          0
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7799999713897705,
+          0.8100000023841858,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8600000143051147,
+          0.7799999713897705,
+          0.550000011920929,
+          1.0
         ]
       },
+      "id": 136,
+      "image": {
+        "color": [
+          0.27000001072883606,
+          0.33000001311302185,
+          0.3100000023841858,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "タイトルへ",
+      "parent": 130,
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -8312,86 +8381,64 @@
           0.5
         ],
         "position": [
-          0,
-          102
+          0.0,
+          102.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          320,
-          51
+          320.0,
+          51.0
         ]
       },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.27,
-          0.33,
-          0.31,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "タイトルへ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 23,
+        "alignment": "center",
         "bold": true,
         "color": [
-          1,
-          1,
-          0.92,
-          1
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 23.0,
+        "raycastTarget": false,
+        "value": "タイトルへ",
         "verticalAlignment": "middle"
       },
-      "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.78,
-          0.81,
-          0.75,
-          1
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
-        "highlightedColor": [
-          1,
-          1,
-          0.85,
-          1
+        "scale": [
+          1.0,
+          1.0,
+          1.0
         ],
-        "pressedColor": [
-          0.86,
-          0.78,
-          0.55,
-          1
-        ],
-        "disabledColor": [
-          0.5,
-          0.5,
-          0.5,
-          1
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -8406,31 +8453,12 @@
       "id": 137,
       "name": "Pause Controls",
       "parent": 130,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
       "rectTransform": {
-        "anchorMin": [
+        "anchorMax": [
           0.5,
           0.5
         ],
-        "anchorMax": [
+        "anchorMin": [
           0.5,
           0.5
         ],
@@ -8439,29 +8467,50 @@
           0.5
         ],
         "position": [
-          0,
-          -77
+          0.0,
+          -77.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          432,
-          34
+          432.0,
+          34.0
         ]
       },
+      "tag": "",
       "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "移動 WASD・矢印キー / 左スティック・十字キー\nジャンプ Space / A（長押し可）　再挑戦 R / Start",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 16,
+        "alignment": "center",
         "bold": false,
         "color": [
-          0.9,
-          0.92,
-          0.85,
-          1
+          0.8999999761581421,
+          0.9200000166893005,
+          0.8500000238418579,
+          1.0
         ],
-        "alignment": "center",
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 16.0,
+        "raycastTarget": false,
+        "value": "移動 WASD・矢印キー / 左スティック・十字キー\nジャンプ Space / A（長押し可）　再挑戦 R / Start",
         "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
@@ -8488,9 +8537,9 @@
       },
       "colorTint": {
         "color": [
-          0.28,
+          0.2800000011920929,
           0.5,
-          0.22
+          0.2199999988079071
         ]
       },
       "id": 138,
@@ -8525,14 +8574,14 @@
           1.0
         ],
         "scale": [
-          0.15,
-          0.38,
-          4.53
+          0.15000000596046448,
+          0.3799999952316284,
+          4.53000020980835
         ],
         "translation": [
-          -6.15,
-          0.36,
-          -0.55
+          -6.150000095367432,
+          0.36000001430511475,
+          -0.550000011920929
         ]
       }
     },
@@ -8560,9 +8609,9 @@
       },
       "colorTint": {
         "color": [
-          0.28,
+          0.2800000011920929,
           0.5,
-          0.22
+          0.2199999988079071
         ]
       },
       "id": 139,
@@ -8597,14 +8646,14 @@
           1.0
         ],
         "scale": [
-          0.15,
-          0.38,
-          4.53
+          0.15000000596046448,
+          0.3799999952316284,
+          4.53000020980835
         ],
         "translation": [
-          6.15,
-          0.36,
-          -0.55
+          6.150000095367432,
+          0.36000001430511475,
+          -0.550000011920929
         ]
       }
     },
@@ -8632,9 +8681,9 @@
       },
       "colorTint": {
         "color": [
-          0.28,
+          0.2800000011920929,
           0.5,
-          0.22
+          0.2199999988079071
         ]
       },
       "id": 140,
@@ -8669,14 +8718,14 @@
           1.0
         ],
         "scale": [
-          0.15,
-          0.38,
-          7.9
+          0.15000000596046448,
+          0.3799999952316284,
+          7.900000095367432
         ],
         "translation": [
-          -6.15,
-          0.36,
-          22.1
+          -6.150000095367432,
+          0.36000001430511475,
+          22.100000381469727
         ]
       }
     },
@@ -8704,9 +8753,9 @@
       },
       "colorTint": {
         "color": [
-          0.28,
+          0.2800000011920929,
           0.5,
-          0.22
+          0.2199999988079071
         ]
       },
       "id": 141,
@@ -8741,14 +8790,14 @@
           1.0
         ],
         "scale": [
-          0.15,
-          0.38,
-          7.9
+          0.15000000596046448,
+          0.3799999952316284,
+          7.900000095367432
         ],
         "translation": [
-          6.15,
-          0.36,
-          22.1
+          6.150000095367432,
+          0.36000001430511475,
+          22.100000381469727
         ]
       }
     },
@@ -8776,9 +8825,9 @@
       },
       "colorTint": {
         "color": [
-          0.28,
+          0.2800000011920929,
           0.5,
-          0.22
+          0.2199999988079071
         ]
       },
       "id": 142,
@@ -8813,14 +8862,14 @@
           1.0
         ],
         "scale": [
-          0.15,
-          0.38,
-          2.05
+          0.15000000596046448,
+          0.3799999952316284,
+          2.049999952316284
         ],
         "translation": [
-          -6.15,
-          0.89,
-          37.52
+          -6.150000095367432,
+          0.8899999856948853,
+          37.52000045776367
         ]
       }
     },
@@ -8848,9 +8897,9 @@
       },
       "colorTint": {
         "color": [
-          0.28,
+          0.2800000011920929,
           0.5,
-          0.22
+          0.2199999988079071
         ]
       },
       "id": 143,
@@ -8885,14 +8934,14 @@
           1.0
         ],
         "scale": [
-          0.15,
-          0.38,
-          2.05
+          0.15000000596046448,
+          0.3799999952316284,
+          2.049999952316284
         ],
         "translation": [
-          6.15,
-          0.89,
-          37.52
+          6.150000095367432,
+          0.8899999856948853,
+          37.52000045776367
         ]
       }
     },
@@ -8909,9 +8958,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.85,
-          2.8,
-          0.68
+          0.8500000238418579,
+          2.799999952316284,
+          0.6800000071525574
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -8935,24 +8984,24 @@
           1.0
         ],
         "translation": [
-          0,
-          3.2,
-          0
+          0.0,
+          3.200000047683716,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "reverseMotionPath",
@@ -8961,15 +9010,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -8978,15 +9027,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -9009,9 +9058,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.85,
-          2.8,
-          0.68
+          0.8500000238418579,
+          2.799999952316284,
+          0.6800000071525574
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -9035,24 +9084,24 @@
           1.0
         ],
         "translation": [
-          0,
-          3.2,
-          0
+          0.0,
+          3.200000047683716,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "playMotionPath",
@@ -9061,15 +9110,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -9078,15 +9127,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -9098,122 +9147,124 @@
     },
     {
       "active": false,
-      "id": 146,
-      "name": "Journey Retry Button",
-      "parent": 30,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0.5,
-          0.5
-        ],
-        "anchorMax": [
-          0.5,
-          0.5
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          10,
-          106
-        ],
-        "sizeDelta": [
-          208,
-          50
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.25,
-          0.29,
-          0.25,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "街から通しで遊ぶ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
-        "bold": true,
-        "color": [
-          1,
-          1,
-          0.92,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.77,
-          0.8,
-          0.75,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          1,
-          0.8,
-          1
-        ],
-        "pressedColor": [
-          0.85,
-          0.78,
-          0.56,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.800000011920929,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7699999809265137,
+          0.800000011920929,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8500000238418579,
+          0.7799999713897705,
+          0.5600000023841858,
+          1.0
+        ]
+      },
+      "id": 146,
+      "image": {
+        "color": [
+          0.25,
+          0.28999999165534973,
+          0.25,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "Journey Retry Button",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          10.0,
+          106.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          208.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22.0,
+        "raycastTarget": false,
+        "value": "街から通しで遊ぶ",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -9236,9 +9287,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.1,
-          0.49,
-          1.14
+          1.100000023841858,
+          0.49000000953674316,
+          1.1399999856948853
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -9262,24 +9313,24 @@
           1.0
         ],
         "translation": [
-          0,
-          0.02,
-          0
+          0.0,
+          0.019999999552965164,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "reverseMotionPath",
@@ -9288,15 +9339,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -9305,15 +9356,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -9322,15 +9373,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "playAudio",
@@ -9339,15 +9390,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -9356,15 +9407,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -9387,9 +9438,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.1,
-          0.49,
-          1.14
+          1.100000023841858,
+          0.49000000953674316,
+          1.1399999856948853
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -9413,24 +9464,24 @@
           1.0
         ],
         "translation": [
-          0,
-          0.02,
-          0
+          0.0,
+          0.019999999552965164,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "playMotionPath",
@@ -9439,15 +9490,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -9456,15 +9507,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -9473,15 +9524,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "playAudio",
@@ -9490,15 +9541,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "disable",
@@ -9507,15 +9558,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "interact",
             "inputAction": "Attack",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "enable",
@@ -9530,11 +9581,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/StreetHit.wav",
         "loop": false,
-        "maxDistance": 14,
-        "minDistance": 2,
+        "maxDistance": 14.0,
+        "minDistance": 2.0,
         "playOnStart": false,
         "spatial": true,
-        "volume": 0.34
+        "volume": 0.3400000035762787
       },
       "id": 149,
       "name": "Cart Reverse Cue",
@@ -9542,20 +9593,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -9567,20 +9618,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -9597,9 +9648,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          0.31,
-          0.37,
-          0.32
+          0.3100000023841858,
+          0.3700000047683716,
+          0.3199999928474426
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -9623,24 +9674,24 @@
           1.0
         ],
         "translation": [
-          -1.83,
-          0.43,
-          22.44
+          -1.8300000429153442,
+          0.4300000071525574,
+          22.440000534057617
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "pauseMotionPath",
@@ -9649,15 +9700,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -9666,15 +9717,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 2.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "reverseMotionPath",
@@ -9683,15 +9734,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -9700,15 +9751,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -9717,15 +9768,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 2.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "enable",
@@ -9734,15 +9785,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
             "delaySeconds": 2.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -9776,9 +9827,9 @@
       },
       "colorTint": {
         "color": [
-          0.59,
-          0.41,
-          0.23
+          0.5899999737739563,
+          0.4099999964237213,
+          0.23000000417232513
         ]
       },
       "id": 152,
@@ -9813,54 +9864,54 @@
           1.0
         ],
         "scale": [
-          0.35,
-          0.1,
-          0.47
+          0.3499999940395355,
+          0.10000000149011612,
+          0.4699999988079071
         ],
         "translation": [
           -2.25,
-          0.98,
-          23.45
+          0.9800000190734863,
+          23.450000762939453
         ]
       }
     },
     {
       "active": true,
       "id": 153,
+      "mesh": {
+        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
       "name": "Garden Cart Jump Arrow",
       "parent": 0,
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          1,
-          0,
-          0
+          0.0,
+          1.0,
+          0.0,
+          0.0
         ],
         "scale": [
-          0.73,
-          0.73,
-          0.73
+          0.7300000190734863,
+          0.7300000190734863,
+          0.7300000190734863
         ],
         "translation": [
           -2.25,
-          1.1,
-          23.45
-        ]
-      },
-      "mesh": {
-        "model": "@project/assets/street/models/RooftopJumpMarker.obj"
-      },
-      "meshRenderer": {
-        "visible": true,
-        "textures": [],
-        "uvScale": [
-          1,
-          1
-        ],
-        "uvOffset": [
-          0,
-          0
+          1.100000023841858,
+          23.450000762939453
         ]
       }
     },
@@ -9877,9 +9928,9 @@
           "mask": 4294967295
         },
         "halfExtents": [
-          1.8,
-          0.8,
-          0.55
+          1.7999999523162842,
+          0.800000011920929,
+          0.550000011920929
         ],
         "halfHeight": 0.5,
         "isTrigger": true,
@@ -9903,8 +9954,8 @@
           1.0
         ],
         "translation": [
-          0,
-          1.73,
+          0.0,
+          1.7300000190734863,
           39.25
         ]
       },
@@ -9912,15 +9963,15 @@
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "park_cleared",
             "once": true,
             "operation": "sendScriptMessage",
@@ -9929,15 +9980,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -9946,15 +9997,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "disable",
@@ -9963,15 +10014,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "enable",
@@ -9980,15 +10031,15 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "character",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "enter",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": true,
             "operation": "pauseGame",
@@ -10000,122 +10051,124 @@
     },
     {
       "active": true,
-      "id": 155,
-      "name": "Sunrise Course Button",
-      "parent": 30,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ],
-        "translation": [
-          0,
-          0,
-          0
-        ]
-      },
-      "rectTransform": {
-        "anchorMin": [
-          0.5,
-          0.5
-        ],
-        "anchorMax": [
-          0.5,
-          0.5
-        ],
-        "pivot": [
-          0,
-          0
-        ],
-        "position": [
-          234,
-          106
-        ],
-        "sizeDelta": [
-          208,
-          50
-        ]
-      },
-      "image": {
-        "enabled": true,
-        "raycastTarget": true,
-        "texture": "",
-        "color": [
-          0.25,
-          0.29,
-          0.25,
-          1
-        ],
-        "preserveAspect": false,
-        "fillOrigin": "left",
-        "fillAmount": 1
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "朝焼けの水路へ",
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
-        "bold": true,
-        "color": [
-          1,
-          1,
-          0.92,
-          1
-        ],
-        "alignment": "center",
-        "verticalAlignment": "middle"
-      },
       "button": {
-        "enabled": true,
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.77,
-          0.8,
-          0.75,
-          1
-        ],
-        "highlightedColor": [
-          1,
-          1,
-          0.8,
-          1
-        ],
-        "pressedColor": [
-          0.85,
-          0.78,
-          0.56,
-          1
-        ],
         "disabledColor": [
           0.5,
           0.5,
           0.5,
-          1
+          1.0
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          0.800000011920929,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7699999809265137,
+          0.800000011920929,
+          0.75,
+          1.0
+        ],
+        "pressedColor": [
+          0.8500000238418579,
+          0.7799999713897705,
+          0.5600000023841858,
+          1.0
+        ]
+      },
+      "id": 155,
+      "image": {
+        "color": [
+          0.25,
+          0.28999999165534973,
+          0.25,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "Sunrise Course Button",
+      "parent": 30,
+      "rectTransform": {
+        "anchorMax": [
+          0.5,
+          0.5
+        ],
+        "anchorMin": [
+          0.5,
+          0.5
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          234.0,
+          106.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          208.0,
+          50.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "center",
+        "bold": true,
+        "color": [
+          1.0,
+          1.0,
+          0.9200000166893005,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 22.0,
+        "raycastTarget": false,
+        "value": "朝焼けの水路へ",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
         ]
       },
       "triggerActions": {
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
-            "delaySeconds": 0,
+            "delaySeconds": 0.0,
             "destination": 0,
             "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12,
+            "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
             "operation": "loadScene",
@@ -10124,8 +10177,332 @@
           }
         ]
       }
+    },
+    {
+      "active": true,
+      "id": 156,
+      "name": "Player Movement Particles",
+      "parent": 0,
+      "script": {
+        "asset": "@project/assets/common/scripts/PlayerParticles.lua",
+        "enabled": true,
+        "prefabs": [],
+        "references": [
+          {
+            "name": "player",
+            "target": 1
+          },
+          {
+            "name": "dust",
+            "target": 157
+          },
+          {
+            "name": "flecks",
+            "target": 158
+          }
+        ],
+        "scenes": [],
+        "state": {
+          "feetOffset": 0.7
+        }
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 157,
+      "name": "Player Dust",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.8799999952316284,
+          0.800000011920929,
+          0.5799999833106995,
+          0.0
+        ],
+        "colorStart": [
+          0.8799999952316284,
+          0.800000011920929,
+          0.5799999833106995,
+          0.5799999833106995
+        ],
+        "coneDegrees": 83.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          0.15000000596046448,
+          0.0
+        ],
+        "lifetime": [
+          0.2199999988079071,
+          0.49000000953674316
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.20000000298023224,
+        "rate": 0.0,
+        "rotationSpeed": 50.0,
+        "seed": 591,
+        "size": [
+          0.30000001192092896,
+          0.6800000071525574
+        ],
+        "speed": [
+          0.6499999761581421,
+          1.850000023841858
+        ],
+        "texture": "@project/assets/common/textures/ParticlePuff.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 158,
+      "name": "Player Landing Flecks",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": false,
+        "burst": 0,
+        "colorEnd": [
+          0.8799999952316284,
+          0.800000011920929,
+          0.5799999833106995,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.949999988079071,
+          0.7799999713897705,
+          0.9200000166893005
+        ],
+        "coneDegrees": 81.0,
+        "duration": 0.4000000059604645,
+        "gravity": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "lifetime": [
+          0.20999999344348907,
+          0.4399999976158142
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 64,
+        "playOnStart": false,
+        "radius": 0.17000000178813934,
+        "rate": 0.0,
+        "rotationSpeed": 170.0,
+        "seed": 592,
+        "size": [
+          0.1899999976158142,
+          0.03999999910593033
+        ],
+        "speed": [
+          1.2999999523162842,
+          3.4000000953674316
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 159,
+      "name": "Garden switch mint pulse",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.2924000024795532,
+          0.6800000071525574,
+          0.3808000087738037,
+          0.0
+        ],
+        "colorStart": [
+          0.4300000071525574,
+          1.0,
+          0.5600000023841858,
+          0.9599999785423279
+        ],
+        "coneDegrees": 80.0,
+        "duration": 0.25,
+        "gravity": [
+          0.0,
+          -2.1500000953674316,
+          0.0
+        ],
+        "lifetime": [
+          0.23000000417232513,
+          0.5
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 100,
+        "playOnStart": false,
+        "radius": 0.30000001192092896,
+        "rate": 0.0,
+        "rotationSpeed": 80.0,
+        "seed": 5359,
+        "size": [
+          0.2199999988079071,
+          0.04500000178813934
+        ],
+        "speed": [
+          0.8500000238418579,
+          2.549999952316284
+        ],
+        "texture": "@project/assets/common/textures/ParticleStar.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 160,
+      "name": "Garden gate golden opening",
+      "parent": 0,
+      "particleEmitter": {
+        "additive": true,
+        "burst": 0,
+        "colorEnd": [
+          0.6800000071525574,
+          0.5235999822616577,
+          0.23800000548362732,
+          0.0
+        ],
+        "colorStart": [
+          1.0,
+          0.7699999809265137,
+          0.3499999940395355,
+          0.9599999785423279
+        ],
+        "coneDegrees": 59.0,
+        "duration": 0.25,
+        "gravity": [
+          0.0,
+          -0.7200000286102295,
+          0.0
+        ],
+        "lifetime": [
+          0.3700000047683716,
+          0.7699999809265137
+        ],
+        "localSpace": false,
+        "loop": false,
+        "maxParticles": 100,
+        "playOnStart": false,
+        "radius": 1.25,
+        "rate": 0.0,
+        "rotationSpeed": 80.0,
+        "seed": 5360,
+        "size": [
+          0.28999999165534973,
+          0.06199999898672104
+        ],
+        "speed": [
+          1.149999976158142,
+          3.200000047683716
+        ],
+        "texture": "@project/assets/common/textures/CrackerSpark.png"
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
     }
   ],
   "projectRoot": "..",
-  "version": 74
+  "version": 89
 }

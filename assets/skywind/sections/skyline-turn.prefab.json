@@ -1,91 +1,67 @@
 {
   "format": "EnginePrefab",
-  "version": 2,
-  "root": 1,
   "nextSourceId": 13,
+  "root": 1,
   "scene": {
     "format": "EngineScene",
-    "version": 83,
     "objects": [
       {
+        "active": true,
         "id": 1,
         "name": "skyline-turn",
-        "tag": "",
         "parent": 0,
-        "active": true,
+        "tag": "",
         "transform": {
-          "translation": [
-            0,
-            0,
-            0
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
+        "active": true,
         "id": 2,
         "name": "in",
-        "tag": "stage-entry:walk",
         "parent": 1,
-        "active": true,
+        "tag": "stage-entry:walk",
         "transform": {
-          "translation": [
-            0,
-            0,
-            0
-          ],
           "rotation": [
-            0,
-            1,
-            0,
-            0
+            0.0,
+            1.0,
+            0.0,
+            0.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
-        "id": 3,
-        "name": "Skyline Balcony Collider",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1.5,
-            -0.3,
-            4.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
         "collider": {
           "center": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ],
           "filter": {
             "layer": 0,
@@ -93,39 +69,40 @@
           },
           "halfExtents": [
             4.5,
-            0.3,
+            0.30000001192092896,
             4.0
           ],
           "halfHeight": 0.5,
           "isTrigger": false,
           "radius": 0.5,
           "shape": "Box"
+        },
+        "id": 3,
+        "name": "Skyline Balcony Collider",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            1.5,
+            -0.30000001192092896,
+            4.0
+          ]
         }
       },
       {
-        "id": 4,
-        "name": "Skyline Balcony",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1.5,
-            0.0,
-            4.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            2.307692307692308,
-            0.9,
-            2.7027027027027026
-          ]
-        },
+        "id": 4,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -140,32 +117,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Skyline Balcony",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            2.307692289352417,
+            0.8999999761581421,
+            2.702702760696411
+          ],
+          "translation": [
+            1.5,
+            0.0,
+            4.0
+          ]
         }
       },
       {
-        "id": 5,
-        "name": "Horizon Gate",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -1.65,
-            0,
-            5.8
-          ],
-          "rotation": [
-            0,
-            -0.7071067811865476,
-            0,
-            0.7071067811865476
-          ],
-          "scale": [
-            1.25,
-            1.25,
-            1.25
-          ]
-        },
+        "id": 5,
         "mesh": {
           "model": "../models/CloudBellArch.glb"
         },
@@ -180,32 +157,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Horizon Gate",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            -0.7071067690849304,
+            0.0,
+            0.7071067690849304
+          ],
+          "scale": [
+            1.25,
+            1.25,
+            1.25
+          ],
+          "translation": [
+            -1.649999976158142,
+            0.0,
+            5.800000190734863
+          ]
         }
       },
       {
-        "id": 6,
-        "name": "Lower Cloudbank",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -4,
-            -6,
-            9
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.55,
-            0.65,
-            0.55
-          ]
-        },
+        "id": 6,
         "mesh": {
           "model": "../models/CloudBanks03.glb"
         },
@@ -220,32 +197,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Lower Cloudbank",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.550000011920929,
+            0.6499999761581421,
+            0.550000011920929
+          ],
+          "translation": [
+            -4.0,
+            -6.0,
+            9.0
+          ]
         }
       },
       {
-        "id": 7,
-        "name": "Distant Sails",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -8,
-            -0.5,
-            12.4
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.88,
-            0.88,
-            0.88
-          ]
-        },
+        "id": 7,
         "mesh": {
           "model": "../models/ClothSails.glb"
         },
@@ -260,32 +237,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Distant Sails",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.8799999952316284,
+            0.8799999952316284,
+            0.8799999952316284
+          ],
+          "translation": [
+            -8.0,
+            -0.5,
+            12.399999618530273
+          ]
         }
       },
       {
-        "id": 8,
-        "name": "Distant Mill",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -8,
-            -3.5,
-            13.58
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.88,
-            0.88,
-            0.88
-          ]
-        },
+        "id": 8,
         "mesh": {
           "model": "../models/SkyMill.glb"
         },
@@ -300,32 +277,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Distant Mill",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.8799999952316284,
+            0.8799999952316284,
+            0.8799999952316284
+          ],
+          "translation": [
+            -8.0,
+            -3.5,
+            13.579999923706055
+          ]
         }
       },
       {
-        "id": 9,
-        "name": "Distant Island",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -8,
-            -3.5,
-            13.58
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.25,
-            1.05,
-            1.25
-          ]
-        },
+        "id": 9,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -340,83 +317,106 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Distant Island",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.25,
+            1.0499999523162842,
+            1.25
+          ],
+          "translation": [
+            -8.0,
+            -3.5,
+            13.579999923706055
+          ]
         }
       },
       {
+        "active": true,
         "id": 10,
         "name": "Turn Inlay",
-        "tag": "stage-decor:roadside",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:roadside",
         "transform": {
-          "translation": [
-            3.7,
-            0,
-            3.7
-          ],
           "rotation": [
-            0,
-            0.7071067811865476,
-            0,
-            0.7071067811865476
+            0.0,
+            0.7071067690849304,
+            0.0,
+            0.7071067690849304
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            3.700000047683716,
+            0.0,
+            3.700000047683716
           ]
         }
       },
       {
+        "active": true,
         "id": 11,
         "name": "Turn Pennant",
-        "tag": "stage-decor:landing",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:landing",
         "transform": {
-          "translation": [
-            5.4,
-            0,
-            2.4
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            5.400000095367432,
+            0.0,
+            2.4000000953674316
           ]
         }
       },
       {
+        "active": true,
         "id": 12,
         "name": "out",
-        "tag": "stage-exit:walk",
         "parent": 1,
-        "active": true,
+        "tag": "stage-exit:walk",
         "transform": {
-          "translation": [
-            6,
-            0,
-            5
-          ],
           "rotation": [
-            0,
-            0.7071067811865476,
-            0,
-            0.7071067811865476
+            0.0,
+            0.7071067690849304,
+            0.0,
+            0.7071067690849304
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            6.0,
+            0.0,
+            5.0
           ]
         }
       }
-    ]
-  }
+    ],
+    "version": 89
+  },
+  "version": 2
 }

@@ -1,91 +1,67 @@
 {
   "format": "EnginePrefab",
-  "version": 2,
-  "root": 1,
   "nextSourceId": 16,
+  "root": 1,
   "scene": {
     "format": "EngineScene",
-    "version": 83,
     "objects": [
       {
+        "active": true,
         "id": 1,
         "name": "bell-tower-rise",
-        "tag": "",
         "parent": 0,
-        "active": true,
-        "transform": {
-          "translation": [
-            0,
-            0,
-            0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        }
-      },
-      {
-        "id": 2,
-        "name": "in",
-        "tag": "stage-entry:walk",
-        "parent": 1,
-        "active": true,
-        "transform": {
-          "translation": [
-            0,
-            0,
-            0
-          ],
-          "rotation": [
-            0,
-            1,
-            0,
-            0
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        }
-      },
-      {
-        "id": 3,
-        "name": "Bell Launch Terrace Collider",
         "tag": "",
-        "parent": 1,
-        "active": true,
         "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
           "translation": [
             0.0,
-            -0.3,
-            1.5
-          ],
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 2,
+        "name": "in",
+        "parent": 1,
+        "tag": "stage-entry:walk",
+        "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            1.0,
+            0.0,
+            0.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
-        },
+        }
+      },
+      {
+        "active": true,
         "collider": {
           "center": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ],
           "filter": {
             "layer": 0,
@@ -93,39 +69,40 @@
           },
           "halfExtents": [
             3.0,
-            0.3,
+            0.30000001192092896,
             1.5
           ],
           "halfHeight": 0.5,
           "isTrigger": false,
           "radius": 0.5,
           "shape": "Box"
+        },
+        "id": 3,
+        "name": "Bell Launch Terrace Collider",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            -0.30000001192092896,
+            1.5
+          ]
         }
       },
       {
-        "id": 4,
-        "name": "Bell Launch Terrace",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            0.0,
-            0.0,
-            1.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.5384615384615385,
-            0.9,
-            1.0135135135135136
-          ]
-        },
+        "id": 4,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -140,77 +117,77 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Bell Launch Terrace",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.5384615659713745,
+            0.8999999761581421,
+            1.0135135650634766
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            1.5
+          ]
         }
       },
       {
-        "id": 5,
-        "name": "Bell Watch Landing Collider",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1.0,
-            2.7,
-            7.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
         "collider": {
           "center": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ],
           "filter": {
             "layer": 0,
             "mask": 4294967295
           },
           "halfExtents": [
-            3.2,
-            0.3,
+            3.200000047683716,
+            0.30000001192092896,
             2.5
           ],
           "halfHeight": 0.5,
           "isTrigger": false,
           "radius": 0.5,
           "shape": "Box"
+        },
+        "id": 5,
+        "name": "Bell Watch Landing Collider",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            1.0,
+            2.700000047683716,
+            7.5
+          ]
         }
       },
       {
-        "id": 6,
-        "name": "Bell Watch Landing",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1.0,
-            3.0,
-            7.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.6410256410256412,
-            0.9,
-            1.6891891891891893
-          ]
-        },
+        "id": 6,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -225,72 +202,72 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Bell Watch Landing",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.6410256624221802,
+            0.8999999761581421,
+            1.6891891956329346
+          ],
+          "translation": [
+            1.0,
+            3.0,
+            7.5
+          ]
         }
       },
       {
+        "active": true,
         "id": 7,
         "name": "Bell Tower Updraft",
-        "tag": "stage-wind",
         "parent": 1,
-        "active": true,
-        "transform": {
-          "translation": [
-            0,
-            2.1,
-            4.1
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.8,
-            3.9,
-            2.45
-          ]
-        },
         "script": {
           "asset": "",
           "enabled": false,
           "prefabs": [],
-          "scenes": [],
           "references": [],
+          "scenes": [],
           "state": {
+            "airborneOnly": false,
             "velocity": [
               0,
               10,
               0
-            ],
-            "airborneOnly": false
+            ]
           }
+        },
+        "tag": "stage-wind",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.7999999523162842,
+            3.9000000953674316,
+            2.450000047683716
+          ],
+          "translation": [
+            0.0,
+            2.0999999046325684,
+            4.099999904632568
+          ]
         }
       },
       {
-        "id": 8,
-        "name": "Rising Wind Trails",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            0,
-            0.4,
-            4.25
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.52,
-            0.75,
-            0.52
-          ]
-        },
+        "id": 8,
         "mesh": {
           "model": "../models/RisingAirRibbons.glb"
         },
@@ -305,32 +282,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Rising Wind Trails",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5199999809265137,
+            0.75,
+            0.5199999809265137
+          ],
+          "translation": [
+            0.0,
+            0.4000000059604645,
+            4.25
+          ]
         }
       },
       {
-        "id": 9,
-        "name": "Launch Mill",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -2.3,
-            0,
-            1.26
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.58,
-            0.58,
-            0.58
-          ]
-        },
+        "id": 9,
         "mesh": {
           "model": "../models/SkyMill.glb"
         },
@@ -345,32 +322,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Launch Mill",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5799999833106995,
+            0.5799999833106995,
+            0.5799999833106995
+          ],
+          "translation": [
+            -2.299999952316284,
+            0.0,
+            1.2599999904632568
+          ]
         }
       },
       {
-        "id": 10,
-        "name": "Launch Mill Sails",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            -2.3,
-            1.97,
-            0.48
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.58,
-            0.58,
-            0.58
-          ]
-        },
+        "id": 10,
         "mesh": {
           "model": "../models/ClothSails.glb"
         },
@@ -385,32 +362,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Launch Mill Sails",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5799999833106995,
+            0.5799999833106995,
+            0.5799999833106995
+          ],
+          "translation": [
+            -2.299999952316284,
+            1.9700000286102295,
+            0.47999998927116394
+          ]
         }
       },
       {
-        "id": 11,
-        "name": "High Bell Arch",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1,
-            3,
-            7.8
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.88,
-            0.88,
-            0.88
-          ]
-        },
+        "id": 11,
         "mesh": {
           "model": "../models/CloudBellArch.glb"
         },
@@ -425,32 +402,32 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "High Bell Arch",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.8799999952316284,
+            0.8799999952316284,
+            0.8799999952316284
+          ],
+          "translation": [
+            1.0,
+            3.0,
+            7.800000190734863
+          ]
         }
       },
       {
-        "id": 12,
-        "name": "Cloudbank below Tower",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            0,
-            -6,
-            7
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            0.48,
-            0.55,
-            0.48
-          ]
-        },
+        "id": 12,
         "mesh": {
           "model": "../models/CloudBanks06.glb"
         },
@@ -465,83 +442,106 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Cloudbank below Tower",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.47999998927116394,
+            0.550000011920929,
+            0.47999998927116394
+          ],
+          "translation": [
+            0.0,
+            -6.0,
+            7.0
+          ]
         }
       },
       {
+        "active": true,
         "id": 13,
         "name": "Tower Wind Marker",
-        "tag": "stage-decor:wind",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:wind",
         "transform": {
-          "translation": [
-            2.1,
-            0,
-            2.55
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            2.0999999046325684,
+            0.0,
+            2.549999952316284
           ]
         }
       },
       {
+        "active": true,
         "id": 14,
         "name": "Tower Landing Flag",
-        "tag": "stage-decor:landing",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:landing",
         "transform": {
-          "translation": [
-            3.2,
-            3,
-            5.9
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            3.200000047683716,
+            3.0,
+            5.900000095367432
           ]
         }
       },
       {
+        "active": true,
         "id": 15,
         "name": "out",
-        "tag": "stage-exit:walk",
         "parent": 1,
-        "active": true,
+        "tag": "stage-exit:walk",
         "transform": {
-          "translation": [
-            1,
-            3,
-            10
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            1.0,
+            3.0,
+            10.0
           ]
         }
       }
-    ]
-  }
+    ],
+    "version": 89
+  },
+  "version": 2
 }

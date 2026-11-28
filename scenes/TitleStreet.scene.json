@@ -1,6 +1,16 @@
 {
+  "fog": {
+    "color": [
+      0.7300000190734863,
+      0.8500000238418579,
+      0.9200000166893005
+    ],
+    "enabled": true,
+    "end": 130.0,
+    "start": 28.0,
+    "strength": 0.6700000166893005
+  },
   "format": "EngineScene",
-  "fog": {"color": [0.73, 0.85, 0.92], "enabled": true, "end": 130, "start": 28, "strength": 0.67},
   "lighting": {
     "ambient": 0.2800000011920929,
     "color": [
@@ -70,7 +80,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 2.4,
+            "clipTime": 2.4000000953674316,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -182,13 +192,22 @@
       "parent": 0,
       "tag": "",
       "transform": {
-        "rotation": [0, 0, 0, 1],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
         "scale": [
           1.0,
           1.0,
           1.0
         ],
-        "translation": [9, 5.6, 10.3]
+        "translation": [
+          9.0,
+          5.599999904632568,
+          10.300000190734863
+        ]
       }
     },
     {
@@ -205,10 +224,10 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
           1.0,
@@ -216,9 +235,9 @@
           1.0
         ],
         "translation": [
-          0,
-          2.2,
-          14
+          0.0,
+          2.200000047683716,
+          14.0
         ]
       }
     },
@@ -247,87 +266,9 @@
           1.0
         ],
         "translation": [
-          -18,
-          7.4,
-          -2.8
-        ]
-      }
-    },
-    {
-      "active": true,
-      "camera": {
-        "farClip": 220.0,
-        "nearClip": 0.10000000149011612,
-        "primary": false,
-        "verticalFovDegrees": 45.0
-      },
-      "id": 644,
-      "name": "Exit Sign Focus Camera",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          -0.10471169650554657,
-          -0.29847824573516846,
-          -0.03296567499637604,
-          0.9480819702148438
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "translation": [
-          -1.5,
-          5.2,
-          -11
-        ]
-      }
-    },
-    {
-      "active": false,
-      "colorTint": {
-        "color": [
-          0.0,
-          0.0,
-          0.0
-        ]
-      },
-      "id": 645,
-      "mesh": {
-        "model": "@project/assets/title/models/SilhouetteBackdrop.obj"
-      },
-      "meshRenderer": {
-        "textures": [],
-        "uvOffset": [
-          0.0,
-          0.0
-        ],
-        "uvScale": [
-          1.0,
-          1.0
-        ],
-        "visible": true
-      },
-      "name": "QUIT Black Backdrop",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "scale": [
-          0.155,
-          0.155,
-          0.155
-        ],
-        "translation": [
-          -6,
-          6,
-          -6
+          -18.0,
+          7.400000095367432,
+          -2.799999952316284
         ]
       }
     },
@@ -350,15 +291,33 @@
           0.0
         ],
         "position": [
-          90,
-          452
+          90.0,
+          452.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          270,
-          58
+          270.0,
+          58.0
         ]
       },
       "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          0.03999999910593033,
+          0.05000000074505806,
+          0.07000000029802322,
+          0.7599999904632568
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Segoe UI",
+        "fontSize": 34.0,
+        "raycastTarget": false,
+        "value": "START",
+        "verticalAlignment": "middle"
+      },
       "transform": {
         "rotation": [
           0.0,
@@ -375,22 +334,6 @@
           0.0,
           0.0,
           0.0
-        ]
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "START",
-        "fontFamily": "Segoe UI",
-        "fontSize": 34,
-        "bold": false,
-        "alignment": "left",
-        "verticalAlignment": "middle",
-        "color": [
-          0.04,
-          0.05,
-          0.07,
-          0.76
         ]
       }
     },
@@ -413,15 +356,33 @@
           0.0
         ],
         "position": [
-          90,
-          520
+          90.0,
+          520.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          270,
-          58
+          270.0,
+          58.0
         ]
       },
       "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          0.03999999910593033,
+          0.05000000074505806,
+          0.07000000029802322,
+          0.7599999904632568
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Segoe UI",
+        "fontSize": 34.0,
+        "raycastTarget": false,
+        "value": "CONFIG",
+        "verticalAlignment": "middle"
+      },
       "transform": {
         "rotation": [
           0.0,
@@ -438,22 +399,6 @@
           0.0,
           0.0,
           0.0
-        ]
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "CONFIG",
-        "fontFamily": "Segoe UI",
-        "fontSize": 34,
-        "bold": false,
-        "alignment": "left",
-        "verticalAlignment": "middle",
-        "color": [
-          0.04,
-          0.05,
-          0.07,
-          0.76
         ]
       }
     },
@@ -476,15 +421,33 @@
           0.0
         ],
         "position": [
-          90,
-          588
+          90.0,
+          588.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          270,
-          58
+          270.0,
+          58.0
         ]
       },
       "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          0.03999999910593033,
+          0.05000000074505806,
+          0.07000000029802322,
+          0.7599999904632568
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Segoe UI",
+        "fontSize": 34.0,
+        "raycastTarget": false,
+        "value": "QUIT",
+        "verticalAlignment": "middle"
+      },
       "transform": {
         "rotation": [
           0.0,
@@ -501,22 +464,6 @@
           0.0,
           0.0,
           0.0
-        ]
-      },
-      "text": {
-        "enabled": true,
-        "raycastTarget": false,
-        "value": "QUIT",
-        "fontFamily": "Segoe UI",
-        "fontSize": 34,
-        "bold": false,
-        "alignment": "left",
-        "verticalAlignment": "middle",
-        "color": [
-          0.04,
-          0.05,
-          0.07,
-          0.76
         ]
       }
     },
@@ -609,13 +556,14 @@
           0.0
         ],
         "pivot": [
-          0,
+          0.0,
           0.0
         ],
         "position": [
-          -606,
+          -606.0,
           58.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           540.0,
           289.0
@@ -677,6 +625,7 @@
           -80.0,
           42.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           300.0,
           160.0
@@ -707,10 +656,10 @@
       "id": 175,
       "image": {
         "color": [
-          0.025,
-          0.065,
-          0.11,
-          0.94
+          0.02500000037252903,
+          0.06499999761581421,
+          0.10999999940395355,
+          0.9399999976158142
         ],
         "enabled": true,
         "fillAmount": 1.0,
@@ -735,12 +684,13 @@
           0.0
         ],
         "position": [
-          64,
-          390
+          64.0,
+          390.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          410,
-          282
+          410.0,
+          282.0
         ]
       },
       "tag": "",
@@ -761,34 +711,6 @@
           0.0,
           0.0
         ]
-      }
-    },
-    {
-      "active": true,
-      "id": 640,
-      "image": {
-        "color": [1, 0.4, 0.17, 1],
-        "enabled": true,
-        "fillAmount": 1.0,
-        "fillOrigin": "left",
-        "preserveAspect": false,
-        "raycastTarget": false,
-        "texture": ""
-      },
-      "name": "Config Row Marker",
-      "parent": 184,
-      "rectTransform": {
-        "anchorMax": [0.0, 0.0],
-        "anchorMin": [0.0, 0.0],
-        "pivot": [0.0, 0.0],
-        "position": [78, 467],
-        "sizeDelta": [5, 29]
-      },
-      "tag": "",
-      "transform": {
-        "rotation": [0.0, 0.0, 0.0, 1.0],
-        "scale": [1.0, 1.0, 1.0],
-        "translation": [0.0, 0.0, 0.0]
       }
     },
     {
@@ -852,25 +774,25 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
-        "interactable": true,
         "initialSelection": true,
+        "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.65,
-          0.65,
-          0.65,
-          1
+          0.6499999761581421,
+          0.6499999761581421,
+          0.6499999761581421,
+          1.0
         ],
         "pressedColor": [
-          0.7,
-          0.7,
-          0.7,
-          1
+          0.699999988079071,
+          0.699999988079071,
+          0.699999988079071,
+          1.0
         ]
       },
       "id": 187,
@@ -893,6 +815,7 @@
           88.0,
           450.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           270.0,
           58.0
@@ -909,8 +832,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
-        "fontSize": 34,
+        "fontSize": 34.0,
         "raycastTarget": false,
         "value": "START",
         "verticalAlignment": "middle"
@@ -937,7 +861,7 @@
         "actions": [
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
             "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
@@ -988,7 +912,7 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
             "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
@@ -1005,7 +929,7 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
             "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
@@ -1034,24 +958,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.65,
-          0.65,
-          0.65,
-          1
+          0.6499999761581421,
+          0.6499999761581421,
+          0.6499999761581421,
+          1.0
         ],
         "pressedColor": [
-          0.7,
-          0.7,
-          0.7,
-          1
+          0.699999988079071,
+          0.699999988079071,
+          0.699999988079071,
+          1.0
         ]
       },
       "id": 188,
@@ -1074,6 +998,7 @@
           88.0,
           518.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           270.0,
           58.0
@@ -1090,8 +1015,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
-        "fontSize": 34,
+        "fontSize": 34.0,
         "raycastTarget": false,
         "value": "CONFIG",
         "verticalAlignment": "middle"
@@ -1198,24 +1124,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.65,
-          0.65,
-          0.65,
-          1
+          0.6499999761581421,
+          0.6499999761581421,
+          0.6499999761581421,
+          1.0
         ],
         "pressedColor": [
-          0.7,
-          0.7,
-          0.7,
-          1
+          0.699999988079071,
+          0.699999988079071,
+          0.699999988079071,
+          1.0
         ]
       },
       "id": 189,
@@ -1238,6 +1164,7 @@
           88.0,
           586.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           270.0,
           58.0
@@ -1254,8 +1181,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Segoe UI",
-        "fontSize": 34,
+        "fontSize": 34.0,
         "raycastTarget": false,
         "value": "QUIT",
         "verticalAlignment": "middle"
@@ -1387,12 +1315,13 @@
           0.0
         ],
         "position": [
-          90,
-          407
+          90.0,
+          407.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          340,
-          36
+          340.0,
+          36.0
         ]
       },
       "tag": "",
@@ -1400,14 +1329,15 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
+        "fontSize": 28.0,
         "raycastTarget": false,
         "value": "CONFIG / 設定",
         "verticalAlignment": "middle"
@@ -1450,12 +1380,13 @@
           0.0
         ],
         "position": [
-          95,
-          460
+          95.0,
+          460.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          160,
-          45
+          160.0,
+          45.0
         ]
       },
       "tag": "",
@@ -1463,79 +1394,17 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
+        "fontSize": 28.0,
         "raycastTarget": false,
         "value": "音量",
-        "verticalAlignment": "middle"
-      },
-      "transform": {
-        "rotation": [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "translation": [
-          0.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "active": true,
-      "id": 639,
-      "name": "Config Motion Caption",
-      "parent": 184,
-      "rectTransform": {
-        "anchorMax": [
-          0.0,
-          0.0
-        ],
-        "anchorMin": [
-          0.0,
-          0.0
-        ],
-        "pivot": [
-          0.0,
-          0.0
-        ],
-        "position": [
-          95,
-          517
-        ],
-        "sizeDelta": [
-          192,
-          45
-        ]
-      },
-      "tag": "",
-      "text": {
-        "alignment": "left",
-        "bold": false,
-        "color": [
-          1,
-          0.98,
-          0.94,
-          1
-        ],
-        "enabled": true,
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
-        "raycastTarget": false,
-        "value": "背景演出",
         "verticalAlignment": "middle"
       },
       "transform": {
@@ -1568,24 +1437,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.74,
-          0.85,
-          0.86,
-          1
+          0.7400000095367432,
+          0.8500000238418579,
+          0.8600000143051147,
+          1.0
         ],
         "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
         ]
       },
       "id": 192,
@@ -1605,12 +1474,13 @@
           0.0
         ],
         "position": [
-          300,
-          517
+          300.0,
+          517.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          105,
-          40
+          105.0,
+          40.0
         ]
       },
       "tag": "",
@@ -1618,14 +1488,15 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
+        "fontSize": 28.0,
         "raycastTarget": false,
         "value": "ON",
         "verticalAlignment": "middle"
@@ -1732,24 +1603,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.74,
-          0.85,
-          0.86,
-          1
+          0.7400000095367432,
+          0.8500000238418579,
+          0.8600000143051147,
+          1.0
         ],
         "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
         ]
       },
       "id": 193,
@@ -1769,12 +1640,13 @@
           0.0
         ],
         "position": [
-          300,
-          517
+          300.0,
+          517.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          105,
-          40
+          105.0,
+          40.0
         ]
       },
       "tag": "",
@@ -1782,14 +1654,15 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
+        "fontSize": 28.0,
         "raycastTarget": false,
         "value": "OFF",
         "verticalAlignment": "middle"
@@ -1896,24 +1769,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.74,
-          0.85,
-          0.86,
-          1
+          0.7400000095367432,
+          0.8500000238418579,
+          0.8600000143051147,
+          1.0
         ],
         "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
         ]
       },
       "id": 194,
@@ -1933,12 +1806,13 @@
           0.0
         ],
         "position": [
-          95,
-          633
+          95.0,
+          633.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          335,
-          27
+          335.0,
+          27.0
         ]
       },
       "tag": "",
@@ -1946,14 +1820,15 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 20,
+        "fontSize": 20.0,
         "raycastTarget": false,
         "value": "戻る",
         "verticalAlignment": "middle"
@@ -2102,77 +1977,49 @@
     },
     {
       "active": true,
-      "button": {
-        "disabledColor": [
-          0.4699999988079071,
-          0.49000000953674316,
-          0.5,
-          0.800000011920929
+      "animationPlayer": {
+        "asset": "@project/assets/title/animations/TitleReturn.clip.json",
+        "bindings": [
+          {
+            "slot": 1,
+            "target": 173
+          },
+          {
+            "slot": 2,
+            "target": 187
+          },
+          {
+            "slot": 3,
+            "target": 165
+          },
+          {
+            "slot": 4,
+            "target": 188
+          },
+          {
+            "slot": 5,
+            "target": 166
+          },
+          {
+            "slot": 6,
+            "target": 189
+          },
+          {
+            "slot": 7,
+            "target": 167
+          },
+          {
+            "slot": 8,
+            "target": 642
+          }
         ],
-        "enabled": true,
-        "highlightedColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          0.74,
-          0.85,
-          0.86,
-          1
-        ],
-        "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
-        ]
+        "loop": false,
+        "playOnStart": true
       },
-      "id": 637,
-      "name": "Save and Return from Config",
-      "parent": 184,
-      "rectTransform": {
-        "anchorMax": [
-          0.0,
-          0.0
-        ],
-        "anchorMin": [
-          0.0,
-          0.0
-        ],
-        "pivot": [
-          0.0,
-          0.0
-        ],
-        "position": [
-          95,
-          574
-        ],
-        "sizeDelta": [
-          335,
-          45
-        ]
-      },
+      "id": 199,
+      "name": "Title Return Timeline",
+      "parent": 0,
       "tag": "",
-      "text": {
-        "alignment": "left",
-        "bold": false,
-        "color": [
-          1,
-          0.98,
-          0.94,
-          1
-        ],
-        "enabled": true,
-        "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
-        "raycastTarget": false,
-        "value": "保存して戻る",
-        "verticalAlignment": "middle"
-      },
       "transform": {
         "rotation": [
           0.0,
@@ -2201,14 +2048,14 @@
             "contactTag": "",
             "delaySeconds": 0.0,
             "destination": 0,
-            "event": "buttonClick",
+            "event": "animationClipFinished",
             "inputAction": "",
             "launchSpeed": 12.0,
             "messageName": "",
             "once": false,
-            "operation": "playAudio",
+            "operation": "disable",
             "scene": "",
-            "target": 634
+            "target": 642
           },
           {
             "arrivalTag": "",
@@ -2218,61 +2065,10 @@
             "contactTag": "",
             "delaySeconds": 0.0,
             "destination": 0,
-            "event": "buttonClick",
+            "event": "animationClipFinished",
             "inputAction": "",
             "launchSpeed": 12.0,
-            "messageName": "save_config",
-            "once": false,
-            "operation": "sendScriptMessage",
-            "scene": "",
-            "target": 630
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0.0,
-            "clipTime": 0.0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0.0,
-            "destination": 0,
-            "event": "buttonClick",
-            "inputAction": "",
-            "launchSpeed": 12.0,
-            "messageName": "",
-            "once": false,
-            "operation": "playAnimationClip",
-            "scene": "",
-            "target": 209
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0.0,
-            "clipTime": 0.0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0.0,
-            "destination": 0,
-            "event": "buttonFocus",
-            "inputAction": "",
-            "launchSpeed": 12.0,
-            "messageName": "",
-            "once": false,
-            "operation": "playAudio",
-            "scene": "",
-            "target": 638
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0.0,
-            "clipTime": 0.0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0.0,
-            "destination": 0,
-            "event": "buttonFocus",
-            "inputAction": "",
-            "launchSpeed": 12.0,
-            "messageName": "config_focus_save",
+            "messageName": "title_return_complete",
             "once": false,
             "operation": "sendScriptMessage",
             "scene": "",
@@ -2352,67 +2148,7 @@
           0.0,
           0.0
         ],
-        "sizeDelta": [
-          0.0,
-          0.0
-        ]
-      },
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "translation": [
-          0.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "active": true,
-      "id": 642,
-      "image": {
-        "color": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "enabled": true,
-        "fillAmount": 1.0,
-        "fillOrigin": "left",
-        "preserveAspect": false,
-        "raycastTarget": true,
-        "texture": ""
-      },
-      "name": "Title Return Cover",
-      "parent": 201,
-      "rectTransform": {
-        "anchorMax": [
-          1.0,
-          1.0
-        ],
-        "anchorMin": [
-          0.0,
-          0.0
-        ],
-        "pivot": [
-          0.0,
-          0.0
-        ],
-        "position": [
-          0.0,
-          0.0
-        ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
           0.0,
           0.0
@@ -2477,142 +2213,6 @@
       },
       "id": 203,
       "name": "Title Intro Timeline",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "translation": [
-          0.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "active": true,
-      "animationPlayer": {
-        "asset": "@project/assets/title/animations/TitleReturn.clip.json",
-        "bindings": [
-          {
-            "slot": 1,
-            "target": 173
-          },
-          {
-            "slot": 2,
-            "target": 187
-          },
-          {
-            "slot": 3,
-            "target": 165
-          },
-          {
-            "slot": 4,
-            "target": 188
-          },
-          {
-            "slot": 5,
-            "target": 166
-          },
-          {
-            "slot": 6,
-            "target": 189
-          },
-          {
-            "slot": 7,
-            "target": 167
-          },
-          {
-            "slot": 8,
-            "target": 642
-          }
-        ],
-        "loop": false,
-        "playOnStart": true
-      },
-      "id": 199,
-      "name": "Title Return Timeline",
-      "parent": 0,
-      "tag": "",
-      "transform": {
-        "rotation": [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ],
-        "translation": [
-          0.0,
-          0.0,
-          0.0
-        ]
-      },
-      "triggerActions": {
-        "actions": [
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0.0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0.0,
-            "destination": 0,
-            "event": "animationClipFinished",
-            "inputAction": "",
-            "launchSpeed": 12.0,
-            "messageName": "",
-            "once": false,
-            "operation": "disable",
-            "scene": "",
-            "target": 642
-          },
-          {
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0.0,
-            "contact": "any",
-            "contactTag": "",
-            "delaySeconds": 0.0,
-            "destination": 0,
-            "event": "animationClipFinished",
-            "inputAction": "",
-            "launchSpeed": 12.0,
-            "messageName": "title_return_complete",
-            "once": false,
-            "operation": "sendScriptMessage",
-            "scene": "",
-            "target": 630
-          }
-        ]
-      }
-    },
-    {
-      "active": true,
-      "animationPlayer": {
-        "asset": "@project/assets/title/animations/TitleLogoIdle.clip.json",
-        "bindings": [
-          {
-            "slot": 1,
-            "target": 173
-          }
-        ],
-        "loop": true,
-        "playOnStart": false
-      },
-      "id": 641,
-      "name": "Title Logo Idle",
       "parent": 0,
       "tag": "",
       "transform": {
@@ -2702,7 +2302,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2718,8 +2318,8 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 3.2,
-            "clipTime": 0,
+            "cameraBlendSeconds": 3.200000047683716,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2838,7 +2438,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0.8,
+            "clipTime": 0.800000011920929,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2912,7 +2512,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2928,8 +2528,8 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0.58,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.5799999833106995,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2945,8 +2545,8 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0.6,
-            "clipTime": 1.9,
+            "cameraBlendSeconds": 0.6000000238418579,
+            "clipTime": 1.899999976158142,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2963,7 +2563,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0.42,
+            "clipTime": 0.41999998688697815,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2980,7 +2580,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0.42,
+            "clipTime": 0.41999998688697815,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -2997,7 +2597,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0.42,
+            "clipTime": 0.41999998688697815,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3014,7 +2614,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0.42,
+            "clipTime": 0.41999998688697815,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3031,7 +2631,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
-            "clipTime": 0.42,
+            "clipTime": 0.41999998688697815,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3121,8 +2721,8 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 1.55,
-            "clipTime": 0.45,
+            "cameraBlendSeconds": 1.5499999523162842,
+            "clipTime": 0.44999998807907104,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3139,6 +2739,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3211,8 +2812,8 @@
           },
           {
             "arrivalTag": "",
-            "cameraBlendSeconds": 0.55,
-            "clipTime": 0,
+            "cameraBlendSeconds": 0.550000011920929,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3229,6 +2830,7 @@
           {
             "arrivalTag": "",
             "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
             "delaySeconds": 0.0,
@@ -3655,6 +3257,7 @@
         "model": "@project/assets/title/models/SilhouetteBackdrop.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -3664,7 +3267,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "Inward Black Backdrop",
@@ -6638,12 +6240,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           6.0
         ]
@@ -6678,12 +6280,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           10.0
         ]
@@ -6718,12 +6320,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           14.0
         ]
@@ -6758,12 +6360,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           18.0
         ]
@@ -8796,6 +8398,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -8818,7 +8421,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-00 / silhouette",
@@ -8850,6 +8452,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -8868,7 +8471,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-00-left / silhouette",
@@ -8900,6 +8502,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -8918,7 +8521,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-00-right / silhouette",
@@ -8950,6 +8552,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -8972,7 +8575,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-01 / silhouette",
@@ -9004,6 +8606,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9022,7 +8625,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-01-left / silhouette",
@@ -9054,6 +8656,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9072,7 +8675,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-01-right / silhouette",
@@ -9104,6 +8706,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9126,7 +8729,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-02 / silhouette",
@@ -9158,6 +8760,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9176,7 +8779,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-02-left / silhouette",
@@ -9208,6 +8810,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9226,7 +8829,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-02-right / silhouette",
@@ -9258,6 +8860,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9280,7 +8883,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-03 / silhouette",
@@ -9312,6 +8914,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9330,7 +8933,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-03-left / silhouette",
@@ -9362,6 +8964,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9380,7 +8983,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-03-right / silhouette",
@@ -9412,6 +9014,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9434,7 +9037,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-04 / silhouette",
@@ -9466,6 +9068,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9484,7 +9087,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-04-left / silhouette",
@@ -9516,6 +9118,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9534,7 +9137,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-04-right / silhouette",
@@ -9566,6 +9168,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9588,7 +9191,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-05 / silhouette",
@@ -9620,6 +9222,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9638,7 +9241,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-05-left / silhouette",
@@ -9670,6 +9272,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9688,7 +9291,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-05-right / silhouette",
@@ -9720,6 +9322,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9742,7 +9345,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-06 / silhouette",
@@ -9774,6 +9376,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9792,7 +9395,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-06-left / silhouette",
@@ -9824,6 +9426,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9842,7 +9445,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-06-right / silhouette",
@@ -9874,6 +9476,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9896,7 +9499,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-07 / silhouette",
@@ -9928,6 +9530,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9946,7 +9549,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-07-left / silhouette",
@@ -9978,6 +9580,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -9996,7 +9599,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-07-right / silhouette",
@@ -10028,6 +9630,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10050,7 +9653,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-08 / silhouette",
@@ -10082,6 +9684,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10100,7 +9703,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-08-left / silhouette",
@@ -10132,6 +9734,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10150,7 +9753,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-08-right / silhouette",
@@ -10182,6 +9784,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10204,7 +9807,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-09 / silhouette",
@@ -10236,6 +9838,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10254,7 +9857,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-09-left / silhouette",
@@ -10286,6 +9888,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10304,7 +9907,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-09-right / silhouette",
@@ -10336,6 +9938,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10358,7 +9961,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-10 / silhouette",
@@ -10390,6 +9992,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10408,7 +10011,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-10-left / silhouette",
@@ -10440,6 +10042,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10458,7 +10061,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-10-right / silhouette",
@@ -10490,6 +10092,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10512,7 +10115,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-11 / silhouette",
@@ -10544,6 +10146,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10562,7 +10165,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-11-left / silhouette",
@@ -10594,6 +10196,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10612,7 +10215,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-11-right / silhouette",
@@ -10644,6 +10246,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10666,7 +10269,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-12 / silhouette",
@@ -10698,6 +10300,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10716,7 +10319,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-12-left / silhouette",
@@ -10748,6 +10350,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10766,7 +10369,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-12-right / silhouette",
@@ -10798,6 +10400,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10820,7 +10423,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-13 / silhouette",
@@ -10852,6 +10454,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10870,7 +10473,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-13-left / silhouette",
@@ -10902,6 +10504,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10920,7 +10523,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-13-right / silhouette",
@@ -10952,6 +10554,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -10974,7 +10577,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-14 / silhouette",
@@ -11006,6 +10608,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11024,7 +10627,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-14-left / silhouette",
@@ -11056,6 +10658,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11074,7 +10677,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-14-right / silhouette",
@@ -11106,6 +10708,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11128,7 +10731,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-15 / silhouette",
@@ -11160,6 +10762,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11178,7 +10781,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-15-left / silhouette",
@@ -11210,6 +10812,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11228,7 +10831,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-15-right / silhouette",
@@ -11260,6 +10862,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11282,7 +10885,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-16 / silhouette",
@@ -11314,6 +10916,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11332,7 +10935,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-16-left / silhouette",
@@ -11364,6 +10966,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11382,7 +10985,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-16-right / silhouette",
@@ -11414,6 +11016,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11436,7 +11039,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-17 / silhouette",
@@ -11468,6 +11070,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11486,7 +11089,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-17-left / silhouette",
@@ -11518,6 +11120,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11536,7 +11139,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-17-right / silhouette",
@@ -11568,6 +11170,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11590,7 +11193,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-18 / silhouette",
@@ -11622,6 +11224,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11640,7 +11243,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-18-left / silhouette",
@@ -11672,6 +11274,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11690,7 +11293,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-18-right / silhouette",
@@ -11722,6 +11324,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11744,7 +11347,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-19 / silhouette",
@@ -11776,6 +11378,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11794,7 +11397,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-19-left / silhouette",
@@ -11826,6 +11428,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11844,7 +11447,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-19-right / silhouette",
@@ -11876,6 +11478,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11898,7 +11501,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-20 / silhouette",
@@ -11930,6 +11532,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11948,7 +11551,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-20-left / silhouette",
@@ -11980,6 +11582,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -11998,7 +11601,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-20-right / silhouette",
@@ -12030,6 +11632,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12052,7 +11655,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-21 / silhouette",
@@ -12084,6 +11686,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12102,7 +11705,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-21-left / silhouette",
@@ -12134,6 +11736,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12152,7 +11755,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-21-right / silhouette",
@@ -12184,6 +11786,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12206,7 +11809,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-22 / silhouette",
@@ -12238,6 +11840,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12256,7 +11859,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-22-left / silhouette",
@@ -12288,6 +11890,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12306,7 +11909,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-22-right / silhouette",
@@ -12338,6 +11940,7 @@
         "model": "@project/assets/title/models/Road.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12360,7 +11963,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "road-23 / silhouette",
@@ -12392,6 +11994,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12410,7 +12013,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-23-left / silhouette",
@@ -12442,6 +12044,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12460,7 +12063,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "sidewalk-23-right / silhouette",
@@ -12492,6 +12094,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12510,7 +12113,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-0-0 / silhouette",
@@ -12524,12 +12126,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           6.0
         ]
@@ -12542,6 +12144,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12560,7 +12163,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-0-1 / silhouette",
@@ -12574,12 +12176,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           10.0
         ]
@@ -12592,6 +12194,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12610,7 +12213,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-0-2 / silhouette",
@@ -12624,12 +12226,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           14.0
         ]
@@ -12642,6 +12244,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12660,7 +12263,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-0-3 / silhouette",
@@ -12674,12 +12276,12 @@
           1.0
         ],
         "scale": [
-          3.2,
+          3.200000047683716,
           4.0,
           4.0
         ],
         "translation": [
-          5.2,
+          5.199999809265137,
           0.07999999821186066,
           18.0
         ]
@@ -12692,6 +12294,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12710,7 +12313,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-1-0 / silhouette",
@@ -12742,6 +12344,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12760,7 +12363,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-1-1 / silhouette",
@@ -12792,6 +12394,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12810,7 +12413,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-1-2 / silhouette",
@@ -12842,6 +12444,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12860,7 +12463,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-1-3 / silhouette",
@@ -12892,6 +12494,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12910,7 +12513,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-2-0 / silhouette",
@@ -12942,6 +12544,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -12960,7 +12563,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-2-1 / silhouette",
@@ -12992,6 +12594,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13010,7 +12613,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-2-2 / silhouette",
@@ -13042,6 +12644,7 @@
         "model": "@project/assets/title/models/Sidewalk.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13060,7 +12663,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-paving-2-3 / silhouette",
@@ -13092,6 +12694,7 @@
         "model": "@project/assets/title/models/Workshop.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13138,7 +12741,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-1 / silhouette",
@@ -13170,6 +12772,7 @@
         "model": "@project/assets/title/models/NarrowTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13216,7 +12819,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-cafe / silhouette",
@@ -13248,6 +12850,7 @@
         "model": "@project/assets/title/models/TowerShort.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13290,7 +12893,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-0 / silhouette",
@@ -13322,6 +12924,7 @@
         "model": "@project/assets/title/models/TowerTall.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13364,7 +12967,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-2 / silhouette",
@@ -13396,6 +12998,7 @@
         "model": "@project/assets/title/models/TowerShort.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13438,7 +13041,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-4 / silhouette",
@@ -13470,6 +13072,7 @@
         "model": "@project/assets/title/models/TowerWide.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13512,7 +13115,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-7 / silhouette",
@@ -13544,6 +13146,7 @@
         "model": "@project/assets/title/models/TowerMedium.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13586,7 +13189,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-9 / silhouette",
@@ -13618,6 +13220,7 @@
         "model": "@project/assets/title/models/RoadBridge.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13636,7 +13239,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "bridge-0 / silhouette",
@@ -13668,6 +13270,7 @@
         "model": "@project/assets/title/models/RoadBridge.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13686,7 +13289,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "bridge-1 / silhouette",
@@ -13718,6 +13320,7 @@
         "model": "@project/assets/title/models/RoadBridge.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13736,7 +13339,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "bridge-2 / silhouette",
@@ -13768,6 +13370,7 @@
         "model": "@project/assets/title/models/Workshop.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [
           {
             "path": "@project/assets/textures/PrototypeWhite.png",
@@ -13814,7 +13417,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "CONFIG / 歯車工房 / silhouette",
@@ -13906,6 +13508,7 @@
         "model": "@project/assets/title/models/Ground.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -13915,7 +13518,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "ground / black silhouette",
@@ -13979,6 +13581,7 @@
         "model": "@project/assets/title/models/LongTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -13988,7 +13591,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-0 / black silhouette",
@@ -14027,6 +13629,7 @@
         "model": "@project/assets/title/models/TallTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14036,7 +13639,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-2 / black silhouette",
@@ -14075,6 +13677,7 @@
         "model": "@project/assets/title/models/NarrowTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14084,7 +13687,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-3 / black silhouette",
@@ -14123,6 +13725,7 @@
         "model": "@project/assets/title/models/LongTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14132,7 +13735,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-4 / black silhouette",
@@ -14171,6 +13773,7 @@
         "model": "@project/assets/title/models/Workshop.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14180,7 +13783,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-5 / black silhouette",
@@ -14219,6 +13821,7 @@
         "model": "@project/assets/title/models/NarrowTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14228,7 +13831,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-6 / black silhouette",
@@ -14267,6 +13869,7 @@
         "model": "@project/assets/title/models/TallTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14276,7 +13879,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-building-7 / black silhouette",
@@ -14340,6 +13942,7 @@
         "model": "@project/assets/title/models/PlazaStep.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14349,7 +13952,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-step-1 / black silhouette",
@@ -14388,6 +13990,7 @@
         "model": "@project/assets/title/models/PlazaStep.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14397,7 +14000,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-step-2 / black silhouette",
@@ -14436,6 +14038,7 @@
         "model": "@project/assets/title/models/PlazaStep.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14445,7 +14048,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-step-3 / black silhouette",
@@ -14484,6 +14086,7 @@
         "model": "@project/assets/title/models/PlazaStep.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14493,7 +14096,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-plinth / black silhouette",
@@ -14532,6 +14134,7 @@
         "model": "@project/assets/title/models/TallTownhouse.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14541,7 +14144,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "plaza-landmark / black silhouette",
@@ -14580,6 +14182,7 @@
         "model": "@project/assets/title/models/CafeAwning.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14589,7 +14192,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "landmark-awning / black silhouette",
@@ -14628,6 +14230,7 @@
         "model": "@project/assets/title/models/CafeParasol.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14637,7 +14240,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "cafe-table-0 / black silhouette",
@@ -14676,6 +14278,7 @@
         "model": "@project/assets/title/models/CafeParasol.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14685,7 +14288,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "cafe-table-1 / black silhouette",
@@ -14724,6 +14326,7 @@
         "model": "@project/assets/title/models/StreetLamp.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14733,7 +14336,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-light-0 / black silhouette",
@@ -14772,6 +14374,7 @@
         "model": "@project/assets/title/models/StreetLamp.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14781,7 +14384,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-light-1 / black silhouette",
@@ -14820,6 +14422,7 @@
         "model": "@project/assets/title/models/StreetLamp.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14829,7 +14432,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-light-2 / black silhouette",
@@ -14868,6 +14470,7 @@
         "model": "@project/assets/title/models/StreetLamp.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14877,7 +14480,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-light-3 / black silhouette",
@@ -14916,6 +14518,7 @@
         "model": "@project/assets/title/models/StreetLamp.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14925,7 +14528,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "street-light-4 / black silhouette",
@@ -14989,6 +14591,7 @@
         "model": "@project/assets/title/models/TowerMedium.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -14998,7 +14601,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-1 / black silhouette",
@@ -15037,6 +14639,7 @@
         "model": "@project/assets/title/models/TowerWide.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15046,7 +14649,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-3 / black silhouette",
@@ -15085,6 +14687,7 @@
         "model": "@project/assets/title/models/TowerMedium.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15094,7 +14697,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-5 / black silhouette",
@@ -15133,6 +14735,7 @@
         "model": "@project/assets/title/models/TowerTall.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15142,7 +14745,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-6 / black silhouette",
@@ -15181,6 +14783,7 @@
         "model": "@project/assets/title/models/TowerShort.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15190,7 +14793,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-8 / black silhouette",
@@ -15229,6 +14831,7 @@
         "model": "@project/assets/title/models/TowerTall.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15238,7 +14841,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-10 / black silhouette",
@@ -15277,6 +14879,7 @@
         "model": "@project/assets/title/models/TowerWide.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15286,7 +14889,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "skyline-11 / black silhouette",
@@ -15350,6 +14952,7 @@
         "model": "@project/assets/title/models/WorkshopGear.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15359,7 +14962,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "CONFIG / 歯車看板 / black silhouette",
@@ -15398,6 +15000,7 @@
         "model": "@project/assets/title/models/ExitSign.obj"
       },
       "meshRenderer": {
+        "receiveFog": false,
         "textures": [],
         "uvOffset": [
           0.0,
@@ -15407,7 +15010,6 @@
           1.0,
           1.0
         ],
-        "receiveFog": false,
         "visible": true
       },
       "name": "QUIT / 左のビル上部の避難口看板 / black silhouette",
@@ -15437,11 +15039,11 @@
       "audioSource": {
         "clip": "@project/assets/street/audio/StreetMusic.wav",
         "loop": true,
-        "maxDistance": 100,
-        "minDistance": 1,
+        "maxDistance": 100.0,
+        "minDistance": 1.0,
         "playOnStart": true,
         "spatial": false,
-        "volume": 0.3
+        "volume": 0.30000001192092896
       },
       "id": 630,
       "name": "Title Music",
@@ -15451,7 +15053,10 @@
         "enabled": true,
         "prefabs": [],
         "references": [
-          {"name": "ringButton", "target": 648},
+          {
+            "name": "ringButton",
+            "target": 648
+          },
           {
             "name": "homeMarker",
             "target": 643
@@ -15523,36 +15128,59 @@
         ],
         "scenes": [],
         "state": {
-          "departing": false,
-          "duration": 0.4,
-          "elapsed": 0,
-          "quitFade": 3.2,
-          "startFade": 3.2,
-          "configMarkerX": 78,
+          "configFocus": {
+            "config_focus_motion": 2,
+            "config_focus_save": 3,
+            "config_focus_volume": 1
+          },
           "configMarkerRows": [
             467,
             524,
             581
-          ]
+          ],
+          "configMarkerX": 78,
+          "cueReferences": [
+            "confirmSound",
+            "backSound",
+            "adjustSound",
+            "selectSound"
+          ],
+          "defaultVolume": 10,
+          "departing": false,
+          "duration": 0.4,
+          "elapsed": 0,
+          "homeFocus": {
+            "title_focus_config": "configButton",
+            "title_focus_park": "parkButton",
+            "title_focus_quit": "quitButton",
+            "title_focus_ring": "ringButton",
+            "title_focus_start": "startButton",
+            "title_focus_sunrise": "sunriseButton"
+          },
+          "motionRow": 2,
+          "quitFade": 3.2,
+          "returnFocus": "startButton",
+          "startFade": 3.2,
+          "volumeRow": 1
         }
       },
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -15567,24 +15195,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.74,
-          0.85,
-          0.86,
-          1
+          0.7400000095367432,
+          0.8500000238418579,
+          0.8600000143051147,
+          1.0
         ],
         "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
         ]
       },
       "id": 631,
@@ -15604,12 +15232,13 @@
           0.0
         ],
         "position": [
-          258,
-          460
+          258.0,
+          460.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          35,
-          40
+          35.0,
+          40.0
         ]
       },
       "tag": "",
@@ -15617,14 +15246,15 @@
         "alignment": "center",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
+        "fontSize": 22.0,
         "raycastTarget": false,
         "value": "−",
         "verticalAlignment": "middle"
@@ -15722,6 +15352,35 @@
     },
     {
       "active": true,
+      "button": {
+        "disabledColor": [
+          0.4699999988079071,
+          0.49000000953674316,
+          0.5,
+          0.800000011920929
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pressedColor": [
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
+        ]
+      },
       "id": 632,
       "name": "Title Volume Value",
       "parent": 184,
@@ -15739,12 +15398,13 @@
           0.0
         ],
         "position": [
-          300,
-          460
+          300.0,
+          460.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          105,
-          40
+          105.0,
+          40.0
         ]
       },
       "tag": "",
@@ -15752,14 +15412,15 @@
         "alignment": "left",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 28,
+        "fontSize": 28.0,
         "raycastTarget": false,
         "value": "100%",
         "verticalAlignment": "middle"
@@ -15780,35 +15441,6 @@
           0.0,
           0.0,
           0.0
-        ]
-      },
-      "button": {
-        "disabledColor": [
-          0.4699999988079071,
-          0.49000000953674316,
-          0.5,
-          0.800000011920929
-        ],
-        "enabled": true,
-        "highlightedColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "interactable": true,
-        "navigation": true,
-        "normalColor": [
-          1,
-          1,
-          1,
-          1
-        ],
-        "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
         ]
       },
       "triggerActions": {
@@ -15895,24 +15527,24 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          0.74,
-          0.85,
-          0.86,
-          1
+          0.7400000095367432,
+          0.8500000238418579,
+          0.8600000143051147,
+          1.0
         ],
         "pressedColor": [
-          0.61,
-          0.7,
-          0.73,
-          1
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
         ]
       },
       "id": 633,
@@ -15932,12 +15564,13 @@
           0.0
         ],
         "position": [
-          408,
-          460
+          408.0,
+          460.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          35,
-          40
+          35.0,
+          40.0
         ]
       },
       "tag": "",
@@ -15945,14 +15578,15 @@
         "alignment": "center",
         "bold": false,
         "color": [
-          1,
-          0.98,
-          0.94,
-          1
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 22,
+        "fontSize": 22.0,
         "raycastTarget": false,
         "value": "+",
         "verticalAlignment": "middle"
@@ -16053,11 +15687,11 @@
       "audioSource": {
         "clip": "@project/assets/title/audio/MenuConfirm.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.35
+        "volume": 0.3499999940395355
       },
       "id": 634,
       "name": "MenuConfirm",
@@ -16065,20 +15699,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -16087,11 +15721,11 @@
       "audioSource": {
         "clip": "@project/assets/title/audio/MenuBack.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.3
+        "volume": 0.30000001192092896
       },
       "id": 635,
       "name": "MenuBack",
@@ -16099,20 +15733,20 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
         ]
       }
     },
@@ -16121,11 +15755,11 @@
       "audioSource": {
         "clip": "@project/assets/title/audio/MenuAdjust.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.3
+        "volume": 0.30000001192092896
       },
       "id": 636,
       "name": "MenuAdjust",
@@ -16133,20 +15767,203 @@
       "tag": "",
       "transform": {
         "rotation": [
-          0,
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          0.0,
+          1.0
         ],
         "scale": [
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0
         ],
         "translation": [
-          0,
-          0,
-          0
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "button": {
+        "disabledColor": [
+          0.4699999988079071,
+          0.49000000953674316,
+          0.5,
+          0.800000011920929
+        ],
+        "enabled": true,
+        "highlightedColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "interactable": true,
+        "navigation": true,
+        "normalColor": [
+          0.7400000095367432,
+          0.8500000238418579,
+          0.8600000143051147,
+          1.0
+        ],
+        "pressedColor": [
+          0.6100000143051147,
+          0.699999988079071,
+          0.7300000190734863,
+          1.0
+        ]
+      },
+      "id": 637,
+      "name": "Save and Return from Config",
+      "parent": 184,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          95.0,
+          574.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          335.0,
+          45.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 28.0,
+        "raycastTarget": false,
+        "value": "保存して戻る",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "triggerActions": {
+        "actions": [
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 634
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "save_config",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 630
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonClick",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "playAnimationClip",
+            "scene": "",
+            "target": 209
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonFocus",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 638
+          },
+          {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
+            "event": "buttonFocus",
+            "inputAction": "",
+            "launchSpeed": 12.0,
+            "messageName": "config_focus_save",
+            "once": false,
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 630
+          }
         ]
       }
     },
@@ -16155,20 +15972,258 @@
       "audioSource": {
         "clip": "@project/assets/title/audio/MenuSelect.wav",
         "loop": false,
-        "maxDistance": 20,
-        "minDistance": 1,
+        "maxDistance": 20.0,
+        "minDistance": 1.0,
         "playOnStart": false,
         "spatial": false,
-        "volume": 0.24
+        "volume": 0.23999999463558197
       },
       "id": 638,
       "name": "MenuSelect",
       "parent": 0,
       "tag": "",
       "transform": {
-        "rotation": [0, 0, 0, 1],
-        "scale": [1, 1, 1],
-        "translation": [0, 0, 0]
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 639,
+      "name": "Config Motion Caption",
+      "parent": 184,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          95.0,
+          517.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          192.0,
+          45.0
+        ]
+      },
+      "tag": "",
+      "text": {
+        "alignment": "left",
+        "bold": false,
+        "color": [
+          1.0,
+          0.9800000190734863,
+          0.9399999976158142,
+          1.0
+        ],
+        "enabled": true,
+        "fontAsset": "",
+        "fontFamily": "Yu Gothic UI",
+        "fontSize": 28.0,
+        "raycastTarget": false,
+        "value": "背景演出",
+        "verticalAlignment": "middle"
+      },
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 640,
+      "image": {
+        "color": [
+          1.0,
+          0.4000000059604645,
+          0.17000000178813934,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": ""
+      },
+      "name": "Config Row Marker",
+      "parent": 184,
+      "rectTransform": {
+        "anchorMax": [
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          78.0,
+          467.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          5.0,
+          29.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "animationPlayer": {
+        "asset": "@project/assets/title/animations/TitleLogoIdle.clip.json",
+        "bindings": [
+          {
+            "slot": 1,
+            "target": 173
+          }
+        ],
+        "loop": true,
+        "playOnStart": false
+      },
+      "id": 641,
+      "name": "Title Logo Idle",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "active": true,
+      "id": 642,
+      "image": {
+        "color": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": true,
+        "texture": ""
+      },
+      "name": "Title Return Cover",
+      "parent": 201,
+      "rectTransform": {
+        "anchorMax": [
+          1.0,
+          1.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
+        ],
+        "pivot": [
+          0.0,
+          0.0
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "rotationDegrees": 0.0,
+        "sizeDelta": [
+          0.0,
+          0.0
+        ]
+      },
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     },
     {
@@ -16176,10 +16231,10 @@
       "id": 643,
       "image": {
         "color": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "enabled": true,
         "fillAmount": 1.0,
@@ -16204,12 +16259,13 @@
           0.0
         ],
         "position": [
-          -18,
-          26
+          -18.0,
+          26.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          5,
-          5
+          5.0,
+          5.0
         ]
       },
       "tag": "",
@@ -16233,6 +16289,84 @@
       }
     },
     {
+      "active": true,
+      "camera": {
+        "farClip": 220.0,
+        "nearClip": 0.10000000149011612,
+        "primary": false,
+        "verticalFovDegrees": 45.0
+      },
+      "id": 644,
+      "name": "Exit Sign Focus Camera",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          -0.10471169650554657,
+          -0.29847824573516846,
+          -0.03296567499637604,
+          0.9480819702148438
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -1.5,
+          5.199999809265137,
+          -11.0
+        ]
+      }
+    },
+    {
+      "active": false,
+      "colorTint": {
+        "color": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": 645,
+      "mesh": {
+        "model": "@project/assets/title/models/SilhouetteBackdrop.obj"
+      },
+      "meshRenderer": {
+        "textures": [],
+        "uvOffset": [
+          0.0,
+          0.0
+        ],
+        "uvScale": [
+          1.0,
+          1.0
+        ],
+        "visible": true
+      },
+      "name": "QUIT Black Backdrop",
+      "parent": 0,
+      "tag": "",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.1550000011920929,
+          0.1550000011920929,
+          0.1550000011920929
+        ],
+        "translation": [
+          -6.0,
+          6.0,
+          -6.0
+        ]
+      }
+    },
+    {
       "active": false,
       "button": {
         "disabledColor": [
@@ -16243,49 +16377,64 @@
         ],
         "enabled": true,
         "highlightedColor": [
-          1,
-          1,
-          1,
-          1
+          1.0,
+          1.0,
+          1.0,
+          1.0
         ],
         "interactable": true,
         "navigation": true,
         "normalColor": [
-          1,
-          0.85,
-          0.53,
-          1
+          1.0,
+          0.8500000238418579,
+          0.5299999713897705,
+          1.0
         ],
         "pressedColor": [
-          0.7,
-          0.7,
-          0.7,
-          1
+          0.699999988079071,
+          0.699999988079071,
+          0.699999988079071,
+          1.0
         ]
       },
       "id": 648,
+      "image": {
+        "color": [
+          0.03500000014901161,
+          0.12999999523162842,
+          0.18000000715255737,
+          0.9399999976158142
+        ],
+        "enabled": true,
+        "fillAmount": 1.0,
+        "fillOrigin": "left",
+        "preserveAspect": false,
+        "raycastTarget": false,
+        "texture": "@project/assets/textures/PrototypeWhite.png"
+      },
       "name": "Push Ring Minigame",
       "parent": 183,
       "rectTransform": {
-        "anchorMin": [
-          0,
-          0
-        ],
         "anchorMax": [
-          0,
-          0
+          0.0,
+          0.0
+        ],
+        "anchorMin": [
+          0.0,
+          0.0
         ],
         "pivot": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "position": [
-          800,
-          598
+          800.0,
+          598.0
         ],
+        "rotationDegrees": 0.0,
         "sizeDelta": [
-          390,
-          66
+          390.0,
+          66.0
         ]
       },
       "tag": "",
@@ -16299,8 +16448,9 @@
           1.0
         ],
         "enabled": true,
+        "fontAsset": "",
         "fontFamily": "Yu Gothic UI",
-        "fontSize": 32,
+        "fontSize": 32.0,
         "raycastTarget": false,
         "value": "おしだせリング",
         "verticalAlignment": "middle"
@@ -16326,91 +16476,77 @@
       "triggerActions": {
         "actions": [
           {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
             "event": "buttonClick",
-            "operation": "playAudio",
-            "target": 634,
-            "messageName": "",
-            "scene": "",
-            "once": false,
-            "delaySeconds": 0,
-            "clipTime": 0,
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "contact": "any",
-            "contactTag": "",
-            "destination": 0,
             "inputAction": "",
-            "launchSpeed": 12
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 634
           },
           {
-            "event": "buttonFocus",
-            "operation": "playAudio",
-            "target": 638,
-            "messageName": "",
-            "scene": "",
-            "once": false,
-            "delaySeconds": 0,
-            "clipTime": 0,
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
+            "delaySeconds": 0.0,
             "destination": 0,
+            "event": "buttonFocus",
             "inputAction": "",
-            "launchSpeed": 12
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "playAudio",
+            "scene": "",
+            "target": 638
           },
           {
+            "arrivalTag": "",
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
+            "contact": "any",
+            "contactTag": "",
+            "delaySeconds": 0.0,
+            "destination": 0,
             "event": "buttonFocus",
-            "operation": "sendScriptMessage",
-            "target": 630,
+            "inputAction": "",
+            "launchSpeed": 12.0,
             "messageName": "title_focus_ring",
-            "scene": "",
             "once": false,
-            "delaySeconds": 0,
-            "clipTime": 0,
-            "arrivalTag": "",
-            "cameraBlendSeconds": 0,
-            "contact": "any",
-            "contactTag": "",
-            "destination": 0,
-            "inputAction": "",
-            "launchSpeed": 12
+            "operation": "sendScriptMessage",
+            "scene": "",
+            "target": 630
           },
           {
-            "event": "buttonClick",
-            "operation": "loadScene",
-            "target": 0,
-            "messageName": "",
-            "scene": "@project/scenes/PushRing.scene.json",
-            "once": false,
-            "delaySeconds": 0,
-            "clipTime": 0,
             "arrivalTag": "",
-            "cameraBlendSeconds": 0,
+            "cameraBlendSeconds": 0.0,
+            "clipTime": 0.0,
             "contact": "any",
             "contactTag": "",
+            "delaySeconds": 0.0,
             "destination": 0,
+            "event": "buttonClick",
             "inputAction": "",
-            "launchSpeed": 12
+            "launchSpeed": 12.0,
+            "messageName": "",
+            "once": false,
+            "operation": "loadScene",
+            "scene": "@project/scenes/PushRing.scene.json",
+            "target": 0
           }
         ]
-      },
-      "image": {
-        "enabled": true,
-        "texture": "@project/assets/textures/PrototypeWhite.png",
-        "color": [
-          0.035,
-          0.13,
-          0.18,
-          0.94
-        ],
-        "raycastTarget": false,
-        "preserveAspect": false,
-        "fillAmount": 1,
-        "fillOrigin": "left"
       }
     }
   ],
   "projectRoot": "..",
-  "version": 77
+  "version": 89
 }

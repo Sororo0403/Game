@@ -1,42 +1,40 @@
 {
   "format": "EnginePrefab",
-  "version": 2,
+  "nextSourceId": 26,
   "root": 1,
-  "nextSourceId": 16,
   "scene": {
     "format": "EngineScene",
-    "version": 83,
     "objects": [
       {
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
+        "active": true,
         "id": 1,
         "name": "Stage Clear",
         "parent": 0,
-        "active": true
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
       },
       {
         "active": true,
         "canvas": {
           "enabled": true,
-          "matchWidthOrHeight": 0,
+          "matchWidthOrHeight": 0.0,
           "referenceSize": [
             1280.0,
             720.0
@@ -50,144 +48,85 @@
         "tag": "",
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
         "active": true,
         "id": 3,
-        "name": "Clear Heading Backdrop",
+        "name": "Clear Heading Shadow",
         "parent": 2,
         "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
           "anchorMax": [
-            0,
-            1
+            0.5,
+            0.27000001072883606
+          ],
+          "anchorMin": [
+            0.5,
+            0.27000001072883606
           ],
           "pivot": [
-            0,
-            1
+            0.5,
+            0.5
           ],
           "position": [
-            46,
-            -162
+            3.0,
+            3.0
           ],
+          "rotationDegrees": 0.0,
           "sizeDelta": [
-            350,
-            72
-          ]
-        },
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ]
-        },
-        "image": {
-          "color": [
-            0.035,
-            0.055,
-            0.065,
-            0
-          ],
-          "enabled": true,
-          "fillAmount": 1,
-          "fillOrigin": "left",
-          "preserveAspect": false,
-          "raycastTarget": false,
-          "texture": "../../../assets/textures/PrototypeWhite.png"
-        }
-      },
-      {
-        "active": true,
-        "id": 15,
-        "name": "Animated Clear Heading",
-        "parent": 2,
-        "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
-          "anchorMax": [
-            0,
-            1
-          ],
-          "pivot": [
-            0,
-            1
-          ],
-          "position": [
-            62,
-            -166
-          ],
-          "sizeDelta": [
-            620,
-            62
+            550.0,
+            76.0
           ]
         },
         "tag": "",
         "text": {
-          "alignment": "left",
+          "alignment": "center",
           "bold": true,
           "color": [
-            1,
-            0.83,
-            0.4,
-            0
+            0.05999999865889549,
+            0.07999999821186066,
+            0.12999999523162842,
+            0.0
           ],
           "enabled": true,
-          "fontFamily": "Yu Gothic UI",
-          "fontSize": 43,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 56.0,
           "raycastTarget": false,
           "value": "ステージクリア",
           "verticalAlignment": "middle"
         },
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
@@ -197,89 +136,69 @@
         "name": "Skip Hint",
         "parent": 2,
         "rectTransform": {
-          "anchorMin": [
-            1,
-            1
-          ],
           "anchorMax": [
-            1,
-            1
+            1.0,
+            1.0
+          ],
+          "anchorMin": [
+            1.0,
+            1.0
           ],
           "pivot": [
-            1,
-            1
+            1.0,
+            1.0
           ],
           "position": [
-            -42,
-            -31
+            -48.0,
+            -29.0
           ],
+          "rotationDegrees": 0.0,
           "sizeDelta": [
-            230,
-            38
+            230.0,
+            34.0
           ]
         },
         "tag": "",
         "text": {
           "alignment": "right",
-          "bold": false,
+          "bold": true,
           "color": [
-            1,
-            1,
-            1,
-            0.85
+            1.0,
+            1.0,
+            0.9599999785423279,
+            1.0
           ],
           "enabled": true,
-          "fontFamily": "Yu Gothic UI",
-          "fontSize": 19,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 17.0,
           "raycastTarget": false,
           "value": "決定でスキップ",
           "verticalAlignment": "middle"
         },
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
-        "id": 5,
-        "name": "Clear Animation",
-        "parent": 1,
         "active": true,
         "animationPlayer": {
-          "asset": "../../../assets/common/animations/StageClear.clip.json",
+          "asset": "../animations/StageClear.clip.json",
           "bindings": [
             {
               "slot": 1,
@@ -287,29 +206,47 @@
             },
             {
               "slot": 2,
-              "target": 12
-            },
-            {
-              "slot": 3,
               "target": 3
             }
           ],
           "loop": false,
           "playOnStart": false
         },
+        "id": 5,
+        "name": "Clear Animation",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
         "triggerActions": {
           "actions": [
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0.38,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.7329999804496765,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "animationClipMarker",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "playAudio",
@@ -318,15 +255,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "animationClipFinished",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "enable",
@@ -335,15 +272,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "animationClipFinished",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "disable",
@@ -352,15 +289,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "animationClipFinished",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "disable",
@@ -369,15 +306,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "animationClipFinished",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "pauseGame",
@@ -391,7 +328,7 @@
         "active": false,
         "canvas": {
           "enabled": true,
-          "matchWidthOrHeight": 0,
+          "matchWidthOrHeight": 0.0,
           "referenceSize": [
             1280.0,
             720.0
@@ -405,35 +342,35 @@
         "tag": "",
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         },
         "triggerActions": {
           "actions": [
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Cancel",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": false,
               "operation": "loadScene",
@@ -442,15 +379,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Restart",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": false,
               "operation": "restartScene",
@@ -463,183 +400,189 @@
       {
         "active": true,
         "id": 7,
-        "image": {
-          "color": [
-            0.035,
-            0.055,
-            0.065,
-            0.67
-          ],
-          "enabled": true,
-          "fillAmount": 1,
-          "fillOrigin": "left",
-          "preserveAspect": false,
-          "raycastTarget": false,
-          "texture": "../../../assets/textures/PrototypeWhite.png"
-        },
-        "name": "Result Background",
+        "name": "Result Heading Shadow",
         "parent": 6,
         "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
           "anchorMax": [
-            1,
-            1
+            0.5,
+            0.27000001072883606
+          ],
+          "anchorMin": [
+            0.5,
+            0.27000001072883606
           ],
           "pivot": [
-            0,
-            1
+            0.5,
+            0.5
           ],
           "position": [
-            0,
-            0
+            3.0,
+            3.0
           ],
+          "rotationDegrees": 0.0,
           "sizeDelta": [
-            0,
-            212
+            550.0,
+            76.0
           ]
         },
         "tag": "",
+        "text": {
+          "alignment": "center",
+          "bold": true,
+          "color": [
+            0.05999999865889549,
+            0.07999999821186066,
+            0.12999999523162842,
+            1.0
+          ],
+          "enabled": true,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 56.0,
+          "raycastTarget": false,
+          "value": "ステージクリア",
+          "verticalAlignment": "middle"
+        },
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
         "active": true,
-        "id": 8,
-        "name": "Retry",
-        "parent": 6,
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ]
-        },
-        "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
-          "anchorMax": [
-            0,
-            1
-          ],
-          "pivot": [
-            0,
-            1
-          ],
-          "position": [
-            62,
-            -30
-          ],
-          "sizeDelta": [
-            226,
-            48
-          ]
-        },
-        "image": {
-          "enabled": true,
-          "raycastTarget": true,
-          "texture": "",
-          "color": [
-            0.25,
-            0.29,
-            0.25,
-            1
-          ],
-          "preserveAspect": false,
-          "fillOrigin": "left",
-          "fillAmount": 1
-        },
-        "text": {
-          "enabled": true,
-          "raycastTarget": false,
-          "value": "もう一度",
-          "fontFamily": "Yu Gothic UI",
-          "fontSize": 22,
-          "bold": true,
-          "color": [
-            1,
-            1,
-            0.92,
-            1
-          ],
-          "alignment": "center",
-          "verticalAlignment": "middle"
-        },
         "button": {
+          "disabledColor": [
+            0.6299999952316284,
+            0.6299999952316284,
+            0.6299999952316284,
+            0.8199999928474426
+          ],
           "enabled": true,
+          "highlightedColor": [
+            0.6000000238418579,
+            1.0,
+            0.8999999761581421,
+            1.0
+          ],
+          "initialSelection": true,
           "interactable": true,
           "navigation": true,
-          "initialSelection": true,
           "normalColor": [
-            0.77,
-            0.8,
-            0.75,
-            1
-          ],
-          "highlightedColor": [
-            1,
-            1,
-            0.8,
-            1
+            0.8299999833106995,
+            0.8299999833106995,
+            0.8100000023841858,
+            1.0
           ],
           "pressedColor": [
-            0.85,
-            0.78,
-            0.56,
-            1
+            0.4000000059604645,
+            0.7699999809265137,
+            0.6499999761581421,
+            1.0
+          ]
+        },
+        "id": 8,
+        "image": {
+          "color": [
+            0.10000000149011612,
+            0.12999999523162842,
+            0.18000000715255737,
+            0.9200000166893005
           ],
-          "disabledColor": [
-            0.5,
-            0.5,
-            0.5,
-            1
+          "enabled": true,
+          "fillAmount": 1.0,
+          "fillOrigin": "left",
+          "preserveAspect": false,
+          "raycastTarget": false,
+          "texture": ""
+        },
+        "name": "Retry",
+        "parent": 6,
+        "rectTransform": {
+          "anchorMax": [
+            0.0,
+            1.0
+          ],
+          "anchorMin": [
+            0.0,
+            1.0
+          ],
+          "pivot": [
+            0.0,
+            1.0
+          ],
+          "position": [
+            40.0,
+            -36.0
+          ],
+          "rotationDegrees": 0.0,
+          "sizeDelta": [
+            138.0,
+            40.0
+          ]
+        },
+        "tag": "",
+        "text": {
+          "alignment": "center",
+          "bold": true,
+          "color": [
+            1.0,
+            0.9700000286102295,
+            0.8600000143051147,
+            1.0
+          ],
+          "enabled": true,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 19.0,
+          "raycastTarget": false,
+          "value": "もう一度",
+          "verticalAlignment": "middle"
+        },
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
         },
         "triggerActions": {
           "actions": [
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "buttonClick",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": false,
               "operation": "restartScene",
@@ -651,122 +594,124 @@
       },
       {
         "active": true,
-        "id": 9,
-        "name": "Stage Select",
-        "parent": 6,
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ]
-        },
-        "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
-          "anchorMax": [
-            0,
-            1
-          ],
-          "pivot": [
-            0,
-            1
-          ],
-          "position": [
-            303,
-            -30
-          ],
-          "sizeDelta": [
-            226,
-            48
-          ]
-        },
-        "image": {
-          "enabled": true,
-          "raycastTarget": true,
-          "texture": "",
-          "color": [
-            0.25,
-            0.29,
-            0.25,
-            1
-          ],
-          "preserveAspect": false,
-          "fillOrigin": "left",
-          "fillAmount": 1
-        },
-        "text": {
-          "enabled": true,
-          "raycastTarget": false,
-          "value": "セレクトへ",
-          "fontFamily": "Yu Gothic UI",
-          "fontSize": 22,
-          "bold": true,
-          "color": [
-            1,
-            1,
-            0.92,
-            1
-          ],
-          "alignment": "center",
-          "verticalAlignment": "middle"
-        },
         "button": {
+          "disabledColor": [
+            0.6299999952316284,
+            0.6299999952316284,
+            0.6299999952316284,
+            0.8199999928474426
+          ],
           "enabled": true,
+          "highlightedColor": [
+            0.6000000238418579,
+            1.0,
+            0.8999999761581421,
+            1.0
+          ],
           "interactable": true,
           "navigation": true,
           "normalColor": [
-            0.77,
-            0.8,
-            0.75,
-            1
-          ],
-          "highlightedColor": [
-            1,
-            1,
-            0.8,
-            1
+            0.8299999833106995,
+            0.8299999833106995,
+            0.8100000023841858,
+            1.0
           ],
           "pressedColor": [
-            0.85,
-            0.78,
-            0.56,
-            1
+            0.4000000059604645,
+            0.7699999809265137,
+            0.6499999761581421,
+            1.0
+          ]
+        },
+        "id": 9,
+        "image": {
+          "color": [
+            0.10000000149011612,
+            0.12999999523162842,
+            0.18000000715255737,
+            0.9200000166893005
           ],
-          "disabledColor": [
-            0.5,
-            0.5,
-            0.5,
-            1
+          "enabled": true,
+          "fillAmount": 1.0,
+          "fillOrigin": "left",
+          "preserveAspect": false,
+          "raycastTarget": false,
+          "texture": ""
+        },
+        "name": "Stage Select",
+        "parent": 6,
+        "rectTransform": {
+          "anchorMax": [
+            0.0,
+            1.0
+          ],
+          "anchorMin": [
+            0.0,
+            1.0
+          ],
+          "pivot": [
+            0.0,
+            1.0
+          ],
+          "position": [
+            190.0,
+            -36.0
+          ],
+          "rotationDegrees": 0.0,
+          "sizeDelta": [
+            138.0,
+            40.0
+          ]
+        },
+        "tag": "",
+        "text": {
+          "alignment": "center",
+          "bold": true,
+          "color": [
+            1.0,
+            0.9700000286102295,
+            0.8600000143051147,
+            1.0
+          ],
+          "enabled": true,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 19.0,
+          "raycastTarget": false,
+          "value": "コース選択",
+          "verticalAlignment": "middle"
+        },
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
         },
         "triggerActions": {
           "actions": [
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "buttonClick",
               "inputAction": "",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": false,
               "operation": "loadScene",
@@ -779,13 +724,13 @@
       {
         "active": true,
         "audioSource": {
-          "clip": "../../../assets/street/audio/ClockBell.wav",
+          "clip": "../audio/ClearChime.wav",
           "loop": false,
-          "maxDistance": 20,
-          "minDistance": 1,
+          "maxDistance": 20.0,
+          "minDistance": 1.0,
           "playOnStart": false,
           "spatial": false,
-          "volume": 0.62
+          "volume": 0.6200000047683716
         },
         "id": 10,
         "name": "Clear Bell",
@@ -793,60 +738,60 @@
         "tag": "",
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
+        "active": false,
         "id": 11,
         "name": "Skip Clear Animation",
         "parent": 1,
-        "active": false,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
         "triggerActions": {
           "actions": [
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Confirm",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "pauseAnimationClip",
@@ -855,15 +800,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Confirm",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "enable",
@@ -872,15 +817,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Confirm",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "disable",
@@ -889,15 +834,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Confirm",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "disable",
@@ -906,15 +851,15 @@
             },
             {
               "arrivalTag": "",
-              "cameraBlendSeconds": 0,
-              "clipTime": 0,
+              "cameraBlendSeconds": 0.0,
+              "clipTime": 0.0,
               "contact": "any",
               "contactTag": "",
-              "delaySeconds": 0,
+              "delaySeconds": 0.0,
               "destination": 0,
               "event": "inputPressed",
               "inputAction": "Confirm",
-              "launchSpeed": 12,
+              "launchSpeed": 12.0,
               "messageName": "",
               "once": true,
               "operation": "pauseGame",
@@ -926,189 +871,756 @@
       },
       {
         "active": true,
-        "id": 12,
-        "image": {
-          "color": [
-            1,
-            0.79,
-            0.33,
-            0
-          ],
-          "enabled": true,
-          "fillAmount": 1,
-          "fillOrigin": "left",
-          "preserveAspect": false,
-          "raycastTarget": false,
-          "texture": "../../../assets/textures/PrototypeWhite.png"
-        },
-        "name": "Animated Clear Accent",
-        "parent": 2,
-        "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
-          "anchorMax": [
-            0,
-            1
-          ],
-          "pivot": [
-            0,
-            1
-          ],
-          "position": [
-            62,
-            -94
-          ],
-          "sizeDelta": [
-            84,
-            4
-          ]
-        },
-        "tag": "",
-        "transform": {
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ],
-          "translation": [
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      {
-        "active": true,
         "id": 13,
         "name": "Result Heading",
         "parent": 6,
         "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
           "anchorMax": [
-            0,
-            1
+            0.5,
+            0.27000001072883606
+          ],
+          "anchorMin": [
+            0.5,
+            0.27000001072883606
           ],
           "pivot": [
-            0,
-            1
+            0.5,
+            0.5
           ],
           "position": [
-            62,
-            -166
+            0.0,
+            0.0
           ],
+          "rotationDegrees": 0.0,
           "sizeDelta": [
-            620,
-            62
+            550.0,
+            76.0
           ]
         },
         "tag": "",
         "text": {
-          "alignment": "left",
+          "alignment": "center",
           "bold": true,
           "color": [
-            1,
-            0.83,
-            0.4,
-            1
+            1.0,
+            1.0,
+            1.0,
+            1.0
           ],
           "enabled": true,
-          "fontFamily": "Yu Gothic UI",
-          "fontSize": 43,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 56.0,
           "raycastTarget": false,
           "value": "ステージクリア",
           "verticalAlignment": "middle"
         },
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ]
         }
       },
       {
         "active": true,
-        "id": 14,
-        "image": {
-          "color": [
-            1,
-            0.79,
-            0.33,
-            1
-          ],
-          "enabled": true,
-          "fillAmount": 1,
-          "fillOrigin": "left",
-          "preserveAspect": false,
-          "raycastTarget": false,
-          "texture": "../../../assets/textures/PrototypeWhite.png"
-        },
-        "name": "Result Accent",
-        "parent": 6,
+        "id": 15,
+        "name": "Animated Clear Heading",
+        "parent": 2,
         "rectTransform": {
-          "anchorMin": [
-            0,
-            1
-          ],
           "anchorMax": [
-            0,
-            1
+            0.5,
+            0.27000001072883606
+          ],
+          "anchorMin": [
+            0.5,
+            0.27000001072883606
           ],
           "pivot": [
-            0,
-            1
+            0.5,
+            0.5
           ],
           "position": [
-            62,
-            -94
+            0.0,
+            0.0
           ],
+          "rotationDegrees": 0.0,
           "sizeDelta": [
-            84,
-            4
+            550.0,
+            76.0
           ]
+        },
+        "tag": "",
+        "text": {
+          "alignment": "center",
+          "bold": true,
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          "enabled": true,
+          "fontAsset": "",
+          "fontFamily": "M PLUS 1p",
+          "fontSize": 56.0,
+          "raycastTarget": false,
+          "value": "ステージクリア",
+          "verticalAlignment": "middle"
+        },
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 16,
+        "name": "Clear left_paper",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": false,
+          "burst": 0,
+          "colorEnd": [
+            1.0,
+            0.6600000262260437,
+            0.07000000029802322,
+            0.0
+          ],
+          "colorStart": [
+            1.0,
+            0.6600000262260437,
+            0.07000000029802322,
+            1.0
+          ],
+          "coneDegrees": 43.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -4.599999904632568,
+            0.0
+          ],
+          "lifetime": [
+            1.0499999523162842,
+            2.0399999618530273
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": 197.0,
+          "seed": 919,
+          "size": [
+            0.16699999570846558,
+            0.07500000298023224
+          ],
+          "speed": [
+            2.049999952316284,
+            4.699999809265137
+          ],
+          "texture": "../textures/ConfettiPaper.png"
         },
         "tag": "",
         "transform": {
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
           ],
           "translation": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 17,
+        "name": "Clear left_accent",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": false,
+          "burst": 0,
+          "colorEnd": [
+            0.05999999865889549,
+            0.9399999976158142,
+            0.7699999809265137,
+            0.0
+          ],
+          "colorStart": [
+            0.05999999865889549,
+            0.9399999976158142,
+            0.7699999809265137,
+            1.0
+          ],
+          "coneDegrees": 43.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -4.599999904632568,
+            0.0
+          ],
+          "lifetime": [
+            1.0499999523162842,
+            2.0399999618530273
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": 197.0,
+          "seed": 930,
+          "size": [
+            0.16699999570846558,
+            0.07500000298023224
+          ],
+          "speed": [
+            2.049999952316284,
+            4.699999809265137
+          ],
+          "texture": "../textures/ConfettiPaper.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 18,
+        "name": "Clear left_ribbon",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": false,
+          "burst": 0,
+          "colorEnd": [
+            1.0,
+            0.25999999046325684,
+            0.46000000834465027,
+            0.0
+          ],
+          "colorStart": [
+            1.0,
+            0.25999999046325684,
+            0.46000000834465027,
+            1.0
+          ],
+          "coneDegrees": 43.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -3.799999952316284,
+            0.0
+          ],
+          "lifetime": [
+            1.25,
+            2.049999952316284
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": -112.0,
+          "seed": 941,
+          "size": [
+            0.3700000047683716,
+            0.17000000178813934
+          ],
+          "speed": [
+            2.5,
+            4.849999904632568
+          ],
+          "texture": "../textures/ConfettiRibbon.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 19,
+        "name": "Clear left_spark",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": true,
+          "burst": 0,
+          "colorEnd": [
+            1.0,
+            0.9399999976158142,
+            0.6399999856948853,
+            0.0
+          ],
+          "colorStart": [
+            1.0,
+            0.9399999976158142,
+            0.6399999856948853,
+            1.0
+          ],
+          "coneDegrees": 79.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -2.4000000953674316,
+            0.0
+          ],
+          "lifetime": [
+            0.2199999988079071,
+            0.5400000214576721
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": 65.0,
+          "seed": 952,
+          "size": [
+            0.3400000035762787,
+            0.07000000029802322
+          ],
+          "speed": [
+            2.200000047683716,
+            5.800000190734863
+          ],
+          "texture": "../textures/CrackerSpark.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 20,
+        "name": "Clear right_paper",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": false,
+          "burst": 0,
+          "colorEnd": [
+            1.0,
+            0.1599999964237213,
+            0.41999998688697815,
+            0.0
+          ],
+          "colorStart": [
+            1.0,
+            0.1599999964237213,
+            0.41999998688697815,
+            1.0
+          ],
+          "coneDegrees": 43.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -4.599999904632568,
+            0.0
+          ],
+          "lifetime": [
+            1.0499999523162842,
+            2.0399999618530273
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": 197.0,
+          "seed": 972,
+          "size": [
+            0.16699999570846558,
+            0.07500000298023224
+          ],
+          "speed": [
+            2.049999952316284,
+            4.699999809265137
+          ],
+          "texture": "../textures/ConfettiPaper.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 21,
+        "name": "Clear right_accent",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": false,
+          "burst": 0,
+          "colorEnd": [
+            0.30000001192092896,
+            0.6000000238418579,
+            1.0,
+            0.0
+          ],
+          "colorStart": [
+            0.30000001192092896,
+            0.6000000238418579,
+            1.0,
+            1.0
+          ],
+          "coneDegrees": 43.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -4.599999904632568,
+            0.0
+          ],
+          "lifetime": [
+            1.0499999523162842,
+            2.0399999618530273
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": 197.0,
+          "seed": 983,
+          "size": [
+            0.16699999570846558,
+            0.07500000298023224
+          ],
+          "speed": [
+            2.049999952316284,
+            4.699999809265137
+          ],
+          "texture": "../textures/ConfettiPaper.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 22,
+        "name": "Clear right_ribbon",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": false,
+          "burst": 0,
+          "colorEnd": [
+            1.0,
+            0.7599999904632568,
+            0.17000000178813934,
+            0.0
+          ],
+          "colorStart": [
+            1.0,
+            0.7599999904632568,
+            0.17000000178813934,
+            1.0
+          ],
+          "coneDegrees": 43.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -3.799999952316284,
+            0.0
+          ],
+          "lifetime": [
+            1.25,
+            2.049999952316284
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": -112.0,
+          "seed": 994,
+          "size": [
+            0.3700000047683716,
+            0.17000000178813934
+          ],
+          "speed": [
+            2.5,
+            4.849999904632568
+          ],
+          "texture": "../textures/ConfettiRibbon.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "id": 23,
+        "name": "Clear right_spark",
+        "parent": 1,
+        "particleEmitter": {
+          "additive": true,
+          "burst": 0,
+          "colorEnd": [
+            0.8100000023841858,
+            0.9800000190734863,
+            1.0,
+            0.0
+          ],
+          "colorStart": [
+            0.8100000023841858,
+            0.9800000190734863,
+            1.0,
+            1.0
+          ],
+          "coneDegrees": 79.0,
+          "duration": 0.15000000596046448,
+          "gravity": [
+            0.0,
+            -2.4000000953674316,
+            0.0
+          ],
+          "lifetime": [
+            0.2199999988079071,
+            0.5400000214576721
+          ],
+          "localSpace": false,
+          "loop": false,
+          "maxParticles": 176,
+          "playOnStart": false,
+          "radius": 0.14000000059604645,
+          "rate": 0.0,
+          "rotationSpeed": 65.0,
+          "seed": 1005,
+          "size": [
+            0.3400000035762787,
+            0.07000000029802322
+          ],
+          "speed": [
+            2.200000047683716,
+            5.800000190734863
+          ],
+          "texture": "../textures/CrackerSpark.png"
+        },
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "audioSource": {
+          "clip": "../audio/ClearCracker.wav",
+          "loop": false,
+          "maxDistance": 20.0,
+          "minDistance": 1.0,
+          "playOnStart": false,
+          "spatial": false,
+          "volume": 0.5899999737739563
+        },
+        "id": 24,
+        "name": "Clear Cracker",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "active": true,
+        "audioSource": {
+          "clip": "../audio/ClearCracker.wav",
+          "loop": false,
+          "maxDistance": 20.0,
+          "minDistance": 1.0,
+          "playOnStart": false,
+          "spatial": false,
+          "volume": 0.5899999737739563
+        },
+        "id": 25,
+        "name": "Clear Cracker Right",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
         }
       }
-    ]
-  }
+    ],
+    "version": 89
+  },
+  "version": 2
 }

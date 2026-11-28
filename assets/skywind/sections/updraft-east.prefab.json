@@ -1,91 +1,67 @@
 {
   "format": "EnginePrefab",
-  "version": 2,
-  "root": 1,
   "nextSourceId": 11,
+  "root": 1,
   "scene": {
     "format": "EngineScene",
-    "version": 83,
     "objects": [
       {
+        "active": true,
         "id": 1,
         "name": "updraft-east",
-        "tag": "",
         "parent": 0,
-        "active": true,
+        "tag": "",
         "transform": {
-          "translation": [
-            0,
-            0,
-            0
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
-          ]
-        }
-      },
-      {
-        "id": 2,
-        "name": "in",
-        "tag": "stage-entry:walk",
-        "parent": 1,
-        "active": true,
-        "transform": {
+            1.0,
+            1.0,
+            1.0
+          ],
           "translation": [
             0.0,
             0.0,
             0.0
-          ],
-          "rotation": [
-            0,
-            1,
-            0,
-            0
-          ],
-          "scale": [
-            1,
-            1,
-            1
           ]
         }
       },
       {
-        "id": 3,
-        "name": "Lower Launch Collider",
-        "tag": "",
-        "parent": 1,
         "active": true,
+        "id": 2,
+        "name": "in",
+        "parent": 1,
+        "tag": "stage-entry:walk",
         "transform": {
-          "translation": [
-            0.0,
-            -0.3,
-            1.5
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            1.0,
+            0.0,
+            0.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
           ]
-        },
+        }
+      },
+      {
+        "active": true,
         "collider": {
           "center": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ],
           "filter": {
             "layer": 0,
@@ -93,39 +69,40 @@
           },
           "halfExtents": [
             3.0,
-            0.3,
+            0.30000001192092896,
             1.5
           ],
           "halfHeight": 0.5,
           "isTrigger": false,
           "radius": 0.5,
           "shape": "Box"
+        },
+        "id": 3,
+        "name": "Lower Launch Collider",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            -0.30000001192092896,
+            1.5
+          ]
         }
       },
       {
-        "id": 4,
-        "name": "Lower Launch",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            0.0,
-            0.0,
-            1.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.5384615384615385,
-            0.8,
-            1.0135135135135136
-          ]
-        },
+        "id": 4,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -140,77 +117,77 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "Lower Launch",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.5384615659713745,
+            0.800000011920929,
+            1.0135135650634766
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            1.5
+          ]
         }
       },
       {
-        "id": 5,
-        "name": "High Landing Collider",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1.0,
-            2.7,
-            7.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
-          ]
-        },
         "collider": {
           "center": [
-            0,
-            0,
-            0
+            0.0,
+            0.0,
+            0.0
           ],
           "filter": {
             "layer": 0,
             "mask": 4294967295
           },
           "halfExtents": [
-            2.9,
-            0.3,
+            2.9000000953674316,
+            0.30000001192092896,
             2.5
           ],
           "halfHeight": 0.5,
           "isTrigger": false,
           "radius": 0.5,
           "shape": "Box"
+        },
+        "id": 5,
+        "name": "High Landing Collider",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            1.0,
+            2.700000047683716,
+            7.5
+          ]
         }
       },
       {
-        "id": 6,
-        "name": "High Landing",
-        "tag": "",
-        "parent": 1,
         "active": true,
-        "transform": {
-          "translation": [
-            1.0,
-            3.0,
-            7.5
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.4871794871794872,
-            0.8,
-            1.6891891891891893
-          ]
-        },
+        "id": 6,
         "mesh": {
           "model": "../models/FloatingIsland02.glb"
         },
@@ -225,123 +202,146 @@
             1.0
           ],
           "visible": true
+        },
+        "name": "High Landing",
+        "parent": 1,
+        "tag": "",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.4871795177459717,
+            0.800000011920929,
+            1.6891891956329346
+          ],
+          "translation": [
+            1.0,
+            3.0,
+            7.5
+          ]
         }
       },
       {
+        "active": true,
         "id": 7,
         "name": "Rising Wind",
-        "tag": "stage-wind",
         "parent": 1,
-        "active": true,
-        "transform": {
-          "translation": [
-            0,
-            2.1,
-            4.1
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1.8,
-            3.9,
-            2.45
-          ]
-        },
         "script": {
           "asset": "",
           "enabled": false,
           "prefabs": [],
-          "scenes": [],
           "references": [],
+          "scenes": [],
           "state": {
+            "airborneOnly": false,
             "velocity": [
               0,
               10,
               0
-            ],
-            "airborneOnly": false
+            ]
           }
+        },
+        "tag": "stage-wind",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.7999999523162842,
+            3.9000000953674316,
+            2.450000047683716
+          ],
+          "translation": [
+            0.0,
+            2.0999999046325684,
+            4.099999904632568
+          ]
         }
       },
       {
+        "active": true,
         "id": 8,
         "name": "Wind Entrance Flag",
-        "tag": "stage-decor:wind",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:wind",
         "transform": {
-          "translation": [
-            -2.2,
-            0.0,
-            2.3
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            -2.200000047683716,
+            0.0,
+            2.299999952316284
           ]
         }
       },
       {
+        "active": true,
         "id": 9,
         "name": "High Landing Flag",
-        "tag": "stage-decor:landing",
         "parent": 1,
-        "active": true,
+        "tag": "stage-decor:landing",
         "transform": {
-          "translation": [
-            2.7,
-            3.0,
-            7.0
-          ],
           "rotation": [
-            0,
-            0,
-            0,
-            1
+            0.0,
+            0.0,
+            0.0,
+            1.0
           ],
           "scale": [
-            1,
-            1,
-            1
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            2.700000047683716,
+            3.0,
+            7.0
           ]
         }
       },
       {
+        "active": true,
         "id": 10,
         "name": "out",
-        "tag": "stage-exit:walk",
         "parent": 1,
-        "active": true,
+        "tag": "stage-exit:walk",
         "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
           "translation": [
             1.0,
             3.0,
             10.0
-          ],
-          "rotation": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "scale": [
-            1,
-            1,
-            1
           ]
         }
       }
-    ]
-  }
+    ],
+    "version": 89
+  },
+  "version": 2
 }
