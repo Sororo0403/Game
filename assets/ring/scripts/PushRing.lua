@@ -1,11 +1,3 @@
-local RADIUS = 6.3
-local POOL_SIZE = 16
-local ENEMIES = {
-    {radius = 0.5, mass = 1, speed = 1.6, points = 100, scale = 0.85},
-    {radius = 0.57, mass = 1.3, speed = 1.35, points = 200, scale = 1},
-    {radius = 0.85, mass = 3, speed = 0.85, points = 500, scale = 1.45},
-}
-
 local function actor(self, name, index)
     return self:reference("pool"):find_child(name .. index)
 end
@@ -28,6 +20,14 @@ end
 
 local function cue(self, name)
     self:reference(name):play_audio()
+end
+
+local function ring_particles(self, name, x, y, z, count)
+    local emitter = self:reference("pool"):find_child(name)
+    if emitter then
+        emitter:set_position(x, y, z)
+        emitter:emit_particles(count)
+    end
 end
 
 -- A compact versioned string fits the existing persistent settings format.
@@ -91,18 +91,26 @@ end
 
 local function reset(self, state)
     state.phase = "countdown"
-    state.countdown = 2.4
+    state.countdown = state.spawn.countdown
     state.time, state.score, state.kills = 0, 0, 0
     state.bestCombo, state.chains = 0, {}
     state.chainCleanup = 0
-    state.spawnTimer, state.spawnCount = 0.5, 0
+    state.spawnTimer, state.spawnCount = state.spawn.firstDelay, 0
     state.dashSerial, state.dash, state.cooldown = 0, 0, 0
+    state.dashTrailTime = 0
+    local pool = self:reference("pool")
+    for _, name in ipairs({ "Dash Trail", "Hit Particles", "Ring Out Particles" }) do
+        local emitter = pool:find_child(name)
+        if emitter then
+            emitter:clear_particles()
+        end
+    end
     state.hitSound, state.noticeTime, state.shake = 0, 0, 0
     state.edge, state.fall = 0, 0
     state.edgeSpent, state.edgeHit = false, false
     state.player = {x = 0, z = 0, vx = 0, vz = 0, dx = 0, dz = 1}
     state.enemies = {}
-    for i = 1, POOL_SIZE do
+    for i = 1, state.arena.poolSize do
         state.enemies[i] = {active = false}
         actor(self, "Ring Enemy ", i):set_active(false)
         actor(self, "Landing Warning ", i):set_active(false)
@@ -129,22 +137,22 @@ local function spawn(self, state)
             slot = i
         end
     end
-    if not slot or count >= math.min(13, 3 + math.floor(state.time / 8)) then
+    local schedule = state.spawn
+    if not slot or count >= math.min(schedule.maxActive, schedule.initialActive + math.floor(state.time / schedule.growthSeconds)) then
         return
     end
     state.spawnCount = state.spawnCount + 1
     local sequence = state.spawnCount
     local kind = 1
-    if sequence >= 5 and sequence % 3 == 2 then
-        kind = 2
+    for _, rule in ipairs(schedule.enemyOrder) do
+        if sequence >= rule.first and sequence % rule.every == rule.remainder then
+            kind = rule.kind
+        end
     end
-    if sequence >= 11 and sequence % 5 == 1 then
-        kind = 3
-    end
-    local angle = sequence * 2.3999632297
-    local enemy = {active = true, kind = kind, sequence = sequence, x = math.sin(angle) * 5.35,
-        z = math.cos(angle) * 5.35, vx = 0, vz = 0, dx = 0, dz = 1,
-        warning = 0.85, cycle = 0, hit = -1, stun = 0, falling = 0}
+    local angle = sequence * schedule.angleSpacing
+    local enemy = {active = true, kind = kind, sequence = sequence, x = math.sin(angle) * schedule.radius,
+        z = math.cos(angle) * schedule.radius, vx = 0, vz = 0, dx = 0, dz = 1,
+        warning = schedule.warningSeconds, cycle = 0, hit = -1, stun = 0, falling = 0}
     state.enemies[slot] = enemy
     actor(self, "Ring Enemy ", slot):set_mesh_visible(kind == 1)
     actor(self, "Ring Enemy ", slot):find_child("Charger Visual " .. slot):set_active(kind == 2)
@@ -170,16 +178,17 @@ local function knock_out(self, state, enemy)
     end
     state.bestCombo = math.max(state.bestCombo, combo)
     local bonus = 100 * (combo - 1)
-    state.score = math.min(999999999, state.score + ENEMIES[enemy.kind].points + bonus)
+    state.score = math.min(999999999, state.score + state.enemyTypes[enemy.kind].points + bonus)
     state.shake = combo > 1 and 0.23 or 0.15
     state.noticeTime = 0.85
     if combo > 1 then
         state.spawnTimer = math.max(state.spawnTimer, 0.8)
     end
     local notice = combo > 1 and string.format("%d匹まとめ落とし！  +%d", combo, 50 * combo * (combo - 1))
-        or string.format("OUT！  +%d", ENEMIES[enemy.kind].points)
+        or string.format("OUT！  +%d", state.enemyTypes[enemy.kind].points)
     self:reference("notice"):set_text(notice)
     cue(self, combo > 1 and "comboCue" or "outCue")
+    ring_particles(self, "Ring Out Particles", enemy.x, 0.45, enemy.z, math.min(36, 16 + combo * 6))
     self:reference("score"):set_text(tostring(state.score))
     self:reference("status"):set_text(string.format("%d体  /  最高 %d連", state.kills, state.bestCombo))
 end
@@ -192,16 +201,22 @@ local function move_player(self, state, input, dt)
     end
     state.cooldown = math.max(0, state.cooldown - dt)
     if (pressed(input, "Attack") or input.jumpPressed) and state.cooldown <= 0 then
-        state.dash, state.cooldown = 0.18, 0.59
+        state.dash, state.cooldown = state.dashSettings.duration, state.dashSettings.cooldown
         state.dashSerial = state.dashSerial + 1
         state.dashChain = new_chain(state, "dash" .. state.dashSerial)
+        state.dashTrailTime = 0
         cue(self, "dashCue")
     end
     local mx, mz = 0, 0
     if state.dash > 0 then
-        mx, mz = player.dx * 10.5, player.dz * 10.5
+        mx, mz = player.dx * state.dashSettings.speed, player.dz * state.dashSettings.speed
+        state.dashTrailTime = (state.dashTrailTime or 0) - dt
+        if state.dashTrailTime <= 0 then
+            ring_particles(self, "Dash Trail", player.x - player.dx * 0.36, 0.15, player.z - player.dz * 0.36, 6)
+            state.dashTrailTime = 0.052
+        end
     elseif distance > 0.15 then
-        local speed = state.cooldown > 0.25 and 2.5 or 4.3
+        local speed = state.cooldown > state.dashSettings.recoveryThreshold and state.dashSettings.recoverySpeed or state.dashSettings.walkSpeed
         mx, mz = dx * speed * math.min(1, distance), dz * speed * math.min(1, distance)
     end
     player.x = player.x + (mx + player.vx) * dt
@@ -210,7 +225,7 @@ local function move_player(self, state, input, dt)
 end
 
 local function move_enemy(self, state, enemy, dt)
-    local spec = ENEMIES[enemy.kind]
+    local spec = state.enemyTypes[enemy.kind]
     local dx, dz = direction(state.player.x - enemy.x, state.player.z - enemy.z)
     local speed = spec.speed * math.min(1.5, 1 + state.time / 240)
     enemy.stun = math.max(0, enemy.stun - dt)
@@ -248,18 +263,19 @@ local function move_enemy(self, state, enemy, dt)
 end
 
 local function player_contact(self, state, enemy, dt)
-    local player, spec = state.player, ENEMIES[enemy.kind]
+    local player, spec = state.player, state.enemyTypes[enemy.kind]
     local nx, nz, distance = direction(enemy.x - player.x, enemy.z - player.z)
     local reach = 0.5 + spec.radius
-    if state.dash > 0 and distance < reach + 0.55 and enemy.hit ~= state.dashSerial
+    if state.dash > 0 and distance < reach + state.dashSettings.extraReach and enemy.hit ~= state.dashSerial
         and nx * player.dx + nz * player.dz > 0.2 then
         enemy.hit = state.dashSerial
         enemy.chain = state.dashChain
         enemy.driveX, enemy.driveZ = 0, 0
-        state.cooldown = math.min(state.cooldown, 0.34)
-        enemy.vx, enemy.vz = player.dx * 13 / spec.mass, player.dz * 13 / spec.mass
+        state.cooldown = math.min(state.cooldown, state.dashSettings.hitCooldown)
+        enemy.vx, enemy.vz = player.dx * state.dashSettings.hitImpulse / spec.mass, player.dz * state.dashSettings.hitImpulse / spec.mass
         enemy.stun = 0.5
         state.shake = 0.07
+        ring_particles(self, "Hit Particles", player.x + nx * 0.5, 0.66, player.z + nz * 0.5, 16)
         if state.hitSound <= 0 then
             cue(self, "hitCue")
             state.hitSound = 0.08
@@ -282,7 +298,7 @@ local function player_contact(self, state, enemy, dt)
 end
 
 local function enemy_contact(state, a, b)
-    local sa, sb = ENEMIES[a.kind], ENEMIES[b.kind]
+    local sa, sb = state.enemyTypes[a.kind], state.enemyTypes[b.kind]
     local nx, nz, distance = direction(b.x - a.x, b.z - a.z)
     local overlap = sa.radius + sb.radius - distance
     if overlap <= 0 then
@@ -329,10 +345,10 @@ local function render(self, state)
         if enemy.active then
             local visual = actor(self, "Ring Enemy ", i)
             if enemy.warning <= 0 then
-                local scale = ENEMIES[enemy.kind].scale
+                local scale = state.enemyTypes[enemy.kind].scale
                 local crouch = enemy.kind == 2 and enemy.cycle >= 1.6 and enemy.cycle < 2.25
                 local height = crouch and 0.7 or 1 + 0.04 * math.sin(state.time * 11 + i)
-                if enemy.falling <= 0 and length(enemy.x, enemy.z) > RADIUS - 0.36 then
+                if enemy.falling <= 0 and length(enemy.x, enemy.z) > state.arena.radius - 0.36 then
                     height = 0.96 + 0.08 * math.sin(state.time * 68 + i)
                 end
                 visual:set_local_position(enemy.x, scale * 0.65 - enemy.falling * enemy.falling * 12, enemy.z)
@@ -384,13 +400,13 @@ local function step(self, state, input, dt)
     end
     for i, a in ipairs(state.enemies) do
         if a.active and a.warning <= 0 and a.falling <= 0 then
-            for j = i + 1, POOL_SIZE do
+            for j = i + 1, state.arena.poolSize do
                 local b = state.enemies[j]
                 if b.active and b.warning <= 0 and b.falling <= 0 then
                     enemy_contact(state, a, b)
                 end
             end
-            if length(a.x, a.z) > RADIUS + a.kind * 0.04 then
+            if length(a.x, a.z) > state.arena.radius + a.kind * 0.04 then
                 knock_out(self, state, a)
             end
         end
@@ -398,22 +414,22 @@ local function step(self, state, input, dt)
     state.dash = math.max(0, state.dash - dt)
     local player = state.player
     local nx, nz, distance = direction(player.x, player.z)
-    if distance < RADIUS - 0.68 then
+    if distance < state.arena.radius - 0.68 then
         state.edgeSpent = false
     end
-    if distance < RADIUS - 0.16 then
+    if distance < state.arena.radius - 0.16 then
         state.edge, state.edgeHit = 0, false
-    elseif not state.edgeSpent and distance <= RADIUS + 0.65 then
+    elseif not state.edgeSpent and distance <= state.arena.radius + 0.65 then
         state.edgeSpent = true
         state.edge = dt
-        player.x, player.z = nx * (RADIUS - 0.035), nz * (RADIUS - 0.035)
+        player.x, player.z = nx * (state.arena.radius - 0.035), nz * (state.arena.radius - 0.035)
         local outward = math.max(0, player.vx * nx + player.vz * nz)
         player.vx, player.vz = player.vx - nx * outward, player.vz - nz * outward
         state.dash = 0
     else
         local usedEdge = state.edge <= 0
         state.edge = state.edge + dt
-        if usedEdge or state.edge > 0.36 or state.edgeHit or distance > RADIUS + 0.65 then
+        if usedEdge or state.edge > 0.36 or state.edgeHit or distance > state.arena.radius + 0.65 then
             state.phase, state.fall = "falling", 0.001
             cue(self, "fallCue")
         end
@@ -421,7 +437,7 @@ local function step(self, state, input, dt)
     state.spawnTimer = state.spawnTimer - dt
     if state.spawnTimer <= 0 and state.phase == "playing" then
         spawn(self, state)
-        state.spawnTimer = math.max(0.65, 2.15 - state.time * 0.018)
+        state.spawnTimer = math.max(state.spawn.minInterval, state.spawn.interval - state.time * state.spawn.acceleration)
     end
 end
 

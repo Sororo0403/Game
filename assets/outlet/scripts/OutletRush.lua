@@ -10,17 +10,19 @@ end
 
 local function can_spawn(self, state, x, y, z, placed)
     local px, py, pz = self:reference("player"):get_position()
-    if math.abs(y - py) < 2 and (x - px) ^ 2 + (z - pz) ^ 2 < 1.5 ^ 2 then
+    local rules = state.spawnRules
+    if math.abs(y - py) < rules.playerHeight and
+        (x - px) ^ 2 + (z - pz) ^ 2 < rules.playerRadius ^ 2 then
         return false
     end
     for _, point in ipairs(placed) do
-        if (x - point[1]) ^ 2 + (z - point[3]) ^ 2 < 1.35 ^ 2 then
+        if (x - point[1]) ^ 2 + (z - point[3]) ^ 2 < rules.enemySpacing ^ 2 then
             return false
         end
     end
     if state.requireFooting then
-        local floor = scene.raycast(x, y + 0.12, z, 0, -1, 0, y + 0.24)
-        return floor and floor.normal_y > 0.5
+        local floor = scene.raycast(x, y + rules.floorRayOffset, z, 0, -1, 0, y + rules.floorRayMargin)
+        return floor and floor.normal_y > rules.floorNormal
     end
     return true
 end
@@ -76,7 +78,7 @@ return {
 
         state.running, state.wave, state.delay = true, 1, state.waveDelay
         barriers(self, true)
-        self:reference("hint"):set_text((state.title or "店先のラッシュ") .. "　［J / X］で攻撃")
+        self:reference("hint"):set_text(state.labels.start:format(state.title or state.labels.startTitle))
     end,
 
     update = function(self, state, seconds, input)
@@ -103,7 +105,7 @@ return {
                 return
             end
             if not begin_wave(self, state) then
-                state.delay = 0.2
+                state.delay = state.spawnRules.retrySeconds
                 return
             end
             state.delay = nil
@@ -118,8 +120,8 @@ return {
         if remaining ~= state.remaining then
             state.remaining = remaining
             if not state.bossEncounter then
-                self:reference("hint"):set_text(("%s %d / %d　　残り %d"):format(
-                    state.title or "ラッシュ", state.wave, state.waveCount, remaining))
+                self:reference("hint"):set_text(state.labels.progress:format(
+                    state.title or state.labels.progressTitle, state.wave, state.waveCount, remaining))
             end
         end
         if remaining > 0 then

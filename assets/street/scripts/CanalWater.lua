@@ -19,8 +19,14 @@ return {
         local entered = state.previousHeight and state.previousHeight > 0 and y <= 0
         state.previousHeight = y
         if entered and math.abs(x) <= 1 and math.abs(z) <= 1 and not game.streetDeathActive then
-            splash:set_position(self:local_to_world(x, 1, z))
-            splash:emit_particles(22)
+            local sx, sy, sz = self:local_to_world(x, 1, z)
+            splash:set_position(sx, sy, sz)
+            splash:emit_particles(30)
+            local mist = self:reference("mist")
+            if mist then
+                mist:set_position(sx, sy, sz)
+                mist:emit_particles(16)
+            end
             splash:play_audio()
         end
     end

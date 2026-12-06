@@ -11,6 +11,15 @@ local function record_time(key, time)
         improved and "（更新）" or "")
 end
 
+local function garden_burst(self, role, source, height, count)
+    local emitter = self:reference(role)
+    if emitter then
+        local x, y, z = source:get_position()
+        emitter:set_position(x, y + height, z)
+        emitter:emit_particles(count)
+    end
+end
+
 local function open_flower_bridge(self, state)
     if state.west and state.east and state.flowers == state.totalFlowers then
         self:reference("flowerBridge"):set_active(true)
@@ -217,10 +226,14 @@ return {
         end
 
         state[name] = true
-        self:reference(name):set_mesh_tint(0.30, 0.87, 0.48)
+        local switch = self:reference(name)
+        switch:set_mesh_tint(0.30, 0.87, 0.48)
+        garden_burst(self, "switchParticles", switch, 0.22, 15)
         local count = (state.west and 1 or 0) + (state.east and 1 or 0)
         if count == 2 then
-            self:reference("gate"):set_active(false)
+            local gate = self:reference("gate")
+            garden_burst(self, "gateParticles", gate, 0.20, 30)
+            gate:set_active(false)
             self:reference("gateCue"):play_audio()
             self:reference("goal"):set_active(true)
             label:set_text("門が開いた！  /  動く飛び石か右の階段へ。花3つで左の橋")

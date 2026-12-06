@@ -1,13 +1,22 @@
 local function restore(tile, player, state)
     local px, py, pz = player:get_position()
     local x, y, z = tile:world_to_local(px, py, pz)
-    if not tile:is_active() and math.abs(x) <= state.halfWidth + 0.4
-        and math.abs(z) <= state.halfLength + 0.4 and y > -0.93 and y < 0.71 then
+    local clearance = state.restoreClearance
+    if not tile:is_active() and math.abs(x) <= state.halfWidth + clearance.margin
+        and math.abs(z) <= state.halfLength + clearance.margin and y > clearance.minimumY and y < clearance.maximumY then
         return false
     end
     tile:set_active(true)
-    tile:set_mesh_tint(1, 1, 1)
+    tile:set_mesh_tint(table.unpack(state.normalTint))
     return true
+end
+
+local function floor_particles(self, role, tile, count)
+    local emitter = self:reference(role)
+    if emitter then
+        emitter:set_position(tile:local_to_world(0, 0.08, 0))
+        emitter:emit_particles(count)
+    end
 end
 
 return {
@@ -30,15 +39,18 @@ return {
                             state.tiles[name] = nil
                         end
                     else
+                        floor_particles(self, "collapseParticles", tile, 25)
+                        floor_particles(self, "warningDust", tile, 16)
                         tile:set_active(false)
                         timing.open, timing.seconds = true, state.restoreSeconds
                     end
                 elseif not timing.open then
-                    local flash = math.floor(timing.seconds / 0.13) % 2 == 0
-                    tile:set_mesh_tint(1, flash and 0.55 or 0.86, flash and 0.22 or 0.7)
+                    local flash = math.floor(timing.seconds / state.flashSeconds) % 2 == 0
+                    tile:set_mesh_tint(table.unpack(flash and state.warningTint or state.alternateTint))
                 end
             elseif input.character and input.character.ground == tile then
                 state.tiles[name] = {seconds = state.warningSeconds, open = false}
+                floor_particles(self, "warningDust", tile, 8)
             end
         end
     end

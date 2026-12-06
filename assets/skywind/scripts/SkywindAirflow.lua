@@ -28,7 +28,7 @@ return {
                 activeField = field
                 local pulse = 1
                 if field.period then
-                    pulse = 0.55 + 0.45 * math.sin(state.time * math.pi * 2 / field.period + (field.phase or 0))
+                    pulse = state.pulse.center + state.pulse.amplitude * math.sin(state.time * math.pi * 2 / field.period + (field.phase or 0))
                 end
                 wx = wx + field.velocity[1] * pulse
                 wy = wy + field.velocity[2] * pulse
@@ -40,6 +40,23 @@ return {
         move_with_wind(player, 0, wy * seconds, 0)
         move_with_wind(player, wx * seconds, 0, wz * seconds)
         local current = activeField and activeField.reference or ""
+        local wake = self:reference("windWake")
+        local speed = math.sqrt(wx * wx + wy * wy + wz * wz)
+        if wake and speed > 0.2 then
+            state.wakeTime = (state.wakeTime or 0) - seconds
+            if state.wakeTime <= 0 or state.lastField ~= current then
+                local x, y, z = wx / speed, wy / speed, wz / speed
+                local scale = math.sqrt(math.max(0, 2 * (1 + y)))
+                wake:set_position(px - 0.28 * x, py - 0.26, pz - 0.28 * z)
+                if scale > 0.001 then
+                    wake:set_rotation(z / scale, 0, -x / scale, 0.5 * scale)
+                else
+                    wake:set_rotation(1, 0, 0, 0)
+                end
+                wake:emit_particles(state.lastField ~= current and 10 or 4)
+                state.wakeTime = 0.14
+            end
+        end
         if state.lastField ~= current then
             state.lastField = current
             self:reference("hint"):send_message(activeField and

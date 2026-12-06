@@ -1,5 +1,5 @@
 local function show_life(self, state)
-    self:reference("life"):set_text(("ライフ %d / %d"):format(state.life, state.maximumLife))
+    self:reference("life"):set_text(state.lifeLabel:format(state.life, state.maximumLife))
 end
 
 local function stop_attack(self, state)
@@ -29,8 +29,11 @@ end
 local function on_contact(self, state, other)
     if other then
         local tag = other:get_tag()
-        if tag == "outlet_rush_enemy" or tag == "outlet_customer" then
-            damage(self, state)
+        for _, target in ipairs(state.targets) do
+            if tag == target.tag then
+                damage(self, state)
+                return
+            end
         end
     end
 end
@@ -74,8 +77,9 @@ return {
         state.cooldown = math.max(0, state.cooldown - dt)
         state.invulnerable = math.max(0, state.invulnerable - dt)
         local visual = self:reference("visual")
-        local dim = state.invulnerable > 0 and math.floor(state.invulnerable / 0.12) % 2 == 0
-        visual:set_mesh_tint(dim and 0.45 or 1, dim and 0.45 or 1, dim and 0.45 or 1)
+        local dim = state.invulnerable > 0 and math.floor(state.invulnerable / state.visual.invulnerabilityFlashSeconds) % 2 == 0
+        local tint = dim and state.visual.invulnerabilityTint or 1
+        visual:set_mesh_tint(tint, tint, tint)
         if state.life <= 0 or not self:is_character_input_enabled() then
             return
         end
@@ -84,7 +88,7 @@ return {
         if moving then
             local yaw = state.yaw or 0
             local turn = (math.atan(input.moveX, input.moveZ) - yaw + math.pi) % (math.pi * 2) - math.pi
-            state.yaw = yaw + turn * (1 - math.exp(-16 * dt))
+            state.yaw = yaw + turn * (1 - math.exp(-state.visual.turnRate * dt))
             visual:set_rotation(0, math.sin(state.yaw / 2), 0, math.cos(state.yaw / 2))
         end
 
@@ -103,10 +107,12 @@ return {
 
         state.attack = math.max(0, state.attack - dt)
         local progress = 1 - state.attack / state.attackSeconds
-        local radius = state.attackDistance * (0.48 + 0.52 * math.min(1, progress / 0.65))
+        local attackShape = state.attackShape
+        local radius = state.attackDistance * (attackShape.startScale +
+            (1 - attackShape.startScale) * math.min(1, progress / attackShape.expansionEnd))
         local x, y, z = self:get_position()
-        for _, tag in ipairs({"outlet_rush_enemy", "outlet_customer"}) do
-            for _, enemy in ipairs(scene.find_all_by_tag(tag)) do
+        for _, target in ipairs(state.targets) do
+            for _, enemy in ipairs(scene.find_all_by_tag(target.tag)) do
                 local id = enemy:get_id()
                 local ex, ey, ez = enemy:get_position()
                 local dx, dy, dz = ex - x, ey - y, ez - z
@@ -119,14 +125,19 @@ return {
                     end
                     if not hit or hit.object == enemy then
                         state.hit[id] = true
-                        if tag == "outlet_rush_enemy" then
-                            enemy:send_message("outlet_hit")
+                        if target.hitMessage then
+                            enemy:send_message(target.hitMessage)
                         else
                             enemy:set_active(false)
                         end
                         local sparks = self:reference("hitSparks")
-                        sparks:set_position(ex, ey, ez)
-                        sparks:emit_particles(10)
+                        sparks:set_position(ex, ey + 0.18, ez)
+                        sparks:emit_particles(state.visual.hitParticles)
+                        local flash = self:reference("impactFlash")
+                        if flash then
+                            flash:set_position(ex, ey + 0.18, ez)
+                            flash:emit_particles(5)
+                        end
                         self:reference("hitSound"):play_audio()
                     end
                 end
@@ -134,7 +145,7 @@ return {
         end
 
         self:reference("attackFlash"):set_scale(radius, 1, radius)
-        visual:set_scale(1, 1 - 0.16 * math.sin(math.pi * progress), 1)
+        visual:set_scale(1, 1 - state.visual.attackSquash * math.sin(math.pi * progress), 1)
         if state.attack == 0 then
             stop_attack(self, state)
         end

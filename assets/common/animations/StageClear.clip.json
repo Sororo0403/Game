@@ -2,7 +2,7 @@
   "format": "EngineAnimationClip",
   "version": 1,
   "clip": {
-    "duration": 1.82,
+    "duration": 3.1,
     "tracks": [
       {
         "target": 1,
@@ -10,7 +10,7 @@
         "interpolation": "smooth",
         "keys": [
           {
-            "time": 0,
+            "time": 0.0,
             "value": [
               0,
               0,
@@ -19,7 +19,7 @@
             ]
           },
           {
-            "time": 0.42,
+            "time": 0.761,
             "value": [
               0,
               0,
@@ -28,44 +28,10 @@
             ]
           },
           {
-            "time": 0.87,
+            "time": 0.863,
             "value": [
               1,
               0,
-              0,
-              0
-            ]
-          }
-        ]
-      },
-      {
-        "target": 1,
-        "property": "position",
-        "interpolation": "smooth",
-        "keys": [
-          {
-            "time": 0,
-            "value": [
-              62,
-              -149,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.42,
-            "value": [
-              62,
-              -149,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.87,
-            "value": [
-              62,
-              -166,
               0,
               0
             ]
@@ -78,7 +44,7 @@
         "interpolation": "smooth",
         "keys": [
           {
-            "time": 0,
+            "time": 0.0,
             "value": [
               0,
               0,
@@ -87,7 +53,7 @@
             ]
           },
           {
-            "time": 0.55,
+            "time": 0.761,
             "value": [
               0,
               0,
@@ -96,77 +62,9 @@
             ]
           },
           {
-            "time": 1.0,
+            "time": 0.863,
             "value": [
               1,
-              0,
-              0,
-              0
-            ]
-          }
-        ]
-      },
-      {
-        "target": 2,
-        "property": "sizeDelta",
-        "interpolation": "smooth",
-        "keys": [
-          {
-            "time": 0,
-            "value": [
-              2,
-              4,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.55,
-            "value": [
-              2,
-              4,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 1.0,
-            "value": [
-              84,
-              4,
-              0,
-              0
-            ]
-          }
-        ]
-      },
-      {
-        "target": 3,
-        "property": "opacity",
-        "interpolation": "smooth",
-        "keys": [
-          {
-            "time": 0,
-            "value": [
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.41,
-            "value": [
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          {
-            "time": 0.74,
-            "value": [
-              0.74,
               0,
               0,
               0

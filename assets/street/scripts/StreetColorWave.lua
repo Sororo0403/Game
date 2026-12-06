@@ -1,34 +1,33 @@
-local radius_keys = {
-    {0.716667, -2}, {0.92, 0}, {0.972632, 5}, {1.02, 14},
-    {1.077895, 38}, {1.151579, 90}, {1.22, 180}
-}
-
-local function wave_radius(time)
-    if time <= radius_keys[1][1] then
-        return radius_keys[1][2]
+local function wave_radius(keys, time)
+    if time <= keys[1].time then
+        return keys[1].radius
     end
-    for i = 2, #radius_keys do
-        local next = radius_keys[i]
-        if time <= next[1] then
-            local previous = radius_keys[i - 1]
-            local t = (time - previous[1]) / (next[1] - previous[1])
-            return previous[2] + (next[2] - previous[2]) * t
+    for i = 2, #keys do
+        local next = keys[i]
+        if time <= next.time then
+            local previous = keys[i - 1]
+            local t = (time - previous.time) / (next.time - previous.time)
+            return previous.radius + (next.radius - previous.radius) * t
         end
     end
-    return radius_keys[#radius_keys][2]
+    return keys[#keys].radius
 end
 
 return {
     start = function(self, state)
         state.x, state.y, state.z = self:reference("origin"):get_position()
-        state.edgeWidth = state.edgeWidth or 0.45
+        local keys = state.radiusKeys
+        assert(#keys >= 2, "Set at least two radius keys in the Script Initial State")
+        for i = 2, #keys do
+            assert(keys[i].time > keys[i - 1].time, "Wave radius key times must increase")
+        end
         local objects, truncated = scene.find_all_by_tag(state.targetTag)
         assert(not truncated, "Too many targets for one street color wave")
         state.pending = {}
         for _, object in ipairs(objects) do
             state.pending[#state.pending + 1] = object:get_id()
             object:set_mesh_radial_reveal(state.x, state.y, state.z,
-                radius_keys[1][2], state.edgeWidth)
+                keys[1].radius, state.edgeWidth)
         end
     end,
 
@@ -36,13 +35,14 @@ return {
         if #state.pending == 0 then
             return
         end
+        local keys = state.radiusKeys
         state.elapsed = state.elapsed + seconds
-        if state.elapsed <= radius_keys[1][1] then
+        if state.elapsed <= keys[1].time then
             return
         end
 
-        local radius = wave_radius(state.elapsed)
-        local finished = state.elapsed >= radius_keys[#radius_keys][1]
+        local radius = wave_radius(keys, state.elapsed)
+        local finished = state.elapsed >= keys[#keys].time
         for _, id in ipairs(state.pending) do
             local object = scene.find_id(id)
             if object then
